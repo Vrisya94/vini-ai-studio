@@ -2,7 +2,7 @@
 
 **VINI AI STUDIO | CHAR-001 | Skill v1.0**
 
-Report version: 1.0  
+Report version: 1.1  
 Date: 2026-12-09  
 Release status: Local testing; external runtime not validated
 
@@ -21,7 +21,7 @@ Release status: Local testing; external runtime not validated
 | TEST-001 | Asset Availability | PASS | [Validation](TEST-001-asset-validation.md); advisory notes remain |
 | TEST-002 | Character Asset Selection | PASS | [Selection](TEST-002-asset-selection.md); local mapping and file checks |
 | TEST-003 | Educational Poster — Huruf A | Ready for Review | [PDF](TEST-003-poster-huruf-A-Kaysan.pdf); A4, 1 page; initial portable package |
-| TEST-004 | Alphabet Flashcards A–Z | Pending | Not produced |
+| TEST-004 | Alphabet Flashcards A–Z | Approved | [PDF](TEST-004-flashcard-alphabet-A-Z-Kaysan.pdf); [validation](TEST-004-alphabet-validation.md); 26 A6 pages; owner approval recorded |
 | TEST-005 | Number Worksheet 1–10 | Approved | [PDF](TEST-005-worksheet-angka-1-10-Kaysan.pdf); A4, 3 pages; final archive |
 | TEST-006 | Children's Storybook | Pending | Not produced |
 | TEST-007 | Interactive Educational Game | Pending | Functional test required |
@@ -34,6 +34,7 @@ Release status: Local testing; external runtime not validated
 
 | Artifact | Decision | Date | Evidence |
 |---|---|---|---|
+| TEST-004 flashcards | Approved | 2026-12-09 | Owner explicitly confirmed approval in ChatGPT |
 | TEST-005 worksheet | Approved | 2026-12-09 | Owner explicitly confirmed review and approval in ChatGPT |
 | TEST-003 poster | Awaiting review | — | No explicit design approval recorded |
 
@@ -42,6 +43,7 @@ Release status: Local testing; external runtime not validated
 - [x] Final archive core file and PNG validation.
 - [x] Local pose selection and actual worksheet production.
 - [x] Owner approval of TEST-005 worksheet.
+- [x] Local alphabet flashcard production and owner approval of TEST-004.
 - [ ] Owner review of TEST-003 poster.
 - [ ] Clean macOS metadata in release ZIP.
 - [ ] Scope or label registry links to unbundled files; align document statuses.
@@ -51,7 +53,7 @@ Release status: Local testing; external runtime not validated
 
 ## Next recommended test
 
-TEST-004: build A–Z alphabet flashcards with accurate Indonesian labels, one concept per card, consistent layout, and appropriate existing Kaysan PNGs. Verify all 26 cards and review with the owner before approval. Any new graphic created for the test is not automatically an approved library asset.
+TEST-006: produce a short illustrated children’s story using available character assets. Number Library 0–20 is being developed separately; verify owner acceptance before adding it to production packages. Do not mark new graphic assets or external runtime tests approved without evidence.
 
 ## Reporting rules
 
