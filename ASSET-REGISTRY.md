@@ -4,7 +4,7 @@
 ## Central Creative Asset Management System
 
 Document ID: VINI-MASTER-REGISTRY
-Registry Version: 1.4
+Registry Version: 1.5
 Studio: VINI AI STUDIO
 Status: Active
 Language: English / Indonesian
@@ -52,7 +52,7 @@ repository contents.
 | Primary Purpose | Educational Content Production |
 | Primary Language | Indonesian |
 | Secondary Language | English |
-| Registry Version | 1.4 |
+| Registry Version | 1.5 |
 | Development Status | Active |
 | Repository Visibility | Private - intended configuration |
 | Target Integration | Claude AI Custom Skills |
@@ -77,20 +77,22 @@ before distributing any assets.
 | Color PNG Assets | 12 |
 | Shape PNG Assets | 12 |
 | Fruit PNG Assets | 20 |
-| Total PNG Assets | 111 |
+| Vegetable PNG Assets | 18 |
+| Animal PNG Assets | 12 |
+| Total PNG Assets | 141 |
 | Root Markdown Documents | 2 |
 | Master Folder README Documents | 9 |
 | Character-Level Documents | 4 |
 | 2D Library Documents | 4 |
 | Skill Markdown | 1 |
 | Testing Markdown | 5 |
-| Educational Graphic Markdown | 5 |
-| Total Markdown Documents | 30 |
+| Educational Graphic Markdown | 7 |
+| Total Markdown Documents | 32 |
 | Testing PDF | 3 |
-| Graphic JSON Indexes | 5 |
-| Total Registered Files | 149 |
+| Graphic JSON Indexes | 7 |
+| Total Registered Files | 183 |
 
-Registry v1.3 recorded a target of 127 files. The owner confirmed Shape Library upload and approval, registry v1.3, and Fruit Batch 1 upload and approval (12 files). The expected pre-update inventory is 139 files. Batch 2 adds ten new PNGs and replaces two existing documents, producing a target of 149 files. Batch 2 upload and approval remain pending at preparation. Verify actual repository contents. The original 32-file runtime Skill ZIP remains unchanged.
+Registry v1.4 recorded a target of 149 files. The owner confirmed both Fruit batches, registry v1.4, and Vegetable Library upload and approval (20 files). The expected pre-update inventory is 169 files. Animal Batch 1 adds 12 PNGs and two documents (14 files), producing a target of 183 files. Animal upload and approval remain pending at preparation. Verify actual repository contents. The original 32-file runtime Skill ZIP remains unchanged.
 
 Actual files should be verified before
 production or skill packaging.
@@ -530,7 +532,7 @@ Total 2D Library Documents: 4
 | 2D Library Documents | 4 |
 | Total (original studio and character documents only) | 19 |
 
-Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, and 5 educational graphic READMEs. Target total Markdown: 30.
+Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, and 7 educational graphic READMEs. Target total Markdown: 32.
 
 ---
 
@@ -544,9 +546,11 @@ Additional Markdown documents after this update: 1 Skill instruction, 5 testing 
 | GFX-NUMBERS | Numbers 0–20 | 21 | 1.0 | Approved; owner confirmed upload |
 | GFX-COLORS | Colors | 12 | 1.0 | Approved; owner confirmed upload |
 | GFX-SHAPES | 2D shapes | 12 | 1.0 | Approved; owner confirmed upload |
-| GFX-FRUITS | Fruits (10 concepts; 2 variants each) | 20 | 1.1 | Batch 1 Approved; Batch 2 Ready for Review, upload pending |
+| GFX-FRUITS | Fruits (10 concepts; 2 variants each) | 20 | 1.1 | Approved; both batches uploaded (owner confirmation) |
+| GFX-VEGETABLES | Vegetables (9 concepts; 2 variants each) | 18 | 1.0 | Approved; owner confirmed upload |
+| GFX-ANIMALS | Animals Batch 1 (6 concepts; 2 variants each) | 12 | 1.0 | Ready for Review; upload pending |
 
-Target total: 91 educational graphic PNGs (81 confirmed by owner before Batch 2 upload). No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
+Target total: 121 educational graphic PNGs (109 confirmed by owner before Animal Batch 1 upload). No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
 
 ### Alphabet references
 
@@ -671,17 +675,52 @@ The Number and Color collection approvals are based on owner confirmation. Their
 | GFX-FRUIT-ORANGE | Jeruk | Orange | [PNG](02-educational-graphics/fruits/gfx-fruit-orange-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-orange-bilingual-v1.png) | Approved |
 | GFX-FRUIT-GRAPES | Anggur | Grapes | [PNG](02-educational-graphics/fruits/gfx-fruit-grapes-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-grapes-bilingual-v1.png) | Approved |
 | GFX-FRUIT-WATERMELON | Semangka | Watermelon | [PNG](02-educational-graphics/fruits/gfx-fruit-watermelon-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-watermelon-bilingual-v1.png) | Approved |
-| GFX-FRUIT-MANGO | Mangga | Mango | [PNG](02-educational-graphics/fruits/gfx-fruit-mango-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-mango-bilingual-v1.png) | Ready for Review |
-| GFX-FRUIT-PINEAPPLE | Nanas | Pineapple | [PNG](02-educational-graphics/fruits/gfx-fruit-pineapple-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-pineapple-bilingual-v1.png) | Ready for Review |
-| GFX-FRUIT-STRAWBERRY | Stroberi | Strawberry | [PNG](02-educational-graphics/fruits/gfx-fruit-strawberry-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-strawberry-bilingual-v1.png) | Ready for Review |
-| GFX-FRUIT-PEAR | Pir | Pear | [PNG](02-educational-graphics/fruits/gfx-fruit-pear-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-pear-bilingual-v1.png) | Ready for Review |
-| GFX-FRUIT-PAPAYA | Pepaya | Papaya | [PNG](02-educational-graphics/fruits/gfx-fruit-papaya-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-papaya-bilingual-v1.png) | Ready for Review |
+| GFX-FRUIT-MANGO | Mangga | Mango | [PNG](02-educational-graphics/fruits/gfx-fruit-mango-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-mango-bilingual-v1.png) | Approved |
+| GFX-FRUIT-PINEAPPLE | Nanas | Pineapple | [PNG](02-educational-graphics/fruits/gfx-fruit-pineapple-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-pineapple-bilingual-v1.png) | Approved |
+| GFX-FRUIT-STRAWBERRY | Stroberi | Strawberry | [PNG](02-educational-graphics/fruits/gfx-fruit-strawberry-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-strawberry-bilingual-v1.png) | Approved |
+| GFX-FRUIT-PEAR | Pir | Pear | [PNG](02-educational-graphics/fruits/gfx-fruit-pear-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-pear-bilingual-v1.png) | Approved |
+| GFX-FRUIT-PAPAYA | Pepaya | Papaya | [PNG](02-educational-graphics/fruits/gfx-fruit-papaya-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-papaya-bilingual-v1.png) | Approved |
 
-Each concept has a plain and bilingual transparent PNG. Batch 1 files remain unchanged; Batch 2 is ready for review and not yet confirmed uploaded. Use the index to resolve unique variant IDs and hashes. The papaya illustration shows a half fruit.
+Each concept has a plain and bilingual transparent PNG. Both batches were uploaded and approved by the owner; Batch 1 files remain unchanged. Use the index to resolve unique variant IDs and hashes. The papaya illustration shows a half fruit.
+
+### Vegetable references
+
+- [README](02-educational-graphics/vegetables/README.md)
+- [JSON asset index](02-educational-graphics/vegetables/asset-index.json)
+
+| Concept ID | Indonesian | English | Illustration | Bilingual | Status |
+|---|---|---|---|---|---|
+| GFX-VEGETABLE-CARROT | Wortel | Carrot | [PNG](02-educational-graphics/vegetables/gfx-vegetable-carrot-v1.png) | [PNG](02-educational-graphics/vegetables/gfx-vegetable-carrot-bilingual-v1.png) | Approved |
+| GFX-VEGETABLE-BROCCOLI | Brokoli | Broccoli | [PNG](02-educational-graphics/vegetables/gfx-vegetable-broccoli-v1.png) | [PNG](02-educational-graphics/vegetables/gfx-vegetable-broccoli-bilingual-v1.png) | Approved |
+| GFX-VEGETABLE-TOMATO | Tomat | Tomato | [PNG](02-educational-graphics/vegetables/gfx-vegetable-tomato-v1.png) | [PNG](02-educational-graphics/vegetables/gfx-vegetable-tomato-bilingual-v1.png) | Approved |
+| GFX-VEGETABLE-POTATO | Kentang | Potato | [PNG](02-educational-graphics/vegetables/gfx-vegetable-potato-v1.png) | [PNG](02-educational-graphics/vegetables/gfx-vegetable-potato-bilingual-v1.png) | Approved |
+| GFX-VEGETABLE-CORN | Jagung | Corn | [PNG](02-educational-graphics/vegetables/gfx-vegetable-corn-v1.png) | [PNG](02-educational-graphics/vegetables/gfx-vegetable-corn-bilingual-v1.png) | Approved |
+| GFX-VEGETABLE-CUCUMBER | Mentimun | Cucumber | [PNG](02-educational-graphics/vegetables/gfx-vegetable-cucumber-v1.png) | [PNG](02-educational-graphics/vegetables/gfx-vegetable-cucumber-bilingual-v1.png) | Approved |
+| GFX-VEGETABLE-EGGPLANT | Terung | Eggplant | [PNG](02-educational-graphics/vegetables/gfx-vegetable-eggplant-v1.png) | [PNG](02-educational-graphics/vegetables/gfx-vegetable-eggplant-bilingual-v1.png) | Approved |
+| GFX-VEGETABLE-CABBAGE | Kubis | Cabbage | [PNG](02-educational-graphics/vegetables/gfx-vegetable-cabbage-v1.png) | [PNG](02-educational-graphics/vegetables/gfx-vegetable-cabbage-bilingual-v1.png) | Approved |
+| GFX-VEGETABLE-ONION | Bawang Bombay | Onion | [PNG](02-educational-graphics/vegetables/gfx-vegetable-onion-v1.png) | [PNG](02-educational-graphics/vegetables/gfx-vegetable-onion-bilingual-v1.png) | Approved |
+
+Vegetable grouping is culinary, not botanical. Owner approved the collection.
+
+### Animal Batch 1 references
+
+- [README](02-educational-graphics/animals/README.md)
+- [JSON asset index](02-educational-graphics/animals/asset-index.json)
+
+| Concept ID | Indonesian | English | Illustration | Bilingual | Status |
+|---|---|---|---|---|---|
+| GFX-ANIMAL-CAT | Kucing | Cat | [PNG](02-educational-graphics/animals/gfx-animal-cat-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-cat-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-DOG | Anjing | Dog | [PNG](02-educational-graphics/animals/gfx-animal-dog-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-dog-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-RABBIT | Kelinci | Rabbit | [PNG](02-educational-graphics/animals/gfx-animal-rabbit-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-rabbit-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-COW | Sapi | Cow | [PNG](02-educational-graphics/animals/gfx-animal-cow-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-cow-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-GOAT | Kambing | Goat | [PNG](02-educational-graphics/animals/gfx-animal-goat-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-goat-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-CHICKEN | Ayam | Chicken | [PNG](02-educational-graphics/animals/gfx-animal-chicken-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-chicken-bilingual-v1.png) | Ready for Review |
+
+Domestic/pet group: cat, dog, rabbit. Farm group: cow, goat, chicken. Groups can overlap and are not taxonomy. All 12 PNGs are prepared locally; upload and approval pending.
 
 ### Planned categories
 
-Animals, plants, vegetables, science, mathematics, geography, and educational infographics remain planned; no separate production assets registered for them yet.
+Additional animal groups (wild, marine, birds and insects), plants, science, mathematics, geography and educational infographics remain planned; no additional production assets registered for them yet.
 
 ---
 
@@ -1002,7 +1041,9 @@ is listed below.
     │   ├── numbers/ (21 PNG + README.md + asset-index.json)
     │   ├── colors/ (12 PNG + README.md + asset-index.json)
     │   ├── shapes/ (12 PNG + README.md + asset-index.json)
-    │   └── fruits/ (20 PNG + README.md + asset-index.json)
+    │   ├── fruits/ (20 PNG + README.md + asset-index.json)
+    │   ├── vegetables/ (18 PNG + README.md + asset-index.json)
+    │   └── animals/ (12 PNG + README.md + asset-index.json)
     ├── 03-backgrounds/
     │   └── README.md
     ├── 04-props/
@@ -1021,7 +1062,7 @@ is listed below.
     └── 09-exports/
         └── README.md
 
-Expected Registered Files after update: 149
+Expected Registered Files after update: 183
 
 Verify the actual repository inventory
 before using this structure for automated
@@ -1521,12 +1562,13 @@ synchronize custom skills with Claude AI.
 - [x] TEST-004 evidence updated and registry v1.2 saved (owner confirmation).
 - [x] Color Library uploaded and design approved (owner confirmation).
 - [x] Shape Library uploaded and design approved; registry v1.3 saved (owner confirmation).
-- [x] Fruit Batch 1 uploaded and design approved (owner confirmation).
+- [x] Fruit Batch 1 and Batch 2 uploaded and design approved; registry v1.4 saved (owner confirmation).
+- [x] Vegetable Library uploaded and design approved (owner confirmation).
 
 ### Current Development
 
-- [ ] Upload Fruit Batch 2 and review its design.
-- [ ] Save and verify registry v1.4.
+- [ ] Upload Animal Batch 1 and review its design.
+- [ ] Save and verify registry v1.5.
 - [ ] Align status fields in character documents.
 
 ### Planned Development
@@ -1557,6 +1599,7 @@ synchronize custom skills with Claude AI.
 | 1.2 | Alphabet and Numbers collections, local Skill and test documentation; target inventory after update |
 | 1.3 | Number and Color approvals; Color and Shape asset registration; target inventory of 127 files |
 | 1.4 | Shape and Fruit Batch 1 approvals; Fruit Batch 2 registration; target inventory of 149 files |
+| 1.5 | Fruit Batch 2 and Vegetable approvals; Animal Batch 1 registration; target inventory of 183 files |
 
 ### Registry Maintenance
 
@@ -1581,7 +1624,7 @@ Studio: VINI AI STUDIO
 
 Repository: vini-ai-studio
 
-Registry Version: 1.4
+Registry Version: 1.5
 
 Developed Characters: 1
 
@@ -1607,15 +1650,19 @@ Shape PNG Assets: 12
 
 Fruit PNG Assets: 20
 
-Target Total PNG Assets: 111
+Vegetable PNG Assets: 18
 
-Target Total Markdown Documents: 30
+Animal PNG Assets: 12
+
+Target Total PNG Assets: 141
+
+Target Total Markdown Documents: 32
 
 Target Testing PDF: 3
 
-Target JSON Indexes: 5
+Target JSON Indexes: 7
 
-Target Total Registered Files: 149
+Target Total Registered Files: 183
 
 Character Identity: Approved
 
