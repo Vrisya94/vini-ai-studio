@@ -1,10 +1,10 @@
 # VINI AI STUDIO — ANIMAL LIBRARY
 
 Collection ID: GFX-ANIMALS  
-Version: 1.4  
-Batches: 1 — Domestic / Pet and Farm Animals; 2 — Wild Animals; 3 — Marine Animals; 4 — Birds; 5 — Insects  
-Status: Batches 1–4 Approved; Batch 5 Ready for Review  
-Scope: 42 concepts, 84 PNG files
+Version: 1.5  
+Batches: 1 — Domestic / Pet and Farm Animals; 2 — Wild Animals; 3 — Marine Animals; 4 — Birds; 5 — Insects; 6 — Reptiles & Amphibians  
+Status: Batches 1–5 Approved; Batch 6 Ready for Review  
+Scope: 51 concepts, 102 PNG files
 
 ## Purpose
 
@@ -13,7 +13,7 @@ Reusable illustrated vocabulary for early-childhood posters, flashcards, workshe
 ## Visual and technical standards
 
 - Landscape 1200 × 800 px RGBA PNG; transparent background.
-- Friendly 2D cartoon and recognizable silhouettes. Batches 1–2 use soft glossy raster art; Batches 3–5 use original smooth gradient vector-style artwork.
+- Friendly 2D cartoon and recognizable silhouettes. Batches 1–2 use soft glossy raster art; Batches 3–6 use original smooth gradient vector-style artwork.
 - Two variants per concept, sharing the same source illustration: illustration only and Indonesian/English bilingual.
 - Bilingual labels: Open Sans Bold and Regular; #2B2E30 and #4C3024. Font files are not bundled.
 - Preserve aspect ratio and alpha channel. Use light backgrounds for label readability.
@@ -56,15 +56,24 @@ Reusable illustrated vocabulary for early-childhood posters, flashcards, workshe
 | GFX-ANIMAL-FLAMINGO | Flamingo | Flamingo | birds | [PNG](gfx-animal-flamingo-v1.png) | [PNG](gfx-animal-flamingo-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-PIGEON | Merpati | Pigeon | birds | [PNG](gfx-animal-pigeon-v1.png) | [PNG](gfx-animal-pigeon-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-SPARROW | Burung Gereja | Sparrow | birds | [PNG](gfx-animal-sparrow-v1.png) | [PNG](gfx-animal-sparrow-bilingual-v1.png) | Approved |
-| GFX-ANIMAL-BUTTERFLY | Kupu-kupu | Butterfly | insects | [PNG](gfx-animal-butterfly-v1.png) | [PNG](gfx-animal-butterfly-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-BEE | Lebah | Bee | insects | [PNG](gfx-animal-bee-v1.png) | [PNG](gfx-animal-bee-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-ANT | Semut | Ant | insects | [PNG](gfx-animal-ant-v1.png) | [PNG](gfx-animal-ant-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-LADYBUG | Kumbang Koksi | Ladybug | insects | [PNG](gfx-animal-ladybug-v1.png) | [PNG](gfx-animal-ladybug-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-BEETLE | Kumbang | Beetle | insects | [PNG](gfx-animal-beetle-v1.png) | [PNG](gfx-animal-beetle-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-GRASSHOPPER | Belalang | Grasshopper | insects | [PNG](gfx-animal-grasshopper-v1.png) | [PNG](gfx-animal-grasshopper-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-FLY | Lalat | Fly | insects | [PNG](gfx-animal-fly-v1.png) | [PNG](gfx-animal-fly-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-MOSQUITO | Nyamuk | Mosquito | insects | [PNG](gfx-animal-mosquito-v1.png) | [PNG](gfx-animal-mosquito-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-DRAGONFLY | Capung | Dragonfly | insects | [PNG](gfx-animal-dragonfly-v1.png) | [PNG](gfx-animal-dragonfly-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-BUTTERFLY | Kupu-kupu | Butterfly | insects | [PNG](gfx-animal-butterfly-v1.png) | [PNG](gfx-animal-butterfly-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-BEE | Lebah | Bee | insects | [PNG](gfx-animal-bee-v1.png) | [PNG](gfx-animal-bee-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-ANT | Semut | Ant | insects | [PNG](gfx-animal-ant-v1.png) | [PNG](gfx-animal-ant-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-LADYBUG | Kumbang Koksi | Ladybug | insects | [PNG](gfx-animal-ladybug-v1.png) | [PNG](gfx-animal-ladybug-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-BEETLE | Kumbang | Beetle | insects | [PNG](gfx-animal-beetle-v1.png) | [PNG](gfx-animal-beetle-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-GRASSHOPPER | Belalang | Grasshopper | insects | [PNG](gfx-animal-grasshopper-v1.png) | [PNG](gfx-animal-grasshopper-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-FLY | Lalat | Fly | insects | [PNG](gfx-animal-fly-v1.png) | [PNG](gfx-animal-fly-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-MOSQUITO | Nyamuk | Mosquito | insects | [PNG](gfx-animal-mosquito-v1.png) | [PNG](gfx-animal-mosquito-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-DRAGONFLY | Capung | Dragonfly | insects | [PNG](gfx-animal-dragonfly-v1.png) | [PNG](gfx-animal-dragonfly-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-CROCODILE | Buaya | Crocodile | reptiles | [PNG](gfx-animal-crocodile-v1.png) | [PNG](gfx-animal-crocodile-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-SNAKE | Ular | Snake | reptiles | [PNG](gfx-animal-snake-v1.png) | [PNG](gfx-animal-snake-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-TORTOISE | Kura-kura Darat | Tortoise | reptiles | [PNG](gfx-animal-tortoise-v1.png) | [PNG](gfx-animal-tortoise-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-CHAMELEON | Bunglon | Chameleon | reptiles | [PNG](gfx-animal-chameleon-v1.png) | [PNG](gfx-animal-chameleon-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-KOMODO-DRAGON | Komodo | Komodo Dragon | reptiles | [PNG](gfx-animal-komodo-dragon-v1.png) | [PNG](gfx-animal-komodo-dragon-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-GECKO | Tokek | Gecko | reptiles | [PNG](gfx-animal-gecko-v1.png) | [PNG](gfx-animal-gecko-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-FROG | Katak | Frog | amphibians | [PNG](gfx-animal-frog-v1.png) | [PNG](gfx-animal-frog-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-TOAD | Kodok | Toad | amphibians | [PNG](gfx-animal-toad-v1.png) | [PNG](gfx-animal-toad-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-SALAMANDER | Salamander | Salamander | amphibians | [PNG](gfx-animal-salamander-v1.png) | [PNG](gfx-animal-salamander-bilingual-v1.png) | Ready for Review |
 
 ## Educational grouping and notes
 
@@ -125,11 +134,23 @@ Insects have three pairs of legs, a pair of antennae and three main body regions
 - **Nyamuk / Mosquito:** Nyamuk memiliki sepasang sayap; beberapa jenis dapat menularkan penyakit.
 - **Capung / Dragonfly:** Capung memiliki dua pasang sayap dan mata majemuk besar.
 
+Reptiles and amphibians are distinct biological groups. Reptiles typically have scaly skin and breathe with lungs; amphibians generally have permeable skin, and many undergo metamorphosis. Sea turtles remain in the marine learning group. Frog and toad are common names, not mutually exclusive taxonomic groups. The illustrations are not scientific anatomy references.
+
+- **Buaya / Crocodile:** Buaya memiliki moncong panjang, empat kaki dan ekor kuat. Amati dari tempat aman.
+- **Ular / Snake:** Ular tidak memiliki kaki dan bergerak menggunakan otot tubuhnya. Jangan menyentuh ular liar.
+- **Kura-kura Darat / Tortoise:** Kura-kura darat memiliki tempurung dan kaki kokoh untuk berjalan di darat.
+- **Bunglon / Chameleon:** Bunglon memiliki mata yang dapat bergerak secara independen; perubahan warna dapat berkaitan dengan komunikasi dan kondisi tubuh.
+- **Komodo / Komodo Dragon:** Komodo adalah kadal besar asli Indonesia. Amati hanya dari tempat aman bersama pemandu.
+- **Tokek / Gecko:** Banyak jenis tokek memiliki bantalan jari untuk menempel pada permukaan. Ilustrasi menyerupai tokek bercorak jingga.
+- **Katak / Frog:** Banyak katak memiliki kulit lembap dan kaki belakang panjang untuk melompat.
+- **Kodok / Toad:** Kodok merupakan sebutan umum untuk jenis katak tertentu, sering berkulit lebih berbintil.
+- **Salamander / Salamander:** Salamander dewasa umumnya memiliki ekor dan kulit lembap; bukan kadal.
+
 Avoid teaching that all individuals of a species look identical. Encourage respectful observation of animals with adult supervision; do not encourage children to approach unfamiliar animals.
 
 ## Machine-readable index
 
-[asset-index.json](asset-index.json) records 84 unique asset IDs and 42 concept IDs, group, vocabulary, variants, dimensions, relative file path, repository path, status, educational note and SHA-256 checksum. Resolve `file` relative to this directory. Use `concept_id` to match a plain image with its bilingual variant.
+[asset-index.json](asset-index.json) records 102 unique asset IDs and 51 concept IDs, group, vocabulary, variants, dimensions, relative file path, repository path, status, educational note and SHA-256 checksum. Resolve `file` relative to this directory. Use `concept_id` to match a plain image with its bilingual variant.
 
 ## AI production workflow
 
@@ -143,7 +164,7 @@ Avoid teaching that all individuals of a species look identical. Encourage respe
 
 ## Validation and scope
 
-All 84 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and SHA-256. Batches 1–4 are owner-approved; all 66 earlier PNGs remain byte-identical to the saved v1.3 package. Batch 5 uses original gradient vector illustrations following the approved marine and bird style after an image generator error. Batch 5 is pending owner review and upload. Both variants share the same artwork. No animal assets are in Skill v1.0. Reptiles and amphibians remain planned; no sound files or 3D models are included.
+All 102 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and SHA-256. Batches 1–5 are owner-approved; all 84 earlier PNGs remain byte-identical to the saved v1.4 package. Batch 6 uses original gradient vector illustrations following the approved marine, bird and insect style after an image generator error. Batch 6 is pending owner review and upload. Both variants share the same artwork. No animal assets are in Skill v1.0. No sound files or 3D models are included.
 
 ## Version history
 
@@ -154,5 +175,6 @@ All 84 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and 
 | 1.2 | Batch 2 owner approval; nine marine animal concepts added |
 | 1.3 | Batch 3 owner approval; nine bird concepts added |
 | 1.4 | Batch 4 owner approval; nine insect concepts added |
+| 1.5 | Batch 5 owner approval; six reptile and three amphibian concepts added |
 
 Developed by VINI AI STUDIO.
