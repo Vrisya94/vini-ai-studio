@@ -1,0 +1,28 @@
+{
+  "index_version": "1.0",
+  "scope": "Local source packages, not live GitHub",
+  "source_archives": 11,
+  "asset_count": 282,
+  "unique_ids": 282,
+  "unique_paths": 282,
+  "registry_path_matches": 282,
+  "source_json_checksum_matches": 262,
+  "character_checksums_computed": 20,
+  "png_decode_verified": 282,
+  "dimensions_verified": 282,
+  "transparency_verified": 282,
+  "category_counts": {
+    "background": 9,
+    "character": 20,
+    "educational_graphics": 229,
+    "props": 24
+  },
+  "source_archive_integrity": "pass",
+  "total_png_bytes": 61425699,
+  "cli_validation_passed": 282,
+  "cli_validation_failed": 0,
+  "cli_search_test_cases_passed": 5,
+  "negative_missing_file_test": "pass",
+  "negative_modified_file_test": "pass",
+  "html_browser_runtime_test": "not performed; embedded data verified, JavaScript syntax checked separately"
+}
