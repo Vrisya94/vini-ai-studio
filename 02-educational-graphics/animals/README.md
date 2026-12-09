@@ -1,10 +1,10 @@
 # VINI AI STUDIO — ANIMAL LIBRARY
 
 Collection ID: GFX-ANIMALS  
-Version: 1.2  
-Batches: 1 — Domestic / Pet and Farm Animals; 2 — Wild Animals; 3 — Marine Animals  
-Status: Batches 1–2 Approved; Batch 3 Ready for Review  
-Scope: 24 concepts, 48 PNG files
+Version: 1.3  
+Batches: 1 — Domestic / Pet and Farm Animals; 2 — Wild Animals; 3 — Marine Animals; 4 — Birds  
+Status: Batches 1–3 Approved; Batch 4 Ready for Review  
+Scope: 33 concepts, 66 PNG files
 
 ## Purpose
 
@@ -13,7 +13,7 @@ Reusable illustrated vocabulary for early-childhood posters, flashcards, workshe
 ## Visual and technical standards
 
 - Landscape 1200 × 800 px RGBA PNG; transparent background.
-- Friendly 2D cartoon and recognizable silhouettes. Batches 1–2 use soft glossy raster art; Batch 3 uses original smooth gradient vector-style artwork.
+- Friendly 2D cartoon and recognizable silhouettes. Batches 1–2 use soft glossy raster art; Batches 3–4 use original smooth gradient vector-style artwork.
 - Two variants per concept, sharing the same source illustration: illustration only and Indonesian/English bilingual.
 - Bilingual labels: Open Sans Bold and Regular; #2B2E30 and #4C3024. Font files are not bundled.
 - Preserve aspect ratio and alpha channel. Use light backgrounds for label readability.
@@ -38,15 +38,24 @@ Reusable illustrated vocabulary for early-childhood posters, flashcards, workshe
 | GFX-ANIMAL-RHINOCEROS | Badak | Rhinoceros | wild | [PNG](gfx-animal-rhinoceros-v1.png) | [PNG](gfx-animal-rhinoceros-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-HIPPOPOTAMUS | Kuda Nil | Hippopotamus | wild | [PNG](gfx-animal-hippopotamus-v1.png) | [PNG](gfx-animal-hippopotamus-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-BEAR | Beruang | Bear | wild | [PNG](gfx-animal-bear-v1.png) | [PNG](gfx-animal-bear-bilingual-v1.png) | Approved |
-| GFX-ANIMAL-DOLPHIN | Lumba-lumba | Dolphin | marine | [PNG](gfx-animal-dolphin-v1.png) | [PNG](gfx-animal-dolphin-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-WHALE | Paus | Whale | marine | [PNG](gfx-animal-whale-v1.png) | [PNG](gfx-animal-whale-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-SHARK | Hiu | Shark | marine | [PNG](gfx-animal-shark-v1.png) | [PNG](gfx-animal-shark-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-OCTOPUS | Gurita | Octopus | marine | [PNG](gfx-animal-octopus-v1.png) | [PNG](gfx-animal-octopus-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-CRAB | Kepiting | Crab | marine | [PNG](gfx-animal-crab-v1.png) | [PNG](gfx-animal-crab-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-SEA-TURTLE | Penyu | Sea Turtle | marine | [PNG](gfx-animal-sea-turtle-v1.png) | [PNG](gfx-animal-sea-turtle-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-CLOWNFISH | Ikan Badut | Clownfish | marine | [PNG](gfx-animal-clownfish-v1.png) | [PNG](gfx-animal-clownfish-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-JELLYFISH | Ubur-ubur | Jellyfish | marine | [PNG](gfx-animal-jellyfish-v1.png) | [PNG](gfx-animal-jellyfish-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-SEA-STAR | Bintang Laut | Sea Star | marine | [PNG](gfx-animal-sea-star-v1.png) | [PNG](gfx-animal-sea-star-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-DOLPHIN | Lumba-lumba | Dolphin | marine | [PNG](gfx-animal-dolphin-v1.png) | [PNG](gfx-animal-dolphin-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-WHALE | Paus | Whale | marine | [PNG](gfx-animal-whale-v1.png) | [PNG](gfx-animal-whale-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-SHARK | Hiu | Shark | marine | [PNG](gfx-animal-shark-v1.png) | [PNG](gfx-animal-shark-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-OCTOPUS | Gurita | Octopus | marine | [PNG](gfx-animal-octopus-v1.png) | [PNG](gfx-animal-octopus-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-CRAB | Kepiting | Crab | marine | [PNG](gfx-animal-crab-v1.png) | [PNG](gfx-animal-crab-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-SEA-TURTLE | Penyu | Sea Turtle | marine | [PNG](gfx-animal-sea-turtle-v1.png) | [PNG](gfx-animal-sea-turtle-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-CLOWNFISH | Ikan Badut | Clownfish | marine | [PNG](gfx-animal-clownfish-v1.png) | [PNG](gfx-animal-clownfish-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-JELLYFISH | Ubur-ubur | Jellyfish | marine | [PNG](gfx-animal-jellyfish-v1.png) | [PNG](gfx-animal-jellyfish-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-SEA-STAR | Bintang Laut | Sea Star | marine | [PNG](gfx-animal-sea-star-v1.png) | [PNG](gfx-animal-sea-star-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-PARROT | Burung Nuri | Parrot | birds | [PNG](gfx-animal-parrot-v1.png) | [PNG](gfx-animal-parrot-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-OWL | Burung Hantu | Owl | birds | [PNG](gfx-animal-owl-v1.png) | [PNG](gfx-animal-owl-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-EAGLE | Elang | Eagle | birds | [PNG](gfx-animal-eagle-v1.png) | [PNG](gfx-animal-eagle-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-PEACOCK | Merak | Peacock | birds | [PNG](gfx-animal-peacock-v1.png) | [PNG](gfx-animal-peacock-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-PENGUIN | Penguin | Penguin | birds | [PNG](gfx-animal-penguin-v1.png) | [PNG](gfx-animal-penguin-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-DUCK | Bebek | Duck | birds | [PNG](gfx-animal-duck-v1.png) | [PNG](gfx-animal-duck-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-FLAMINGO | Flamingo | Flamingo | birds | [PNG](gfx-animal-flamingo-v1.png) | [PNG](gfx-animal-flamingo-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-PIGEON | Merpati | Pigeon | birds | [PNG](gfx-animal-pigeon-v1.png) | [PNG](gfx-animal-pigeon-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-SPARROW | Burung Gereja | Sparrow | birds | [PNG](gfx-animal-sparrow-v1.png) | [PNG](gfx-animal-sparrow-bilingual-v1.png) | Ready for Review |
 
 ## Educational grouping and notes
 
@@ -83,11 +92,23 @@ Marine animals are a habitat-based learning group, not one biological class. Avo
 - **Ubur-ubur / Jellyfish:** Ubur-ubur bertubuh lunak dan memiliki tentakel; jangan menyentuhnya.
 - **Bintang Laut / Sea Star:** Bintang laut adalah hewan laut, bukan ikan; ilustrasi ini memiliki lima lengan.
 
+Birds are a biological class; this learning group overlaps with farm, marine and wild categories.
+
+- **Burung Nuri / Parrot:** Burung nuri memiliki paruh melengkung; banyak jenisnya berbulu cerah.
+- **Burung Hantu / Owl:** Banyak burung hantu aktif pada malam hari dan memiliki pendengaran tajam.
+- **Elang / Eagle:** Elang memiliki paruh melengkung, cakar kuat, dan penglihatan tajam. Ilustrasi ini menyerupai elang botak.
+- **Merak / Peacock:** Merak jantan dapat mengembangkan bulu hias panjangnya seperti kipas.
+- **Penguin / Penguin:** Penguin adalah burung yang tidak dapat terbang, tetapi pandai berenang.
+- **Bebek / Duck:** Bebek memiliki kaki berselaput yang membantu berenang.
+- **Flamingo / Flamingo:** Flamingo memiliki kaki dan leher panjang serta paruh yang melengkung.
+- **Merpati / Pigeon:** Merpati memiliki sayap dan dapat ditemukan di berbagai lingkungan.
+- **Burung Gereja / Sparrow:** Burung gereja berukuran kecil; ilustrasi ini menggambarkan burung gereja berwarna cokelat.
+
 Avoid teaching that all individuals of a species look identical. Encourage respectful observation of animals with adult supervision; do not encourage children to approach unfamiliar animals.
 
 ## Machine-readable index
 
-[asset-index.json](asset-index.json) records 48 unique asset IDs and 24 concept IDs, group, vocabulary, variants, dimensions, relative file path, repository path, status, educational note and SHA-256 checksum. Resolve `file` relative to this directory. Use `concept_id` to match a plain image with its bilingual variant.
+[asset-index.json](asset-index.json) records 66 unique asset IDs and 33 concept IDs, group, vocabulary, variants, dimensions, relative file path, repository path, status, educational note and SHA-256 checksum. Resolve `file` relative to this directory. Use `concept_id` to match a plain image with its bilingual variant.
 
 ## AI production workflow
 
@@ -101,7 +122,7 @@ Avoid teaching that all individuals of a species look identical. Encourage respe
 
 ## Validation and scope
 
-All 48 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and SHA-256. Batches 1–2 are owner-approved; the 30 earlier PNGs remain byte-identical to the saved v1.1 package. Batch 3 uses original vector-style illustrations as a fallback after the image generator failed; its visual style is smoother and less textured than earlier art. Batch 3 is pending owner review and upload. Both variants share the same artwork. No animal assets are in Skill v1.0. Birds, insects, reptiles and amphibians remain planned; no sound files or 3D models are included.
+All 66 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and SHA-256. Batches 1–3 are owner-approved; all 48 earlier PNGs remain byte-identical to the saved v1.2 package. Batch 4 uses original gradient vector illustrations following the approved marine style after an image generator error. Batch 4 is pending owner review and upload. Both variants share the same artwork. No animal assets are in Skill v1.0. Insects, reptiles and amphibians remain planned; no sound files or 3D models are included.
 
 ## Version history
 
@@ -110,5 +131,6 @@ All 48 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and 
 | 1.0 | Initial six domestic/pet and farm animal concepts |
 | 1.1 | Batch 1 owner approval; nine wild animal concepts added |
 | 1.2 | Batch 2 owner approval; nine marine animal concepts added |
+| 1.3 | Batch 3 owner approval; nine bird concepts added |
 
 Developed by VINI AI STUDIO.
