@@ -4,7 +4,7 @@
 ## Central Creative Asset Management System
 
 Document ID: VINI-MASTER-REGISTRY
-Registry Version: 1.1
+Registry Version: 1.2
 Studio: VINI AI STUDIO
 Status: Active
 Language: English / Indonesian
@@ -52,7 +52,7 @@ repository contents.
 | Primary Purpose | Educational Content Production |
 | Primary Language | Indonesian |
 | Secondary Language | English |
-| Registry Version | 1.1 |
+| Registry Version | 1.2 |
 | Development Status | Active |
 | Repository Visibility | Private - intended configuration |
 | Target Integration | Claude AI Custom Skills |
@@ -71,17 +71,23 @@ before distributing any assets.
 | Primary Character PNG Assets | 6 |
 | Individual Facial Expressions | 5 |
 | Individual Character Poses | 9 |
-| Total PNG Assets | 20 |
+| Character PNG Assets | 20 |
+| Alphabet PNG Assets | 26 |
+| Number PNG Assets | 21 |
+| Total PNG Assets | 67 |
 | Root Markdown Documents | 2 |
 | Master Folder README Documents | 9 |
 | Character-Level Documents | 4 |
 | 2D Library Documents | 4 |
-| Total Markdown Documents | 19 |
-| Total Registered Files | 39 |
+| Skill Markdown | 1 |
+| Testing Markdown | 5 |
+| Educational Graphic Markdown | 2 |
+| Total Markdown Documents | 27 |
+| Testing PDF | 3 |
+| Graphic JSON Indexes | 2 |
+| Total Registered Files | 99 |
 
-The inventory is based on the current
-project development records and owner
-confirmation.
+This inventory is the target after uploading the Number Library and TEST-004 documentation (registry v1.2). Prior confirmed inventory is 74 files; 25 files are added in this update. Verify the target count against the actual repository. The original 32-file runtime Skill ZIP remains unchanged.
 
 Actual files should be verified before
 production or skill packaging.
@@ -93,13 +99,13 @@ production or skill packaging.
 | Folder ID | Folder | Purpose | Status |
 |---|---|---|---|
 | DIR-001 | [01-characters](01-characters/) | Character Library | Active |
-| DIR-002 | [02-educational-graphics](02-educational-graphics/) | Educational Graphics | Initialized |
+| DIR-002 | [02-educational-graphics](02-educational-graphics/) | Educational Graphics | Active |
 | DIR-003 | [03-backgrounds](03-backgrounds/) | Background Library | Initialized |
 | DIR-004 | [04-props](04-props/) | Props and Objects | Initialized |
 | DIR-005 | [05-audio](05-audio/) | Audio Library | Initialized |
 | DIR-006 | [06-style-guides](06-style-guides/) | Studio Style Guides | Initialized |
 | DIR-007 | [07-prompts](07-prompts/) | Studio Prompt Library | Initialized |
-| DIR-008 | [08-skills](08-skills/) | Custom AI Skills | Initialized |
+| DIR-008 | [08-skills](08-skills/) | Custom AI Skills | Active |
 | DIR-009 | [09-exports](09-exports/) | Production Packages | Initialized |
 
 Initialized means that a folder and its
@@ -217,7 +223,7 @@ as an existing production file.
 | 2D Library | Completed |
 | 3D Development | Planned |
 | Voice Development | Planned |
-| Custom Skill | In Development |
+| Custom Skill | Packaged locally; external runtime not validated |
 
 The character profile describes a fictional
 creative identity.
@@ -519,39 +525,91 @@ Total 2D Library Documents: 4
 | Master Folder Documents | 9 |
 | Character-Level Documents | 4 |
 | 2D Library Documents | 4 |
-| Total | 19 |
+| Total (original studio and character documents only) | 19 |
+
+Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, and 2 educational graphic READMEs. Target total Markdown: 27.
 
 ---
 
 ## 19. EDUCATIONAL GRAPHIC REGISTRY
 
-Directory:
-
 [02-educational-graphics](02-educational-graphics/)
 
-Current Status: Initialized
+| Collection ID | Collection | PNG count | Version | Status |
+|---|---|---:|---|---|
+| GFX-ALPHABET | Alphabet A–Z | 26 | 1.0 | Available; owner reported upload; TEST-004 approved |
+| GFX-NUMBERS | Numbers 0–20 | 21 | 1.0 | Ready for Review; upload required for this registry update |
 
-Registered Production Graphics: 0
+Target total: 47 educational graphic PNGs. No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
 
-### Planned Categories
+### Alphabet references
 
-| Category ID | Category | Status |
-|---|---|---|
-| GFX-CAT-001 | Alphabet | Planned |
-| GFX-CAT-002 | Numbers | Planned |
-| GFX-CAT-003 | Shapes | Planned |
-| GFX-CAT-004 | Colors | Planned |
-| GFX-CAT-005 | Animals | Planned |
-| GFX-CAT-006 | Plants | Planned |
-| GFX-CAT-007 | Fruits | Planned |
-| GFX-CAT-008 | Vegetables | Planned |
-| GFX-CAT-009 | Science | Planned |
-| GFX-CAT-010 | Mathematics | Planned |
-| GFX-CAT-011 | Geography | Planned |
-| GFX-CAT-012 | Educational Infographics | Planned |
+- [README](02-educational-graphics/alphabet/README.md)
+- [JSON asset index](02-educational-graphics/alphabet/asset-index.json)
 
-These are proposed categories,
-not existing image files.
+| Asset ID | Letter | File | Status |
+|---|---|---|---|
+| GFX-ALPHABET-A | A a | [PNG](02-educational-graphics/alphabet/gfx-alphabet-a-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-B | B b | [PNG](02-educational-graphics/alphabet/gfx-alphabet-b-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-C | C c | [PNG](02-educational-graphics/alphabet/gfx-alphabet-c-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-D | D d | [PNG](02-educational-graphics/alphabet/gfx-alphabet-d-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-E | E e | [PNG](02-educational-graphics/alphabet/gfx-alphabet-e-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-F | F f | [PNG](02-educational-graphics/alphabet/gfx-alphabet-f-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-G | G g | [PNG](02-educational-graphics/alphabet/gfx-alphabet-g-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-H | H h | [PNG](02-educational-graphics/alphabet/gfx-alphabet-h-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-I | I i | [PNG](02-educational-graphics/alphabet/gfx-alphabet-i-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-J | J j | [PNG](02-educational-graphics/alphabet/gfx-alphabet-j-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-K | K k | [PNG](02-educational-graphics/alphabet/gfx-alphabet-k-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-L | L l | [PNG](02-educational-graphics/alphabet/gfx-alphabet-l-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-M | M m | [PNG](02-educational-graphics/alphabet/gfx-alphabet-m-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-N | N n | [PNG](02-educational-graphics/alphabet/gfx-alphabet-n-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-O | O o | [PNG](02-educational-graphics/alphabet/gfx-alphabet-o-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-P | P p | [PNG](02-educational-graphics/alphabet/gfx-alphabet-p-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-Q | Q q | [PNG](02-educational-graphics/alphabet/gfx-alphabet-q-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-R | R r | [PNG](02-educational-graphics/alphabet/gfx-alphabet-r-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-S | S s | [PNG](02-educational-graphics/alphabet/gfx-alphabet-s-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-T | T t | [PNG](02-educational-graphics/alphabet/gfx-alphabet-t-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-U | U u | [PNG](02-educational-graphics/alphabet/gfx-alphabet-u-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-V | V v | [PNG](02-educational-graphics/alphabet/gfx-alphabet-v-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-W | W w | [PNG](02-educational-graphics/alphabet/gfx-alphabet-w-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-X | X x | [PNG](02-educational-graphics/alphabet/gfx-alphabet-x-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-Y | Y y | [PNG](02-educational-graphics/alphabet/gfx-alphabet-y-v1.png) | Available; source approval not separately recorded |
+| GFX-ALPHABET-Z | Z z | [PNG](02-educational-graphics/alphabet/gfx-alphabet-z-v1.png) | Available; source approval not separately recorded |
+
+### Number references
+
+- [README](02-educational-graphics/numbers/README.md)
+- [JSON asset index](02-educational-graphics/numbers/asset-index.json)
+
+| Asset ID | Numeral and dot count | File | Status |
+|---|---:|---|---|
+| GFX-NUMBER-00 | 0 | [PNG](02-educational-graphics/numbers/gfx-number-00-v1.png) | Ready for Review |
+| GFX-NUMBER-01 | 1 | [PNG](02-educational-graphics/numbers/gfx-number-01-v1.png) | Ready for Review |
+| GFX-NUMBER-02 | 2 | [PNG](02-educational-graphics/numbers/gfx-number-02-v1.png) | Ready for Review |
+| GFX-NUMBER-03 | 3 | [PNG](02-educational-graphics/numbers/gfx-number-03-v1.png) | Ready for Review |
+| GFX-NUMBER-04 | 4 | [PNG](02-educational-graphics/numbers/gfx-number-04-v1.png) | Ready for Review |
+| GFX-NUMBER-05 | 5 | [PNG](02-educational-graphics/numbers/gfx-number-05-v1.png) | Ready for Review |
+| GFX-NUMBER-06 | 6 | [PNG](02-educational-graphics/numbers/gfx-number-06-v1.png) | Ready for Review |
+| GFX-NUMBER-07 | 7 | [PNG](02-educational-graphics/numbers/gfx-number-07-v1.png) | Ready for Review |
+| GFX-NUMBER-08 | 8 | [PNG](02-educational-graphics/numbers/gfx-number-08-v1.png) | Ready for Review |
+| GFX-NUMBER-09 | 9 | [PNG](02-educational-graphics/numbers/gfx-number-09-v1.png) | Ready for Review |
+| GFX-NUMBER-10 | 10 | [PNG](02-educational-graphics/numbers/gfx-number-10-v1.png) | Ready for Review |
+| GFX-NUMBER-11 | 11 | [PNG](02-educational-graphics/numbers/gfx-number-11-v1.png) | Ready for Review |
+| GFX-NUMBER-12 | 12 | [PNG](02-educational-graphics/numbers/gfx-number-12-v1.png) | Ready for Review |
+| GFX-NUMBER-13 | 13 | [PNG](02-educational-graphics/numbers/gfx-number-13-v1.png) | Ready for Review |
+| GFX-NUMBER-14 | 14 | [PNG](02-educational-graphics/numbers/gfx-number-14-v1.png) | Ready for Review |
+| GFX-NUMBER-15 | 15 | [PNG](02-educational-graphics/numbers/gfx-number-15-v1.png) | Ready for Review |
+| GFX-NUMBER-16 | 16 | [PNG](02-educational-graphics/numbers/gfx-number-16-v1.png) | Ready for Review |
+| GFX-NUMBER-17 | 17 | [PNG](02-educational-graphics/numbers/gfx-number-17-v1.png) | Ready for Review |
+| GFX-NUMBER-18 | 18 | [PNG](02-educational-graphics/numbers/gfx-number-18-v1.png) | Ready for Review |
+| GFX-NUMBER-19 | 19 | [PNG](02-educational-graphics/numbers/gfx-number-19-v1.png) | Ready for Review |
+| GFX-NUMBER-20 | 20 | [PNG](02-educational-graphics/numbers/gfx-number-20-v1.png) | Ready for Review |
+
+Number assets use transparent 1200 × 800 PNGs with Open Sans Bold numerals and matching filled dots in two ten-frames. Zero has no dots. Validate actual files before use.
+
+### Planned categories
+
+Shapes, colors, animals, plants, fruits, vegetables, science, mathematics, geography, and educational infographics remain planned; no separate production assets registered for them yet.
 
 ---
 
@@ -763,56 +821,32 @@ as official production assets.
 
 ---
 
-## 27. CUSTOM AI SKILL REGISTRY
-
-Directory:
+## 27. CUSTOM AI SKILL AND TESTING REGISTRY
 
 [08-skills](08-skills/)
 
-Current Status: Initialized
+| Skill ID | Skill | Version | Status |
+|---|---|---|---|
+| SKILL-001 | [Kaysan 2D Education](08-skills/kaysan-2d-education/SKILL.md) | 1.0 | Packaged locally; local tests completed in part; external runtime not validated |
 
-Installed and Tested Skills: 0
+The final MacBook ZIP was locally inspected: 20 PNG and 12 MD, 32 core files. The ZIP is not registered as a repository export. It contains only the original character library, not the new educational graphics. Known release notes: macOS metadata, out-of-scope registry links, document status alignment.
 
-### Planned Custom Skills
+### Testing evidence (v1.1 after update)
 
-| Proposed Skill ID | Skill Name | Status |
+| ID / document | File | Status |
 |---|---|---|
-| SKILL-001 | Kaysan Character Production | Planned |
-| SKILL-002 | Educational Graphic Production | Planned |
-| SKILL-003 | Educational Storytelling | Planned |
-| SKILL-004 | Storyboard Production | Planned |
-| SKILL-005 | VINI AI STUDIO Multi-Character System | Planned |
+| DOC-TEST-README | [Testing overview](08-skills/kaysan-2d-education/testing/README.md) | Available |
+| TEST-001 | [Asset validation](08-skills/kaysan-2d-education/testing/TEST-001-asset-validation.md) | PASS (local) |
+| TEST-002 | [Asset selection](08-skills/kaysan-2d-education/testing/TEST-002-asset-selection.md) | PASS (local) |
+| TEST-003 | [Poster PDF](08-skills/kaysan-2d-education/testing/TEST-003-poster-huruf-A-Kaysan.pdf) | Ready for Review |
+| TEST-004 | [Flashcard PDF](08-skills/kaysan-2d-education/testing/TEST-004-flashcard-alphabet-A-Z-Kaysan.pdf) | Approved |
+| DOC-TEST-004 | [Alphabet validation](08-skills/kaysan-2d-education/testing/TEST-004-alphabet-validation.md) | PASS (local) |
+| TEST-005 | [Worksheet PDF](08-skills/kaysan-2d-education/testing/TEST-005-worksheet-angka-1-10-Kaysan.pdf) | Approved |
+| DOC-TEST-RESULTS | [Consolidated test results](08-skills/kaysan-2d-education/testing/test-results.md) | Active |
 
-These names are reserved proposals.
+TEST-006 through TEST-010 remain pending; TEST-011 is partial review. All completed tests were performed locally in ChatGPT, not on an installed Claude Skill. Installed and tested external Skills: 0.
 
-No complete skill package is registered
-as installed or tested.
-
-### Available Supporting Components
-
-- Character Identity.
-- Character Master Prompt.
-- Character Style Guide.
-- Master Character References.
-- Individual Expressions.
-- Individual Poses.
-- Color Documentation.
-- Master Asset Registry.
-
-### Pending Skill Components
-
-- Final SKILL.md.
-- Skill directory structure.
-- Packaged reference assets.
-- Asset availability validation.
-- Skill-specific workflow.
-- Installation package.
-- Installation testing.
-- Production testing.
-
-Current assets support skill development,
-but they do not constitute an installed
-Claude AI custom skill.
+Future SKILL-002 (Educational Graphics), SKILL-003 (Storytelling), SKILL-004 (Storyboard) and SKILL-005 (Multi-Character) remain proposals.
 
 ---
 
@@ -848,7 +882,7 @@ and added to the repository.
 
 ## 29. COMPLETE REPOSITORY STRUCTURE
 
-The expected current repository structure
+The target repository structure after this update
 is listed below.
 
     vini-ai-studio/
@@ -891,7 +925,9 @@ is listed below.
     │               └── pose-presenting.png
     │
     ├── 02-educational-graphics/
-    │   └── README.md
+    │   ├── README.md
+    │   ├── alphabet/ (26 PNG + README.md + asset-index.json)
+    │   └── numbers/ (21 PNG + README.md + asset-index.json)
     ├── 03-backgrounds/
     │   └── README.md
     ├── 04-props/
@@ -903,11 +939,14 @@ is listed below.
     ├── 07-prompts/
     │   └── README.md
     ├── 08-skills/
-    │   └── README.md
+    │   ├── README.md
+    │   └── kaysan-2d-education/
+    │       ├── SKILL.md
+    │       └── testing/ (5 MD + 3 PDF)
     └── 09-exports/
         └── README.md
 
-Expected Registered Files: 39
+Expected Registered Files after update: 99
 
 Verify the actual repository inventory
 before using this structure for automated
@@ -1400,10 +1439,14 @@ synchronize custom skills with Claude AI.
 - [x] Character Identity.
 - [x] Character Master Prompt.
 - [x] Character Style Guide.
+- [x] Skill v1.0 local packaging and validation.
+- [x] TEST-004 flashcards and TEST-005 worksheet approved.
+- [x] Alphabet Library uploaded (owner confirmation).
 
 ### Current Development
 
-- [ ] Save and validate Master Asset Registry.
+- [ ] Upload Number Library and review its design.
+- [ ] Update TEST-004 evidence and save registry v1.2.
 - [ ] Align status fields in character documents.
 
 ### Planned Development
@@ -1411,14 +1454,13 @@ synchronize custom skills with Claude AI.
 - [ ] 3D Master Visual Reference.
 - [ ] 3D Turnaround.
 - [ ] Fictional Voice Identity Guide.
-- [ ] Educational Graphic Library.
+- [ ] Additional Educational Graphic collections.
 - [ ] Background Library.
 - [ ] Props Library.
 - [ ] Additional Character Development.
 - [ ] Studio-Wide Style Guide.
 - [ ] Studio Prompt Library.
-- [ ] Claude AI Custom Skill.
-- [ ] Custom Skill Packaging.
+- [ ] Educational Graphics Skill extension and rebuilt package.
 - [ ] Custom Skill Installation.
 - [ ] Custom Skill Testing.
 - [ ] Automated Asset Packaging.
@@ -1432,6 +1474,7 @@ synchronize custom skills with Claude AI.
 |---|---|
 | 1.0 | Initial master registry created |
 | 1.1 | Complete current Kaysan asset and document inventory registered |
+| 1.2 | Alphabet and Numbers collections, local Skill and test documentation; target inventory after update |
 
 ### Registry Maintenance
 
@@ -1456,7 +1499,7 @@ Studio: VINI AI STUDIO
 
 Repository: vini-ai-studio
 
-Registry Version: 1.1
+Registry Version: 1.2
 
 Developed Characters: 1
 
@@ -1470,11 +1513,21 @@ Individual Expressions: 5
 
 Individual Poses: 9
 
-Total PNG Assets: 20
+Character PNG Assets: 20
 
-Total Markdown Documents: 19
+Alphabet PNG Assets: 26
 
-Total Registered Files: 39
+Number PNG Assets: 21
+
+Target Total PNG Assets: 67
+
+Target Total Markdown Documents: 27
+
+Target Testing PDF: 3
+
+Target JSON Indexes: 2
+
+Target Total Registered Files: 99
 
 Character Identity: Approved
 
@@ -1486,9 +1539,9 @@ Character Style Guide: Approved
 
 Voice Identity: Planned
 
-Educational Graphic Library: Initialized
+Educational Graphic Library: Active
 
-Claude AI Custom Skill: Planned
+Claude AI Custom Skill: v1.0 packaged locally; external runtime not validated
 
 Installed and Tested Custom Skills: 0
 
