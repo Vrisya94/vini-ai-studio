@@ -4,7 +4,7 @@
 ## Central Creative Asset Management System
 
 Document ID: VINI-MASTER-REGISTRY
-Registry Version: 2.0
+Registry Version: 2.1
 Studio: VINI AI STUDIO
 Status: Active
 Language: English / Indonesian
@@ -52,7 +52,7 @@ repository contents.
 | Primary Purpose | Educational Content Production |
 | Primary Language | Indonesian |
 | Secondary Language | English |
-| Registry Version | 2.0 |
+| Registry Version | 2.1 |
 | Development Status | Active |
 | Repository Visibility | Private - intended configuration |
 | Target Integration | Claude AI Custom Skills |
@@ -79,20 +79,25 @@ before distributing any assets.
 | Fruit PNG Assets | 20 |
 | Vegetable PNG Assets | 18 |
 | Animal PNG Assets | 102 |
-| Total PNG Assets | 231 |
+| Plant PNG Assets | 18 |
+| Educational Graphic PNG Assets | 229 |
+| Background PNG Assets | 9 |
+| Total PNG Assets | 258 |
 | Root Markdown Documents | 2 |
 | Master Folder README Documents | 9 |
 | Character-Level Documents | 4 |
 | 2D Library Documents | 4 |
 | Skill Markdown | 1 |
 | Testing Markdown | 5 |
-| Educational Graphic Markdown | 7 |
-| Total Markdown Documents | 32 |
+| Educational Graphic Markdown | 8 |
+| Background Collection Markdown | 1 |
+| Total Markdown Documents | 34 |
 | Testing PDF | 3 |
-| Graphic JSON Indexes | 7 |
-| Total Registered Files | 273 |
+| Graphic JSON Indexes | 8 |
+| Background JSON Indexes | 1 |
+| Total Registered Files | 304 |
 
-Registry v1.9 recorded a target of 255 files. The owner confirmed Batch 5 upload, design approval and registry v1.9. Batch 6 adds 18 PNGs; the existing Animal README and JSON index are replaced, not added. Target inventory: 273 files. Batch 6 upload and approval remain pending. Verify actual repository contents. The original 32-file runtime Skill ZIP remains unchanged.
+Registry v2.0 recorded a target of 273 files. The owner confirmed Animal Batch 6 upload and approval, registry v2.0, and Plant Library upload and approval (20 files). Background Library adds 11 files in 03-backgrounds/environments/; the existing parent README remains unchanged. Target inventory: 304 files. Background upload and approval remain pending. These totals are projections, not a live repository scan. The original 32-file runtime Skill ZIP remains unchanged.
 
 Actual files should be verified before
 production or skill packaging.
@@ -105,7 +110,7 @@ production or skill packaging.
 |---|---|---|---|
 | DIR-001 | [01-characters](01-characters/) | Character Library | Active |
 | DIR-002 | [02-educational-graphics](02-educational-graphics/) | Educational Graphics | Active |
-| DIR-003 | [03-backgrounds](03-backgrounds/) | Background Library | Initialized |
+| DIR-003 | [03-backgrounds](03-backgrounds/) | Background Library | Active development |
 | DIR-004 | [04-props](04-props/) | Props and Objects | Initialized |
 | DIR-005 | [05-audio](05-audio/) | Audio Library | Initialized |
 | DIR-006 | [06-style-guides](06-style-guides/) | Studio Style Guides | Initialized |
@@ -532,7 +537,7 @@ Total 2D Library Documents: 4
 | 2D Library Documents | 4 |
 | Total (original studio and character documents only) | 19 |
 
-Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, and 7 educational graphic READMEs. Target total Markdown: 32.
+Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, 8 educational graphic READMEs, and 1 background collection README. Target total Markdown: 34.
 
 ---
 
@@ -548,9 +553,10 @@ Additional Markdown documents after this update: 1 Skill instruction, 5 testing 
 | GFX-SHAPES | 2D shapes | 12 | 1.0 | Approved; owner confirmed upload |
 | GFX-FRUITS | Fruits (10 concepts; 2 variants each) | 20 | 1.1 | Approved; both batches uploaded (owner confirmation) |
 | GFX-VEGETABLES | Vegetables (9 concepts; 2 variants each) | 18 | 1.0 | Approved; owner confirmed upload |
-| GFX-ANIMALS | Animals Batches 1–6 (51 concepts; 2 variants each) | 102 | 1.5 | Batches 1–5 Approved; Batch 6 Ready for Review; upload pending |
+| GFX-ANIMALS | Animals Batches 1–6 (51 concepts; 2 variants each) | 102 | 1.5 | Approved; all six batches uploaded (owner confirmation) |
+| GFX-PLANTS | Plants (9 concepts; 2 variants each) | 18 | 1.0 | Approved; owner confirmed upload |
 
-Target total: 211 educational graphic PNGs (193 confirmed by owner before Animal Batch 6 upload). No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
+Target total: 229 educational graphic PNGs (owner confirmed uploads). No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
 
 ### Alphabet references
 
@@ -751,49 +757,69 @@ Vegetable grouping is culinary, not botanical. Owner approved the collection.
 | GFX-ANIMAL-FLY | Lalat | Fly | [PNG](02-educational-graphics/animals/gfx-animal-fly-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-fly-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-MOSQUITO | Nyamuk | Mosquito | [PNG](02-educational-graphics/animals/gfx-animal-mosquito-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-mosquito-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-DRAGONFLY | Capung | Dragonfly | [PNG](02-educational-graphics/animals/gfx-animal-dragonfly-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-dragonfly-bilingual-v1.png) | Approved |
-| GFX-ANIMAL-CROCODILE | Buaya | Crocodile | [PNG](02-educational-graphics/animals/gfx-animal-crocodile-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-crocodile-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-SNAKE | Ular | Snake | [PNG](02-educational-graphics/animals/gfx-animal-snake-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-snake-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-TORTOISE | Kura-kura Darat | Tortoise | [PNG](02-educational-graphics/animals/gfx-animal-tortoise-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-tortoise-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-CHAMELEON | Bunglon | Chameleon | [PNG](02-educational-graphics/animals/gfx-animal-chameleon-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-chameleon-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-KOMODO-DRAGON | Komodo | Komodo Dragon | [PNG](02-educational-graphics/animals/gfx-animal-komodo-dragon-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-komodo-dragon-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-GECKO | Tokek | Gecko | [PNG](02-educational-graphics/animals/gfx-animal-gecko-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-gecko-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-FROG | Katak | Frog | [PNG](02-educational-graphics/animals/gfx-animal-frog-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-frog-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-TOAD | Kodok | Toad | [PNG](02-educational-graphics/animals/gfx-animal-toad-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-toad-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-SALAMANDER | Salamander | Salamander | [PNG](02-educational-graphics/animals/gfx-animal-salamander-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-salamander-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-CROCODILE | Buaya | Crocodile | [PNG](02-educational-graphics/animals/gfx-animal-crocodile-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-crocodile-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-SNAKE | Ular | Snake | [PNG](02-educational-graphics/animals/gfx-animal-snake-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-snake-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-TORTOISE | Kura-kura Darat | Tortoise | [PNG](02-educational-graphics/animals/gfx-animal-tortoise-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-tortoise-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-CHAMELEON | Bunglon | Chameleon | [PNG](02-educational-graphics/animals/gfx-animal-chameleon-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-chameleon-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-KOMODO-DRAGON | Komodo | Komodo Dragon | [PNG](02-educational-graphics/animals/gfx-animal-komodo-dragon-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-komodo-dragon-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-GECKO | Tokek | Gecko | [PNG](02-educational-graphics/animals/gfx-animal-gecko-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-gecko-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-FROG | Katak | Frog | [PNG](02-educational-graphics/animals/gfx-animal-frog-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-frog-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-TOAD | Kodok | Toad | [PNG](02-educational-graphics/animals/gfx-animal-toad-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-toad-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-SALAMANDER | Salamander | Salamander | [PNG](02-educational-graphics/animals/gfx-animal-salamander-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-salamander-bilingual-v1.png) | Approved |
 
-Domestic/pet group: cat, dog, rabbit. Farm group: cow, goat, chicken. Wild group: lion, elephant, giraffe, tiger, zebra, monkey, rhinoceros, hippopotamus, bear. Marine group: dolphin, whale, shark, octopus, crab, sea turtle, clownfish, jellyfish, sea star. Birds group: parrot, owl, eagle, peacock, penguin, duck, flamingo, pigeon, sparrow. Insects group: butterfly, bee, ant, ladybug, beetle, grasshopper, fly, mosquito, dragonfly. Reptiles group: crocodile, snake, tortoise, chameleon, Komodo dragon, gecko. Amphibians group: frog, toad, salamander. Groups are practical educational categories and can overlap. Ladybugs are beetles; toads are frogs in the broad biological sense; sea turtles remain in the marine group. Batches 1–5 owner-approved; Batch 6 locally prepared, awaiting upload and review. Batches 3–6 use original gradient vector illustrations rather than the earlier AI-generated glossy raster style.
+Domestic/pet group: cat, dog, rabbit. Farm group: cow, goat, chicken. Wild group: lion, elephant, giraffe, tiger, zebra, monkey, rhinoceros, hippopotamus, bear. Marine group: dolphin, whale, shark, octopus, crab, sea turtle, clownfish, jellyfish, sea star. Birds group: parrot, owl, eagle, peacock, penguin, duck, flamingo, pigeon, sparrow. Insects group: butterfly, bee, ant, ladybug, beetle, grasshopper, fly, mosquito, dragonfly. Reptiles group: crocodile, snake, tortoise, chameleon, Komodo dragon, gecko. Amphibians group: frog, toad, salamander. Groups are practical educational categories and can overlap. Ladybugs are beetles; toads are frogs in the broad biological sense; sea turtles remain in the marine group. Batches 1–6 uploaded and owner-approved. Batches 3–6 use original gradient vector illustrations rather than the earlier AI-generated glossy raster style.
+
+### Plant references
+
+- [README](02-educational-graphics/plants/README.md)
+- [JSON asset index](02-educational-graphics/plants/asset-index.json)
+
+| Concept ID | Indonesian | English | Illustration | Bilingual | Status |
+|---|---|---|---|---|---|
+| GFX-PLANT-SUNFLOWER | Bunga Matahari | Sunflower | [PNG](02-educational-graphics/plants/gfx-plant-sunflower-v1.png) | [PNG](02-educational-graphics/plants/gfx-plant-sunflower-bilingual-v1.png) | Approved |
+| GFX-PLANT-ROSE | Mawar | Rose | [PNG](02-educational-graphics/plants/gfx-plant-rose-v1.png) | [PNG](02-educational-graphics/plants/gfx-plant-rose-bilingual-v1.png) | Approved |
+| GFX-PLANT-CACTUS | Kaktus | Cactus | [PNG](02-educational-graphics/plants/gfx-plant-cactus-v1.png) | [PNG](02-educational-graphics/plants/gfx-plant-cactus-bilingual-v1.png) | Approved |
+| GFX-PLANT-COCONUT-TREE | Pohon Kelapa | Coconut Tree | [PNG](02-educational-graphics/plants/gfx-plant-coconut-tree-v1.png) | [PNG](02-educational-graphics/plants/gfx-plant-coconut-tree-bilingual-v1.png) | Approved |
+| GFX-PLANT-APPLE-TREE | Pohon Apel | Apple Tree | [PNG](02-educational-graphics/plants/gfx-plant-apple-tree-v1.png) | [PNG](02-educational-graphics/plants/gfx-plant-apple-tree-bilingual-v1.png) | Approved |
+| GFX-PLANT-RICE | Padi | Rice Plant | [PNG](02-educational-graphics/plants/gfx-plant-rice-v1.png) | [PNG](02-educational-graphics/plants/gfx-plant-rice-bilingual-v1.png) | Approved |
+| GFX-PLANT-BANANA-PLANT | Tanaman Pisang | Banana Plant | [PNG](02-educational-graphics/plants/gfx-plant-banana-plant-v1.png) | [PNG](02-educational-graphics/plants/gfx-plant-banana-plant-bilingual-v1.png) | Approved |
+| GFX-PLANT-FERN | Pakis | Fern | [PNG](02-educational-graphics/plants/gfx-plant-fern-v1.png) | [PNG](02-educational-graphics/plants/gfx-plant-fern-bilingual-v1.png) | Approved |
+| GFX-PLANT-BAMBOO | Bambu | Bamboo | [PNG](02-educational-graphics/plants/gfx-plant-bamboo-v1.png) | [PNG](02-educational-graphics/plants/gfx-plant-bamboo-bilingual-v1.png) | Approved |
 
 ### Planned categories
 
-Plants, science, mathematics, geography and educational infographics remain planned; no additional production assets registered for them yet.
+Science, mathematics, geography and educational infographics remain planned; no additional production assets registered for them yet.
 
 ---
 
 ## 20. BACKGROUND ASSET REGISTRY
 
-Directory:
+Directory: [03-backgrounds](03-backgrounds/)
 
-[03-backgrounds](03-backgrounds/)
+Collection: BG-ENVIRONMENTS — Version 1.0
 
-Current Status: Initialized
+Current Status: Ready for Review; upload pending
 
-Registered Background Images: 0
+Registered Background Images (target): 9
 
-### Planned Environment Categories
+- [Collection README](03-backgrounds/environments/README.md)
+- [JSON asset index](03-backgrounds/environments/asset-index.json)
 
-- Classroom.
-- Reading corner.
-- Home.
-- School.
-- Library.
-- Garden.
-- Woodland.
-- Playground.
-- Nature.
-- Abstract educational backgrounds.
+All backgrounds are opaque 1920 × 1080 PNGs, 16:9, without characters, lettering or watermarks. Original programmatically drawn vector illustrations with soft gradients. Each is a static scene, not a layered animation asset.
 
-Register each actual background image
-after creation and review.
+| Asset ID | Indonesian | English | Image | Status |
+|---|---|---|---|---|
+| BG-INDOOR-CLASSROOM | Ruang Kelas | Classroom | [PNG](03-backgrounds/environments/bg-indoor-classroom-v1.png) | Ready for Review |
+| BG-INDOOR-PLAYROOM | Ruang Bermain | Playroom | [PNG](03-backgrounds/environments/bg-indoor-playroom-v1.png) | Ready for Review |
+| BG-NATURE-GARDEN | Taman | Garden | [PNG](03-backgrounds/environments/bg-nature-garden-v1.png) | Ready for Review |
+| BG-NATURE-FOREST | Hutan | Forest | [PNG](03-backgrounds/environments/bg-nature-forest-v1.png) | Ready for Review |
+| BG-NATURE-FARM | Peternakan | Farm | [PNG](03-backgrounds/environments/bg-nature-farm-v1.png) | Ready for Review |
+| BG-MARINE-UNDERWATER | Bawah Laut | Underwater | [PNG](03-backgrounds/environments/bg-marine-underwater-v1.png) | Ready for Review |
+| BG-NATURE-BEACH | Pantai | Beach | [PNG](03-backgrounds/environments/bg-nature-beach-v1.png) | Ready for Review |
+| BG-NATURE-RICE-FIELD | Persawahan | Rice Field | [PNG](03-backgrounds/environments/bg-nature-rice-field-v1.png) | Ready for Review |
+| BG-INDOOR-EDUCATIONAL-STUDIO | Studio Edukasi | Educational Studio | [PNG](03-backgrounds/environments/bg-indoor-educational-studio-v1.png) | Ready for Review |
+
+Use the background as the bottom layer, place approved transparent character/graphic assets above it, and add lesson text separately. Verify contrast and composition before export. Do not overwrite source files.
 
 ---
 
@@ -1088,9 +1114,11 @@ is listed below.
     │   ├── shapes/ (12 PNG + README.md + asset-index.json)
     │   ├── fruits/ (20 PNG + README.md + asset-index.json)
     │   ├── vegetables/ (18 PNG + README.md + asset-index.json)
-    │   └── animals/ (102 PNG + README.md + asset-index.json)
+    │   ├── animals/ (102 PNG + README.md + asset-index.json)
+    │   └── plants/ (18 PNG + README.md + asset-index.json)
     ├── 03-backgrounds/
-    │   └── README.md
+    │   ├── README.md
+    │   └── environments/ (9 PNG + README.md + asset-index.json)
     ├── 04-props/
     │   └── README.md
     ├── 05-audio/
@@ -1107,7 +1135,7 @@ is listed below.
     └── 09-exports/
         └── README.md
 
-Expected Registered Files after update: 273
+Expected Registered Files after update: 304
 
 Verify the actual repository inventory
 before using this structure for automated
@@ -1359,8 +1387,7 @@ Existing asset:
 
 01-characters/CHAR-001/2D/poses/pose-walking.png
 
-The background and animal graphics
-must be checked separately.
+Select a background from 03-backgrounds/environments/ and an animal from the approved Animal Library. Verify file availability and review status separately.
 
 ### Example D — Animation Request
 
@@ -1619,10 +1646,13 @@ synchronize custom skills with Claude AI.
 
 - [x] Animal Batch 5 uploaded and design approved; registry v1.9 saved (owner confirmation).
 
+- [x] Animal Batch 6 uploaded and design approved; registry v2.0 saved (owner confirmation).
+- [x] Plant Library uploaded and design approved (owner confirmation).
+
 ### Current Development
 
-- [ ] Upload Animal Batch 6 and review its design.
-- [ ] Save and verify registry v2.0.
+- [ ] Upload Background Library v1.0 and review its design.
+- [ ] Save and verify registry v2.1.
 - [ ] Align status fields in character documents.
 
 ### Planned Development
@@ -1631,7 +1661,7 @@ synchronize custom skills with Claude AI.
 - [ ] 3D Turnaround.
 - [ ] Fictional Voice Identity Guide.
 - [ ] Additional Educational Graphic collections.
-- [ ] Background Library.
+- [ ] Additional backgrounds and layered parallax scenes.
 - [ ] Props Library.
 - [ ] Additional Character Development.
 - [ ] Studio-Wide Style Guide.
@@ -1659,6 +1689,7 @@ synchronize custom skills with Claude AI.
 | 1.8 | Marine Animals Batch 3 approval; Birds Batch 4 registration; target inventory of 237 files |
 | 1.9 | Birds Batch 4 approval; Insects Batch 5 registration; target inventory of 255 files |
 | 2.0 | Insects Batch 5 approval; Reptiles & Amphibians Batch 6 registration; target inventory of 273 files |
+| 2.1 | Animal Batch 6 and Plant Library approvals; Background Library registration; target inventory of 304 files |
 
 ### Registry Maintenance
 
@@ -1683,7 +1714,7 @@ Studio: VINI AI STUDIO
 
 Repository: vini-ai-studio
 
-Registry Version: 2.0
+Registry Version: 2.1
 
 Developed Characters: 1
 
@@ -1713,15 +1744,21 @@ Vegetable PNG Assets: 18
 
 Animal PNG Assets: 102
 
-Target Total PNG Assets: 231
+Plant PNG Assets: 18
 
-Target Total Markdown Documents: 32
+Educational Graphic PNG Assets: 229
+
+Background PNG Assets: 9
+
+Target Total PNG Assets: 258
+
+Target Total Markdown Documents: 34
 
 Target Testing PDF: 3
 
-Target JSON Indexes: 7
+Target JSON Indexes: 9
 
-Target Total Registered Files: 273
+Target Total Registered Files: 304
 
 Character Identity: Approved
 
