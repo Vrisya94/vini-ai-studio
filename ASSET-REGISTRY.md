@@ -4,7 +4,7 @@
 ## Central Creative Asset Management System
 
 Document ID: VINI-MASTER-REGISTRY
-Registry Version: 1.6
+Registry Version: 1.7
 Studio: VINI AI STUDIO
 Status: Active
 Language: English / Indonesian
@@ -52,7 +52,7 @@ repository contents.
 | Primary Purpose | Educational Content Production |
 | Primary Language | Indonesian |
 | Secondary Language | English |
-| Registry Version | 1.6 |
+| Registry Version | 1.7 |
 | Development Status | Active |
 | Repository Visibility | Private - intended configuration |
 | Target Integration | Claude AI Custom Skills |
@@ -78,8 +78,8 @@ before distributing any assets.
 | Shape PNG Assets | 12 |
 | Fruit PNG Assets | 20 |
 | Vegetable PNG Assets | 18 |
-| Animal PNG Assets | 30 |
-| Total PNG Assets | 159 |
+| Animal PNG Assets | 48 |
+| Total PNG Assets | 177 |
 | Root Markdown Documents | 2 |
 | Master Folder README Documents | 9 |
 | Character-Level Documents | 4 |
@@ -90,9 +90,9 @@ before distributing any assets.
 | Total Markdown Documents | 32 |
 | Testing PDF | 3 |
 | Graphic JSON Indexes | 7 |
-| Total Registered Files | 201 |
+| Total Registered Files | 219 |
 
-Registry v1.5 recorded a target of 183 files. The owner confirmed Animal Batch 1 upload and approval and registry v1.5. Batch 2 adds 18 PNGs; the existing Animal README and JSON index are replaced, not added. Target inventory: 201 files. Batch 2 upload and approval remain pending. Verify the actual repository contents. The original 32-file runtime Skill ZIP remains unchanged.
+Registry v1.6 recorded a target of 201 files. The owner confirmed Batch 2 upload, design approval and registry v1.6. Batch 3 adds 18 PNGs; the existing Animal README and JSON index are replaced, not added. Target inventory: 219 files. Batch 3 upload and approval remain pending. Verify actual repository contents. The original 32-file runtime Skill ZIP remains unchanged.
 
 Actual files should be verified before
 production or skill packaging.
@@ -548,9 +548,9 @@ Additional Markdown documents after this update: 1 Skill instruction, 5 testing 
 | GFX-SHAPES | 2D shapes | 12 | 1.0 | Approved; owner confirmed upload |
 | GFX-FRUITS | Fruits (10 concepts; 2 variants each) | 20 | 1.1 | Approved; both batches uploaded (owner confirmation) |
 | GFX-VEGETABLES | Vegetables (9 concepts; 2 variants each) | 18 | 1.0 | Approved; owner confirmed upload |
-| GFX-ANIMALS | Animals Batches 1–2 (15 concepts; 2 variants each) | 30 | 1.1 | Batch 1 Approved; Batch 2 Ready for Review; upload pending |
+| GFX-ANIMALS | Animals Batches 1–3 (24 concepts; 2 variants each) | 48 | 1.2 | Batches 1–2 Approved; Batch 3 Ready for Review; upload pending |
 
-Target total: 139 educational graphic PNGs (121 confirmed by owner before Animal Batch 2 upload). No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
+Target total: 157 educational graphic PNGs (139 confirmed by owner before Animal Batch 3 upload). No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
 
 ### Alphabet references
 
@@ -702,7 +702,7 @@ Each concept has a plain and bilingual transparent PNG. Both batches were upload
 
 Vegetable grouping is culinary, not botanical. Owner approved the collection.
 
-### Animal Library references (Batches 1–2)
+### Animal Library references (Batches 1–3)
 
 - [README](02-educational-graphics/animals/README.md)
 - [JSON asset index](02-educational-graphics/animals/asset-index.json)
@@ -715,22 +715,30 @@ Vegetable grouping is culinary, not botanical. Owner approved the collection.
 | GFX-ANIMAL-COW | Sapi | Cow | [PNG](02-educational-graphics/animals/gfx-animal-cow-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-cow-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-GOAT | Kambing | Goat | [PNG](02-educational-graphics/animals/gfx-animal-goat-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-goat-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-CHICKEN | Ayam | Chicken | [PNG](02-educational-graphics/animals/gfx-animal-chicken-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-chicken-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-LION | Singa | Lion | [PNG](02-educational-graphics/animals/gfx-animal-lion-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-lion-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-ELEPHANT | Gajah | Elephant | [PNG](02-educational-graphics/animals/gfx-animal-elephant-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-elephant-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-GIRAFFE | Jerapah | Giraffe | [PNG](02-educational-graphics/animals/gfx-animal-giraffe-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-giraffe-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-TIGER | Harimau | Tiger | [PNG](02-educational-graphics/animals/gfx-animal-tiger-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-tiger-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-ZEBRA | Zebra | Zebra | [PNG](02-educational-graphics/animals/gfx-animal-zebra-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-zebra-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-MONKEY | Monyet | Monkey | [PNG](02-educational-graphics/animals/gfx-animal-monkey-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-monkey-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-RHINOCEROS | Badak | Rhinoceros | [PNG](02-educational-graphics/animals/gfx-animal-rhinoceros-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-rhinoceros-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-HIPPOPOTAMUS | Kuda Nil | Hippopotamus | [PNG](02-educational-graphics/animals/gfx-animal-hippopotamus-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-hippopotamus-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-BEAR | Beruang | Bear | [PNG](02-educational-graphics/animals/gfx-animal-bear-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-bear-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-DOLPHIN | Lumba-lumba | Dolphin | [PNG](02-educational-graphics/animals/gfx-animal-dolphin-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-dolphin-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-WHALE | Paus | Whale | [PNG](02-educational-graphics/animals/gfx-animal-whale-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-whale-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-SHARK | Hiu | Shark | [PNG](02-educational-graphics/animals/gfx-animal-shark-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-shark-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-OCTOPUS | Gurita | Octopus | [PNG](02-educational-graphics/animals/gfx-animal-octopus-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-octopus-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-CRAB | Kepiting | Crab | [PNG](02-educational-graphics/animals/gfx-animal-crab-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-crab-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-SEA-TURTLE | Penyu | Sea Turtle | [PNG](02-educational-graphics/animals/gfx-animal-sea-turtle-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-sea-turtle-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-CLOWNFISH | Ikan Badut | Clownfish | [PNG](02-educational-graphics/animals/gfx-animal-clownfish-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-clownfish-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-JELLYFISH | Ubur-ubur | Jellyfish | [PNG](02-educational-graphics/animals/gfx-animal-jellyfish-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-jellyfish-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-SEA-STAR | Bintang Laut | Sea Star | [PNG](02-educational-graphics/animals/gfx-animal-sea-star-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-sea-star-bilingual-v1.png) | Ready for Review |
 
-| GFX-ANIMAL-LION | Singa | Lion | [PNG](02-educational-graphics/animals/gfx-animal-lion-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-lion-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-ELEPHANT | Gajah | Elephant | [PNG](02-educational-graphics/animals/gfx-animal-elephant-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-elephant-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-GIRAFFE | Jerapah | Giraffe | [PNG](02-educational-graphics/animals/gfx-animal-giraffe-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-giraffe-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-TIGER | Harimau | Tiger | [PNG](02-educational-graphics/animals/gfx-animal-tiger-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-tiger-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-ZEBRA | Zebra | Zebra | [PNG](02-educational-graphics/animals/gfx-animal-zebra-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-zebra-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-MONKEY | Monyet | Monkey | [PNG](02-educational-graphics/animals/gfx-animal-monkey-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-monkey-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-RHINOCEROS | Badak | Rhinoceros | [PNG](02-educational-graphics/animals/gfx-animal-rhinoceros-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-rhinoceros-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-HIPPOPOTAMUS | Kuda Nil | Hippopotamus | [PNG](02-educational-graphics/animals/gfx-animal-hippopotamus-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-hippopotamus-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-BEAR | Beruang | Bear | [PNG](02-educational-graphics/animals/gfx-animal-bear-v1.png) | [PNG](02-educational-graphics/animals/gfx-animal-bear-bilingual-v1.png) | Ready for Review |
-
-Domestic/pet group: cat, dog, rabbit. Farm group: cow, goat, chicken. Wild group: lion, elephant, giraffe, tiger, zebra, monkey, rhinoceros, hippopotamus, bear. Groups are practical educational categories, not taxonomy. Batch 1 owner-approved; Batch 2 locally prepared, awaiting upload and review.
+Domestic/pet group: cat, dog, rabbit. Farm group: cow, goat, chicken. Wild group: lion, elephant, giraffe, tiger, zebra, monkey, rhinoceros, hippopotamus, bear. Marine group: dolphin, whale, shark, octopus, crab, sea turtle, clownfish, jellyfish, sea star. Groups are practical educational categories, not taxonomy. Batches 1–2 owner-approved; Batch 3 locally prepared, awaiting upload and review. Batch 3 uses original gradient vector illustrations rather than the earlier AI-generated glossy raster style.
 
 ### Planned categories
 
-Additional animal groups (marine, birds, insects, reptiles and amphibians), plants, science, mathematics, geography and educational infographics remain planned; no additional production assets registered for them yet.
+Additional animal groups (birds, insects, reptiles and amphibians), plants, science, mathematics, geography and educational infographics remain planned; no additional production assets registered for them yet.
 
 ---
 
@@ -1053,7 +1061,7 @@ is listed below.
     │   ├── shapes/ (12 PNG + README.md + asset-index.json)
     │   ├── fruits/ (20 PNG + README.md + asset-index.json)
     │   ├── vegetables/ (18 PNG + README.md + asset-index.json)
-    │   └── animals/ (30 PNG + README.md + asset-index.json)
+    │   └── animals/ (48 PNG + README.md + asset-index.json)
     ├── 03-backgrounds/
     │   └── README.md
     ├── 04-props/
@@ -1072,7 +1080,7 @@ is listed below.
     └── 09-exports/
         └── README.md
 
-Expected Registered Files after update: 201
+Expected Registered Files after update: 219
 
 Verify the actual repository inventory
 before using this structure for automated
@@ -1576,10 +1584,12 @@ synchronize custom skills with Claude AI.
 - [x] Vegetable Library uploaded and design approved (owner confirmation).
 - [x] Animal Batch 1 uploaded and design approved; registry v1.5 saved (owner confirmation).
 
+- [x] Animal Batch 2 uploaded and design approved; registry v1.6 saved (owner confirmation).
+
 ### Current Development
 
-- [ ] Upload Animal Batch 2 and review its design.
-- [ ] Save and verify registry v1.6.
+- [ ] Upload Animal Batch 3 and review its design.
+- [ ] Save and verify registry v1.7.
 - [ ] Align status fields in character documents.
 
 ### Planned Development
@@ -1612,6 +1622,7 @@ synchronize custom skills with Claude AI.
 | 1.4 | Shape and Fruit Batch 1 approvals; Fruit Batch 2 registration; target inventory of 149 files |
 | 1.5 | Fruit Batch 2 and Vegetable approvals; Animal Batch 1 registration; target inventory of 183 files |
 | 1.6 | Animal Batch 1 approval; Wild Animals Batch 2 registration; target inventory of 201 files |
+| 1.7 | Wild Animals Batch 2 approval; Marine Animals Batch 3 registration; target inventory of 219 files |
 
 ### Registry Maintenance
 
@@ -1636,7 +1647,7 @@ Studio: VINI AI STUDIO
 
 Repository: vini-ai-studio
 
-Registry Version: 1.6
+Registry Version: 1.7
 
 Developed Characters: 1
 
@@ -1664,9 +1675,9 @@ Fruit PNG Assets: 20
 
 Vegetable PNG Assets: 18
 
-Animal PNG Assets: 30
+Animal PNG Assets: 48
 
-Target Total PNG Assets: 159
+Target Total PNG Assets: 177
 
 Target Total Markdown Documents: 32
 
@@ -1674,7 +1685,7 @@ Target Testing PDF: 3
 
 Target JSON Indexes: 7
 
-Target Total Registered Files: 201
+Target Total Registered Files: 219
 
 Character Identity: Approved
 
