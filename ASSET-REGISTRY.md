@@ -4,7 +4,7 @@
 ## Central Creative Asset Management System
 
 Document ID: VINI-MASTER-REGISTRY
-Registry Version: 1.2
+Registry Version: 1.3
 Studio: VINI AI STUDIO
 Status: Active
 Language: English / Indonesian
@@ -52,7 +52,7 @@ repository contents.
 | Primary Purpose | Educational Content Production |
 | Primary Language | Indonesian |
 | Secondary Language | English |
-| Registry Version | 1.2 |
+| Registry Version | 1.3 |
 | Development Status | Active |
 | Repository Visibility | Private - intended configuration |
 | Target Integration | Claude AI Custom Skills |
@@ -74,20 +74,22 @@ before distributing any assets.
 | Character PNG Assets | 20 |
 | Alphabet PNG Assets | 26 |
 | Number PNG Assets | 21 |
-| Total PNG Assets | 67 |
+| Color PNG Assets | 12 |
+| Shape PNG Assets | 12 |
+| Total PNG Assets | 91 |
 | Root Markdown Documents | 2 |
 | Master Folder README Documents | 9 |
 | Character-Level Documents | 4 |
 | 2D Library Documents | 4 |
 | Skill Markdown | 1 |
 | Testing Markdown | 5 |
-| Educational Graphic Markdown | 2 |
-| Total Markdown Documents | 27 |
+| Educational Graphic Markdown | 4 |
+| Total Markdown Documents | 29 |
 | Testing PDF | 3 |
-| Graphic JSON Indexes | 2 |
-| Total Registered Files | 99 |
+| Graphic JSON Indexes | 4 |
+| Total Registered Files | 127 |
 
-This inventory is the target after uploading the Number Library and TEST-004 documentation (registry v1.2). Prior confirmed inventory is 74 files; 25 files are added in this update. Verify the target count against the actual repository. The original 32-file runtime Skill ZIP remains unchanged.
+Registry v1.2 recorded 99 files. The owner confirmed the Number Library, TEST-004 update and registry v1.2, then confirmed the 14-file Color Library and approved both Number and Color designs. The resulting expected inventory is 113 files. Adding the 14-file Shape Library yields the target of 127 files; Shape upload and approval remain pending at preparation. Verify actual repository contents. The original 32-file runtime Skill ZIP remains unchanged.
 
 Actual files should be verified before
 production or skill packaging.
@@ -527,7 +529,7 @@ Total 2D Library Documents: 4
 | 2D Library Documents | 4 |
 | Total (original studio and character documents only) | 19 |
 
-Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, and 2 educational graphic READMEs. Target total Markdown: 27.
+Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, and 4 educational graphic READMEs. Target total Markdown: 29.
 
 ---
 
@@ -538,9 +540,11 @@ Additional Markdown documents after this update: 1 Skill instruction, 5 testing 
 | Collection ID | Collection | PNG count | Version | Status |
 |---|---|---:|---|---|
 | GFX-ALPHABET | Alphabet A–Z | 26 | 1.0 | Available; owner reported upload; TEST-004 approved |
-| GFX-NUMBERS | Numbers 0–20 | 21 | 1.0 | Ready for Review; upload required for this registry update |
+| GFX-NUMBERS | Numbers 0–20 | 21 | 1.0 | Approved; owner confirmed upload |
+| GFX-COLORS | Colors | 12 | 1.0 | Approved; owner confirmed upload |
+| GFX-SHAPES | 2D shapes | 12 | 1.0 | Ready for Review; upload pending at preparation |
 
-Target total: 47 educational graphic PNGs. No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
+Target total: 71 educational graphic PNGs (59 confirmed by owner before Shape upload). No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
 
 ### Alphabet references
 
@@ -583,33 +587,79 @@ Target total: 47 educational graphic PNGs. No character is embedded in these ass
 
 | Asset ID | Numeral and dot count | File | Status |
 |---|---:|---|---|
-| GFX-NUMBER-00 | 0 | [PNG](02-educational-graphics/numbers/gfx-number-00-v1.png) | Ready for Review |
-| GFX-NUMBER-01 | 1 | [PNG](02-educational-graphics/numbers/gfx-number-01-v1.png) | Ready for Review |
-| GFX-NUMBER-02 | 2 | [PNG](02-educational-graphics/numbers/gfx-number-02-v1.png) | Ready for Review |
-| GFX-NUMBER-03 | 3 | [PNG](02-educational-graphics/numbers/gfx-number-03-v1.png) | Ready for Review |
-| GFX-NUMBER-04 | 4 | [PNG](02-educational-graphics/numbers/gfx-number-04-v1.png) | Ready for Review |
-| GFX-NUMBER-05 | 5 | [PNG](02-educational-graphics/numbers/gfx-number-05-v1.png) | Ready for Review |
-| GFX-NUMBER-06 | 6 | [PNG](02-educational-graphics/numbers/gfx-number-06-v1.png) | Ready for Review |
-| GFX-NUMBER-07 | 7 | [PNG](02-educational-graphics/numbers/gfx-number-07-v1.png) | Ready for Review |
-| GFX-NUMBER-08 | 8 | [PNG](02-educational-graphics/numbers/gfx-number-08-v1.png) | Ready for Review |
-| GFX-NUMBER-09 | 9 | [PNG](02-educational-graphics/numbers/gfx-number-09-v1.png) | Ready for Review |
-| GFX-NUMBER-10 | 10 | [PNG](02-educational-graphics/numbers/gfx-number-10-v1.png) | Ready for Review |
-| GFX-NUMBER-11 | 11 | [PNG](02-educational-graphics/numbers/gfx-number-11-v1.png) | Ready for Review |
-| GFX-NUMBER-12 | 12 | [PNG](02-educational-graphics/numbers/gfx-number-12-v1.png) | Ready for Review |
-| GFX-NUMBER-13 | 13 | [PNG](02-educational-graphics/numbers/gfx-number-13-v1.png) | Ready for Review |
-| GFX-NUMBER-14 | 14 | [PNG](02-educational-graphics/numbers/gfx-number-14-v1.png) | Ready for Review |
-| GFX-NUMBER-15 | 15 | [PNG](02-educational-graphics/numbers/gfx-number-15-v1.png) | Ready for Review |
-| GFX-NUMBER-16 | 16 | [PNG](02-educational-graphics/numbers/gfx-number-16-v1.png) | Ready for Review |
-| GFX-NUMBER-17 | 17 | [PNG](02-educational-graphics/numbers/gfx-number-17-v1.png) | Ready for Review |
-| GFX-NUMBER-18 | 18 | [PNG](02-educational-graphics/numbers/gfx-number-18-v1.png) | Ready for Review |
-| GFX-NUMBER-19 | 19 | [PNG](02-educational-graphics/numbers/gfx-number-19-v1.png) | Ready for Review |
-| GFX-NUMBER-20 | 20 | [PNG](02-educational-graphics/numbers/gfx-number-20-v1.png) | Ready for Review |
+| GFX-NUMBER-00 | 0 | [PNG](02-educational-graphics/numbers/gfx-number-00-v1.png) | Approved |
+| GFX-NUMBER-01 | 1 | [PNG](02-educational-graphics/numbers/gfx-number-01-v1.png) | Approved |
+| GFX-NUMBER-02 | 2 | [PNG](02-educational-graphics/numbers/gfx-number-02-v1.png) | Approved |
+| GFX-NUMBER-03 | 3 | [PNG](02-educational-graphics/numbers/gfx-number-03-v1.png) | Approved |
+| GFX-NUMBER-04 | 4 | [PNG](02-educational-graphics/numbers/gfx-number-04-v1.png) | Approved |
+| GFX-NUMBER-05 | 5 | [PNG](02-educational-graphics/numbers/gfx-number-05-v1.png) | Approved |
+| GFX-NUMBER-06 | 6 | [PNG](02-educational-graphics/numbers/gfx-number-06-v1.png) | Approved |
+| GFX-NUMBER-07 | 7 | [PNG](02-educational-graphics/numbers/gfx-number-07-v1.png) | Approved |
+| GFX-NUMBER-08 | 8 | [PNG](02-educational-graphics/numbers/gfx-number-08-v1.png) | Approved |
+| GFX-NUMBER-09 | 9 | [PNG](02-educational-graphics/numbers/gfx-number-09-v1.png) | Approved |
+| GFX-NUMBER-10 | 10 | [PNG](02-educational-graphics/numbers/gfx-number-10-v1.png) | Approved |
+| GFX-NUMBER-11 | 11 | [PNG](02-educational-graphics/numbers/gfx-number-11-v1.png) | Approved |
+| GFX-NUMBER-12 | 12 | [PNG](02-educational-graphics/numbers/gfx-number-12-v1.png) | Approved |
+| GFX-NUMBER-13 | 13 | [PNG](02-educational-graphics/numbers/gfx-number-13-v1.png) | Approved |
+| GFX-NUMBER-14 | 14 | [PNG](02-educational-graphics/numbers/gfx-number-14-v1.png) | Approved |
+| GFX-NUMBER-15 | 15 | [PNG](02-educational-graphics/numbers/gfx-number-15-v1.png) | Approved |
+| GFX-NUMBER-16 | 16 | [PNG](02-educational-graphics/numbers/gfx-number-16-v1.png) | Approved |
+| GFX-NUMBER-17 | 17 | [PNG](02-educational-graphics/numbers/gfx-number-17-v1.png) | Approved |
+| GFX-NUMBER-18 | 18 | [PNG](02-educational-graphics/numbers/gfx-number-18-v1.png) | Approved |
+| GFX-NUMBER-19 | 19 | [PNG](02-educational-graphics/numbers/gfx-number-19-v1.png) | Approved |
+| GFX-NUMBER-20 | 20 | [PNG](02-educational-graphics/numbers/gfx-number-20-v1.png) | Approved |
 
 Number assets use transparent 1200 × 800 PNGs with Open Sans Bold numerals and matching filled dots in two ten-frames. Zero has no dots. Validate actual files before use.
 
+### Color references
+
+- [README](02-educational-graphics/colors/README.md)
+- [JSON asset index](02-educational-graphics/colors/asset-index.json)
+
+| Asset ID | Indonesian | English | HEX | File | Status |
+|---|---|---|---|---|---|
+| GFX-COLOR-RED | Merah | Red | `#D93434` | [PNG](02-educational-graphics/colors/gfx-color-red-v1.png) | Approved |
+| GFX-COLOR-ORANGE | Jingga | Orange | `#F28C28` | [PNG](02-educational-graphics/colors/gfx-color-orange-v1.png) | Approved |
+| GFX-COLOR-YELLOW | Kuning | Yellow | `#F4D03F` | [PNG](02-educational-graphics/colors/gfx-color-yellow-v1.png) | Approved |
+| GFX-COLOR-GREEN | Hijau | Green | `#2E9B50` | [PNG](02-educational-graphics/colors/gfx-color-green-v1.png) | Approved |
+| GFX-COLOR-BLUE | Biru | Blue | `#2563C9` | [PNG](02-educational-graphics/colors/gfx-color-blue-v1.png) | Approved |
+| GFX-COLOR-LIGHT-BLUE | Biru Muda | Light Blue | `#70C7F2` | [PNG](02-educational-graphics/colors/gfx-color-light-blue-v1.png) | Approved |
+| GFX-COLOR-PURPLE | Ungu | Purple | `#8E49B5` | [PNG](02-educational-graphics/colors/gfx-color-purple-v1.png) | Approved |
+| GFX-COLOR-PINK | Merah Muda | Pink | `#F28AB2` | [PNG](02-educational-graphics/colors/gfx-color-pink-v1.png) | Approved |
+| GFX-COLOR-BROWN | Cokelat | Brown | `#8B573A` | [PNG](02-educational-graphics/colors/gfx-color-brown-v1.png) | Approved |
+| GFX-COLOR-BLACK | Hitam | Black | `#171717` | [PNG](02-educational-graphics/colors/gfx-color-black-v1.png) | Approved |
+| GFX-COLOR-WHITE | Putih | White | `#FFFFFF` | [PNG](02-educational-graphics/colors/gfx-color-white-v1.png) | Approved |
+| GFX-COLOR-GRAY | Abu-abu | Gray | `#929292` | [PNG](02-educational-graphics/colors/gfx-color-gray-v1.png) | Approved |
+
+Color examples are 1200 × 800 transparent PNGs with bilingual labels. The teaching colors do not replace the character palette.
+
+### Shape references
+
+- [README](02-educational-graphics/shapes/README.md)
+- [JSON asset index](02-educational-graphics/shapes/asset-index.json)
+
+| Asset ID | Indonesian | English | Straight edges | Vertices | File | Status |
+|---|---|---|---:|---:|---|---|
+| GFX-SHAPE-CIRCLE | Lingkaran | Circle | 0 | 0 | [PNG](02-educational-graphics/shapes/gfx-shape-circle-v1.png) | Ready for Review |
+| GFX-SHAPE-SQUARE | Persegi | Square | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-square-v1.png) | Ready for Review |
+| GFX-SHAPE-RECTANGLE | Persegi Panjang | Rectangle | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-rectangle-v1.png) | Ready for Review |
+| GFX-SHAPE-TRIANGLE | Segitiga | Triangle | 3 | 3 | [PNG](02-educational-graphics/shapes/gfx-shape-triangle-v1.png) | Ready for Review |
+| GFX-SHAPE-OVAL | Oval | Oval | 0 | 0 | [PNG](02-educational-graphics/shapes/gfx-shape-oval-v1.png) | Ready for Review |
+| GFX-SHAPE-RHOMBUS | Belah Ketupat | Rhombus | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-rhombus-v1.png) | Ready for Review |
+| GFX-SHAPE-TRAPEZOID | Trapesium | Trapezoid | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-trapezoid-v1.png) | Ready for Review |
+| GFX-SHAPE-PARALLELOGRAM | Jajar Genjang | Parallelogram | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-parallelogram-v1.png) | Ready for Review |
+| GFX-SHAPE-PENTAGON | Segi Lima | Pentagon | 5 | 5 | [PNG](02-educational-graphics/shapes/gfx-shape-pentagon-v1.png) | Ready for Review |
+| GFX-SHAPE-HEXAGON | Segi Enam | Hexagon | 6 | 6 | [PNG](02-educational-graphics/shapes/gfx-shape-hexagon-v1.png) | Ready for Review |
+| GFX-SHAPE-OCTAGON | Segi Delapan | Octagon | 8 | 8 | [PNG](02-educational-graphics/shapes/gfx-shape-octagon-v1.png) | Ready for Review |
+| GFX-SHAPE-STAR | Bintang | Star | 10 | 10 | [PNG](02-educational-graphics/shapes/gfx-shape-star-v1.png) | Ready for Review |
+
+Shapes are 1200 × 800 RGBA bilingual teaching graphics. Straight-edge counts exclude curved boundaries. The five-point star has ten boundary segments and ten vertices. Shapes are not classified by color; preserve proportions and use the collection documentation for geometric definitions.
+
+The Number and Color collection approvals are based on owner confirmation. Their original collection metadata may still say Ready for Review; this registry records the later approval without altering existing PNGs or their checksums. Shape approval remains pending.
+
 ### Planned categories
 
-Shapes, colors, animals, plants, fruits, vegetables, science, mathematics, geography, and educational infographics remain planned; no separate production assets registered for them yet.
+Animals, plants, fruits, vegetables, science, mathematics, geography, and educational infographics remain planned; no separate production assets registered for them yet.
 
 ---
 
@@ -927,7 +977,9 @@ is listed below.
     ├── 02-educational-graphics/
     │   ├── README.md
     │   ├── alphabet/ (26 PNG + README.md + asset-index.json)
-    │   └── numbers/ (21 PNG + README.md + asset-index.json)
+    │   ├── numbers/ (21 PNG + README.md + asset-index.json)
+    │   ├── colors/ (12 PNG + README.md + asset-index.json)
+    │   └── shapes/ (12 PNG + README.md + asset-index.json)
     ├── 03-backgrounds/
     │   └── README.md
     ├── 04-props/
@@ -946,7 +998,7 @@ is listed below.
     └── 09-exports/
         └── README.md
 
-Expected Registered Files after update: 99
+Expected Registered Files after update: 127
 
 Verify the actual repository inventory
 before using this structure for automated
@@ -1442,11 +1494,14 @@ synchronize custom skills with Claude AI.
 - [x] Skill v1.0 local packaging and validation.
 - [x] TEST-004 flashcards and TEST-005 worksheet approved.
 - [x] Alphabet Library uploaded (owner confirmation).
+- [x] Number Library uploaded and design approved (owner confirmation).
+- [x] TEST-004 evidence updated and registry v1.2 saved (owner confirmation).
+- [x] Color Library uploaded and design approved (owner confirmation).
 
 ### Current Development
 
-- [ ] Upload Number Library and review its design.
-- [ ] Update TEST-004 evidence and save registry v1.2.
+- [ ] Upload Shape Library and review its design.
+- [ ] Save and verify registry v1.3.
 - [ ] Align status fields in character documents.
 
 ### Planned Development
@@ -1475,6 +1530,7 @@ synchronize custom skills with Claude AI.
 | 1.0 | Initial master registry created |
 | 1.1 | Complete current Kaysan asset and document inventory registered |
 | 1.2 | Alphabet and Numbers collections, local Skill and test documentation; target inventory after update |
+| 1.3 | Number and Color approvals; Color and Shape asset registration; target inventory of 127 files |
 
 ### Registry Maintenance
 
@@ -1499,7 +1555,7 @@ Studio: VINI AI STUDIO
 
 Repository: vini-ai-studio
 
-Registry Version: 1.2
+Registry Version: 1.3
 
 Developed Characters: 1
 
@@ -1519,15 +1575,19 @@ Alphabet PNG Assets: 26
 
 Number PNG Assets: 21
 
-Target Total PNG Assets: 67
+Color PNG Assets: 12
 
-Target Total Markdown Documents: 27
+Shape PNG Assets: 12
+
+Target Total PNG Assets: 91
+
+Target Total Markdown Documents: 29
 
 Target Testing PDF: 3
 
-Target JSON Indexes: 2
+Target JSON Indexes: 4
 
-Target Total Registered Files: 99
+Target Total Registered Files: 127
 
 Character Identity: Approved
 
