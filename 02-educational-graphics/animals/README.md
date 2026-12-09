@@ -1,10 +1,10 @@
 # VINI AI STUDIO — ANIMAL LIBRARY
 
 Collection ID: GFX-ANIMALS  
-Version: 1.1  
-Batches: 1 — Domestic / Pet and Farm Animals; 2 — Wild Animals  
-Status: Batch 1 Approved; Batch 2 Ready for Review  
-Scope: 15 concepts, 30 PNG files
+Version: 1.2  
+Batches: 1 — Domestic / Pet and Farm Animals; 2 — Wild Animals; 3 — Marine Animals  
+Status: Batches 1–2 Approved; Batch 3 Ready for Review  
+Scope: 24 concepts, 48 PNG files
 
 ## Purpose
 
@@ -13,7 +13,7 @@ Reusable illustrated vocabulary for early-childhood posters, flashcards, workshe
 ## Visual and technical standards
 
 - Landscape 1200 × 800 px RGBA PNG; transparent background.
-- Friendly 2D cartoon, soft glossy shading and recognizable animal silhouettes.
+- Friendly 2D cartoon and recognizable silhouettes. Batches 1–2 use soft glossy raster art; Batch 3 uses original smooth gradient vector-style artwork.
 - Two variants per concept, sharing the same source illustration: illustration only and Indonesian/English bilingual.
 - Bilingual labels: Open Sans Bold and Regular; #2B2E30 and #4C3024. Font files are not bundled.
 - Preserve aspect ratio and alpha channel. Use light backgrounds for label readability.
@@ -29,16 +29,24 @@ Reusable illustrated vocabulary for early-childhood posters, flashcards, workshe
 | GFX-ANIMAL-COW | Sapi | Cow | farm | [PNG](gfx-animal-cow-v1.png) | [PNG](gfx-animal-cow-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-GOAT | Kambing | Goat | farm | [PNG](gfx-animal-goat-v1.png) | [PNG](gfx-animal-goat-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-CHICKEN | Ayam | Chicken | farm | [PNG](gfx-animal-chicken-v1.png) | [PNG](gfx-animal-chicken-bilingual-v1.png) | Approved |
-
-| GFX-ANIMAL-LION | Singa | Lion | wild | [PNG](gfx-animal-lion-v1.png) | [PNG](gfx-animal-lion-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-ELEPHANT | Gajah | Elephant | wild | [PNG](gfx-animal-elephant-v1.png) | [PNG](gfx-animal-elephant-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-GIRAFFE | Jerapah | Giraffe | wild | [PNG](gfx-animal-giraffe-v1.png) | [PNG](gfx-animal-giraffe-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-TIGER | Harimau | Tiger | wild | [PNG](gfx-animal-tiger-v1.png) | [PNG](gfx-animal-tiger-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-ZEBRA | Zebra | Zebra | wild | [PNG](gfx-animal-zebra-v1.png) | [PNG](gfx-animal-zebra-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-MONKEY | Monyet | Monkey | wild | [PNG](gfx-animal-monkey-v1.png) | [PNG](gfx-animal-monkey-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-RHINOCEROS | Badak | Rhinoceros | wild | [PNG](gfx-animal-rhinoceros-v1.png) | [PNG](gfx-animal-rhinoceros-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-HIPPOPOTAMUS | Kuda Nil | Hippopotamus | wild | [PNG](gfx-animal-hippopotamus-v1.png) | [PNG](gfx-animal-hippopotamus-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-BEAR | Beruang | Bear | wild | [PNG](gfx-animal-bear-v1.png) | [PNG](gfx-animal-bear-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-LION | Singa | Lion | wild | [PNG](gfx-animal-lion-v1.png) | [PNG](gfx-animal-lion-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-ELEPHANT | Gajah | Elephant | wild | [PNG](gfx-animal-elephant-v1.png) | [PNG](gfx-animal-elephant-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-GIRAFFE | Jerapah | Giraffe | wild | [PNG](gfx-animal-giraffe-v1.png) | [PNG](gfx-animal-giraffe-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-TIGER | Harimau | Tiger | wild | [PNG](gfx-animal-tiger-v1.png) | [PNG](gfx-animal-tiger-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-ZEBRA | Zebra | Zebra | wild | [PNG](gfx-animal-zebra-v1.png) | [PNG](gfx-animal-zebra-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-MONKEY | Monyet | Monkey | wild | [PNG](gfx-animal-monkey-v1.png) | [PNG](gfx-animal-monkey-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-RHINOCEROS | Badak | Rhinoceros | wild | [PNG](gfx-animal-rhinoceros-v1.png) | [PNG](gfx-animal-rhinoceros-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-HIPPOPOTAMUS | Kuda Nil | Hippopotamus | wild | [PNG](gfx-animal-hippopotamus-v1.png) | [PNG](gfx-animal-hippopotamus-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-BEAR | Beruang | Bear | wild | [PNG](gfx-animal-bear-v1.png) | [PNG](gfx-animal-bear-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-DOLPHIN | Lumba-lumba | Dolphin | marine | [PNG](gfx-animal-dolphin-v1.png) | [PNG](gfx-animal-dolphin-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-WHALE | Paus | Whale | marine | [PNG](gfx-animal-whale-v1.png) | [PNG](gfx-animal-whale-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-SHARK | Hiu | Shark | marine | [PNG](gfx-animal-shark-v1.png) | [PNG](gfx-animal-shark-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-OCTOPUS | Gurita | Octopus | marine | [PNG](gfx-animal-octopus-v1.png) | [PNG](gfx-animal-octopus-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-CRAB | Kepiting | Crab | marine | [PNG](gfx-animal-crab-v1.png) | [PNG](gfx-animal-crab-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-SEA-TURTLE | Penyu | Sea Turtle | marine | [PNG](gfx-animal-sea-turtle-v1.png) | [PNG](gfx-animal-sea-turtle-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-CLOWNFISH | Ikan Badut | Clownfish | marine | [PNG](gfx-animal-clownfish-v1.png) | [PNG](gfx-animal-clownfish-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-JELLYFISH | Ubur-ubur | Jellyfish | marine | [PNG](gfx-animal-jellyfish-v1.png) | [PNG](gfx-animal-jellyfish-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-SEA-STAR | Bintang Laut | Sea Star | marine | [PNG](gfx-animal-sea-star-v1.png) | [PNG](gfx-animal-sea-star-bilingual-v1.png) | Ready for Review |
 
 ## Educational grouping and notes
 
@@ -63,11 +71,23 @@ Wild animals are represented by nine additional concepts. Do not encourage appro
 - **Kuda Nil / Hippopotamus:** Hippopotamuses spend much of their time in water.
 - **Beruang / Bear:** This illustration depicts a brown bear; bears vary by species.
 
+Marine animals are a habitat-based learning group, not one biological class. Avoid touching or disturbing marine wildlife.
+
+- **Lumba-lumba / Dolphin:** Lumba-lumba adalah mamalia laut yang bernapas menggunakan paru-paru.
+- **Paus / Whale:** Paus adalah mamalia laut yang naik ke permukaan untuk bernapas.
+- **Hiu / Shark:** Hiu adalah ikan bertulang rawan dan bernapas dengan insang.
+- **Gurita / Octopus:** Gurita memiliki delapan lengan.
+- **Kepiting / Crab:** Kepiting memiliki lima pasang kaki, termasuk sepasang capit.
+- **Penyu / Sea Turtle:** Penyu adalah reptil laut yang bernapas dengan paru-paru.
+- **Ikan Badut / Clownfish:** Ikan badut hidup berasosiasi dengan anemon laut.
+- **Ubur-ubur / Jellyfish:** Ubur-ubur bertubuh lunak dan memiliki tentakel; jangan menyentuhnya.
+- **Bintang Laut / Sea Star:** Bintang laut adalah hewan laut, bukan ikan; ilustrasi ini memiliki lima lengan.
+
 Avoid teaching that all individuals of a species look identical. Encourage respectful observation of animals with adult supervision; do not encourage children to approach unfamiliar animals.
 
 ## Machine-readable index
 
-[asset-index.json](asset-index.json) records 30 unique asset IDs and 15 concept IDs, group, vocabulary, variants, dimensions, relative file path, repository path, status, educational note and SHA-256 checksum. Resolve `file` relative to this directory. Use `concept_id` to match a plain image with its bilingual variant.
+[asset-index.json](asset-index.json) records 48 unique asset IDs and 24 concept IDs, group, vocabulary, variants, dimensions, relative file path, repository path, status, educational note and SHA-256 checksum. Resolve `file` relative to this directory. Use `concept_id` to match a plain image with its bilingual variant.
 
 ## AI production workflow
 
@@ -81,7 +101,7 @@ Avoid teaching that all individuals of a species look identical. Encourage respe
 
 ## Validation and scope
 
-All 30 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and SHA-256. Batch 1 files remain byte-identical to the original package and are owner-approved. Batch 2 uses a 1254 × 1254 source sheet; upscaling does not add original detail. Batch 2 is pending owner review and upload. Both variants use the same isolated artwork. Neither batch is in Skill v1.0. Marine animals, birds, insects, reptiles and amphibians remain planned; no sound files or 3D models are included.
+All 48 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and SHA-256. Batches 1–2 are owner-approved; the 30 earlier PNGs remain byte-identical to the saved v1.1 package. Batch 3 uses original vector-style illustrations as a fallback after the image generator failed; its visual style is smoother and less textured than earlier art. Batch 3 is pending owner review and upload. Both variants share the same artwork. No animal assets are in Skill v1.0. Birds, insects, reptiles and amphibians remain planned; no sound files or 3D models are included.
 
 ## Version history
 
@@ -89,5 +109,6 @@ All 30 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and 
 |---|---|
 | 1.0 | Initial six domestic/pet and farm animal concepts |
 | 1.1 | Batch 1 owner approval; nine wild animal concepts added |
+| 1.2 | Batch 2 owner approval; nine marine animal concepts added |
 
 Developed by VINI AI STUDIO.
