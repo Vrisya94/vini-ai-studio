@@ -4,7 +4,7 @@
 ## Central Creative Asset Management System
 
 Document ID: VINI-MASTER-REGISTRY
-Registry Version: 1.3
+Registry Version: 1.4
 Studio: VINI AI STUDIO
 Status: Active
 Language: English / Indonesian
@@ -52,7 +52,7 @@ repository contents.
 | Primary Purpose | Educational Content Production |
 | Primary Language | Indonesian |
 | Secondary Language | English |
-| Registry Version | 1.3 |
+| Registry Version | 1.4 |
 | Development Status | Active |
 | Repository Visibility | Private - intended configuration |
 | Target Integration | Claude AI Custom Skills |
@@ -76,20 +76,21 @@ before distributing any assets.
 | Number PNG Assets | 21 |
 | Color PNG Assets | 12 |
 | Shape PNG Assets | 12 |
-| Total PNG Assets | 91 |
+| Fruit PNG Assets | 20 |
+| Total PNG Assets | 111 |
 | Root Markdown Documents | 2 |
 | Master Folder README Documents | 9 |
 | Character-Level Documents | 4 |
 | 2D Library Documents | 4 |
 | Skill Markdown | 1 |
 | Testing Markdown | 5 |
-| Educational Graphic Markdown | 4 |
-| Total Markdown Documents | 29 |
+| Educational Graphic Markdown | 5 |
+| Total Markdown Documents | 30 |
 | Testing PDF | 3 |
-| Graphic JSON Indexes | 4 |
-| Total Registered Files | 127 |
+| Graphic JSON Indexes | 5 |
+| Total Registered Files | 149 |
 
-Registry v1.2 recorded 99 files. The owner confirmed the Number Library, TEST-004 update and registry v1.2, then confirmed the 14-file Color Library and approved both Number and Color designs. The resulting expected inventory is 113 files. Adding the 14-file Shape Library yields the target of 127 files; Shape upload and approval remain pending at preparation. Verify actual repository contents. The original 32-file runtime Skill ZIP remains unchanged.
+Registry v1.3 recorded a target of 127 files. The owner confirmed Shape Library upload and approval, registry v1.3, and Fruit Batch 1 upload and approval (12 files). The expected pre-update inventory is 139 files. Batch 2 adds ten new PNGs and replaces two existing documents, producing a target of 149 files. Batch 2 upload and approval remain pending at preparation. Verify actual repository contents. The original 32-file runtime Skill ZIP remains unchanged.
 
 Actual files should be verified before
 production or skill packaging.
@@ -529,7 +530,7 @@ Total 2D Library Documents: 4
 | 2D Library Documents | 4 |
 | Total (original studio and character documents only) | 19 |
 
-Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, and 4 educational graphic READMEs. Target total Markdown: 29.
+Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, and 5 educational graphic READMEs. Target total Markdown: 30.
 
 ---
 
@@ -542,9 +543,10 @@ Additional Markdown documents after this update: 1 Skill instruction, 5 testing 
 | GFX-ALPHABET | Alphabet A–Z | 26 | 1.0 | Available; owner reported upload; TEST-004 approved |
 | GFX-NUMBERS | Numbers 0–20 | 21 | 1.0 | Approved; owner confirmed upload |
 | GFX-COLORS | Colors | 12 | 1.0 | Approved; owner confirmed upload |
-| GFX-SHAPES | 2D shapes | 12 | 1.0 | Ready for Review; upload pending at preparation |
+| GFX-SHAPES | 2D shapes | 12 | 1.0 | Approved; owner confirmed upload |
+| GFX-FRUITS | Fruits (10 concepts; 2 variants each) | 20 | 1.1 | Batch 1 Approved; Batch 2 Ready for Review, upload pending |
 
-Target total: 71 educational graphic PNGs (59 confirmed by owner before Shape upload). No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
+Target total: 91 educational graphic PNGs (81 confirmed by owner before Batch 2 upload). No character is embedded in these assets. The existing Skill v1.0 ZIP does not include the new collections.
 
 ### Alphabet references
 
@@ -640,26 +642,46 @@ Color examples are 1200 × 800 transparent PNGs with bilingual labels. The teach
 
 | Asset ID | Indonesian | English | Straight edges | Vertices | File | Status |
 |---|---|---|---:|---:|---|---|
-| GFX-SHAPE-CIRCLE | Lingkaran | Circle | 0 | 0 | [PNG](02-educational-graphics/shapes/gfx-shape-circle-v1.png) | Ready for Review |
-| GFX-SHAPE-SQUARE | Persegi | Square | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-square-v1.png) | Ready for Review |
-| GFX-SHAPE-RECTANGLE | Persegi Panjang | Rectangle | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-rectangle-v1.png) | Ready for Review |
-| GFX-SHAPE-TRIANGLE | Segitiga | Triangle | 3 | 3 | [PNG](02-educational-graphics/shapes/gfx-shape-triangle-v1.png) | Ready for Review |
-| GFX-SHAPE-OVAL | Oval | Oval | 0 | 0 | [PNG](02-educational-graphics/shapes/gfx-shape-oval-v1.png) | Ready for Review |
-| GFX-SHAPE-RHOMBUS | Belah Ketupat | Rhombus | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-rhombus-v1.png) | Ready for Review |
-| GFX-SHAPE-TRAPEZOID | Trapesium | Trapezoid | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-trapezoid-v1.png) | Ready for Review |
-| GFX-SHAPE-PARALLELOGRAM | Jajar Genjang | Parallelogram | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-parallelogram-v1.png) | Ready for Review |
-| GFX-SHAPE-PENTAGON | Segi Lima | Pentagon | 5 | 5 | [PNG](02-educational-graphics/shapes/gfx-shape-pentagon-v1.png) | Ready for Review |
-| GFX-SHAPE-HEXAGON | Segi Enam | Hexagon | 6 | 6 | [PNG](02-educational-graphics/shapes/gfx-shape-hexagon-v1.png) | Ready for Review |
-| GFX-SHAPE-OCTAGON | Segi Delapan | Octagon | 8 | 8 | [PNG](02-educational-graphics/shapes/gfx-shape-octagon-v1.png) | Ready for Review |
-| GFX-SHAPE-STAR | Bintang | Star | 10 | 10 | [PNG](02-educational-graphics/shapes/gfx-shape-star-v1.png) | Ready for Review |
+| GFX-SHAPE-CIRCLE | Lingkaran | Circle | 0 | 0 | [PNG](02-educational-graphics/shapes/gfx-shape-circle-v1.png) | Approved |
+| GFX-SHAPE-SQUARE | Persegi | Square | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-square-v1.png) | Approved |
+| GFX-SHAPE-RECTANGLE | Persegi Panjang | Rectangle | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-rectangle-v1.png) | Approved |
+| GFX-SHAPE-TRIANGLE | Segitiga | Triangle | 3 | 3 | [PNG](02-educational-graphics/shapes/gfx-shape-triangle-v1.png) | Approved |
+| GFX-SHAPE-OVAL | Oval | Oval | 0 | 0 | [PNG](02-educational-graphics/shapes/gfx-shape-oval-v1.png) | Approved |
+| GFX-SHAPE-RHOMBUS | Belah Ketupat | Rhombus | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-rhombus-v1.png) | Approved |
+| GFX-SHAPE-TRAPEZOID | Trapesium | Trapezoid | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-trapezoid-v1.png) | Approved |
+| GFX-SHAPE-PARALLELOGRAM | Jajar Genjang | Parallelogram | 4 | 4 | [PNG](02-educational-graphics/shapes/gfx-shape-parallelogram-v1.png) | Approved |
+| GFX-SHAPE-PENTAGON | Segi Lima | Pentagon | 5 | 5 | [PNG](02-educational-graphics/shapes/gfx-shape-pentagon-v1.png) | Approved |
+| GFX-SHAPE-HEXAGON | Segi Enam | Hexagon | 6 | 6 | [PNG](02-educational-graphics/shapes/gfx-shape-hexagon-v1.png) | Approved |
+| GFX-SHAPE-OCTAGON | Segi Delapan | Octagon | 8 | 8 | [PNG](02-educational-graphics/shapes/gfx-shape-octagon-v1.png) | Approved |
+| GFX-SHAPE-STAR | Bintang | Star | 10 | 10 | [PNG](02-educational-graphics/shapes/gfx-shape-star-v1.png) | Approved |
 
 Shapes are 1200 × 800 RGBA bilingual teaching graphics. Straight-edge counts exclude curved boundaries. The five-point star has ten boundary segments and ten vertices. Shapes are not classified by color; preserve proportions and use the collection documentation for geometric definitions.
 
-The Number and Color collection approvals are based on owner confirmation. Their original collection metadata may still say Ready for Review; this registry records the later approval without altering existing PNGs or their checksums. Shape approval remains pending.
+The Number and Color collection approvals are based on owner confirmation. Their original collection metadata may still say Ready for Review; this registry records the later approval without altering existing PNGs or their checksums. Shape and Fruit Batch 1 approvals are also recorded based on owner confirmation.
+
+### Fruit references
+
+- [README](02-educational-graphics/fruits/README.md)
+- [JSON asset index](02-educational-graphics/fruits/asset-index.json)
+
+| Concept ID | Indonesian | English | Illustration | Bilingual | Status |
+|---|---|---|---|---|---|
+| GFX-FRUIT-APPLE | Apel | Apple | [PNG](02-educational-graphics/fruits/gfx-fruit-apple-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-apple-bilingual-v1.png) | Approved |
+| GFX-FRUIT-BANANA | Pisang | Banana | [PNG](02-educational-graphics/fruits/gfx-fruit-banana-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-banana-bilingual-v1.png) | Approved |
+| GFX-FRUIT-ORANGE | Jeruk | Orange | [PNG](02-educational-graphics/fruits/gfx-fruit-orange-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-orange-bilingual-v1.png) | Approved |
+| GFX-FRUIT-GRAPES | Anggur | Grapes | [PNG](02-educational-graphics/fruits/gfx-fruit-grapes-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-grapes-bilingual-v1.png) | Approved |
+| GFX-FRUIT-WATERMELON | Semangka | Watermelon | [PNG](02-educational-graphics/fruits/gfx-fruit-watermelon-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-watermelon-bilingual-v1.png) | Approved |
+| GFX-FRUIT-MANGO | Mangga | Mango | [PNG](02-educational-graphics/fruits/gfx-fruit-mango-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-mango-bilingual-v1.png) | Ready for Review |
+| GFX-FRUIT-PINEAPPLE | Nanas | Pineapple | [PNG](02-educational-graphics/fruits/gfx-fruit-pineapple-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-pineapple-bilingual-v1.png) | Ready for Review |
+| GFX-FRUIT-STRAWBERRY | Stroberi | Strawberry | [PNG](02-educational-graphics/fruits/gfx-fruit-strawberry-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-strawberry-bilingual-v1.png) | Ready for Review |
+| GFX-FRUIT-PEAR | Pir | Pear | [PNG](02-educational-graphics/fruits/gfx-fruit-pear-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-pear-bilingual-v1.png) | Ready for Review |
+| GFX-FRUIT-PAPAYA | Pepaya | Papaya | [PNG](02-educational-graphics/fruits/gfx-fruit-papaya-v1.png) | [PNG](02-educational-graphics/fruits/gfx-fruit-papaya-bilingual-v1.png) | Ready for Review |
+
+Each concept has a plain and bilingual transparent PNG. Batch 1 files remain unchanged; Batch 2 is ready for review and not yet confirmed uploaded. Use the index to resolve unique variant IDs and hashes. The papaya illustration shows a half fruit.
 
 ### Planned categories
 
-Animals, plants, fruits, vegetables, science, mathematics, geography, and educational infographics remain planned; no separate production assets registered for them yet.
+Animals, plants, vegetables, science, mathematics, geography, and educational infographics remain planned; no separate production assets registered for them yet.
 
 ---
 
@@ -979,7 +1001,8 @@ is listed below.
     │   ├── alphabet/ (26 PNG + README.md + asset-index.json)
     │   ├── numbers/ (21 PNG + README.md + asset-index.json)
     │   ├── colors/ (12 PNG + README.md + asset-index.json)
-    │   └── shapes/ (12 PNG + README.md + asset-index.json)
+    │   ├── shapes/ (12 PNG + README.md + asset-index.json)
+    │   └── fruits/ (20 PNG + README.md + asset-index.json)
     ├── 03-backgrounds/
     │   └── README.md
     ├── 04-props/
@@ -998,7 +1021,7 @@ is listed below.
     └── 09-exports/
         └── README.md
 
-Expected Registered Files after update: 127
+Expected Registered Files after update: 149
 
 Verify the actual repository inventory
 before using this structure for automated
@@ -1497,11 +1520,13 @@ synchronize custom skills with Claude AI.
 - [x] Number Library uploaded and design approved (owner confirmation).
 - [x] TEST-004 evidence updated and registry v1.2 saved (owner confirmation).
 - [x] Color Library uploaded and design approved (owner confirmation).
+- [x] Shape Library uploaded and design approved; registry v1.3 saved (owner confirmation).
+- [x] Fruit Batch 1 uploaded and design approved (owner confirmation).
 
 ### Current Development
 
-- [ ] Upload Shape Library and review its design.
-- [ ] Save and verify registry v1.3.
+- [ ] Upload Fruit Batch 2 and review its design.
+- [ ] Save and verify registry v1.4.
 - [ ] Align status fields in character documents.
 
 ### Planned Development
@@ -1531,6 +1556,7 @@ synchronize custom skills with Claude AI.
 | 1.1 | Complete current Kaysan asset and document inventory registered |
 | 1.2 | Alphabet and Numbers collections, local Skill and test documentation; target inventory after update |
 | 1.3 | Number and Color approvals; Color and Shape asset registration; target inventory of 127 files |
+| 1.4 | Shape and Fruit Batch 1 approvals; Fruit Batch 2 registration; target inventory of 149 files |
 
 ### Registry Maintenance
 
@@ -1555,7 +1581,7 @@ Studio: VINI AI STUDIO
 
 Repository: vini-ai-studio
 
-Registry Version: 1.3
+Registry Version: 1.4
 
 Developed Characters: 1
 
@@ -1579,15 +1605,17 @@ Color PNG Assets: 12
 
 Shape PNG Assets: 12
 
-Target Total PNG Assets: 91
+Fruit PNG Assets: 20
 
-Target Total Markdown Documents: 29
+Target Total PNG Assets: 111
+
+Target Total Markdown Documents: 30
 
 Target Testing PDF: 3
 
-Target JSON Indexes: 4
+Target JSON Indexes: 5
 
-Target Total Registered Files: 127
+Target Total Registered Files: 149
 
 Character Identity: Approved
 
