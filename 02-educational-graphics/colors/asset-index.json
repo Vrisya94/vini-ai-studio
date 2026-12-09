@@ -1,0 +1,256 @@
+{
+  "collection_id": "GFX-COLORS",
+  "version": "1.0",
+  "count": 12,
+  "status": "Ready for Review",
+  "path_base": "directory containing asset-index.json",
+  "font": "Open Sans Bold / Open Sans Regular",
+  "layout": "Solid circular color sample with Indonesian and English labels; transparent outside the artwork.",
+  "design_colors": {
+    "label_primary": "#2B2E30",
+    "label_secondary": "#4C3024",
+    "sample_outline": "#626862"
+  },
+  "assets": [
+    {
+      "id": "GFX-COLOR-RED",
+      "name_id": "Merah",
+      "name_en": "Red",
+      "hex": "#D93434",
+      "rgb": [
+        217,
+        52,
+        52
+      ],
+      "file": "gfx-color-red-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-red-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "4a363fe6bac13f989ba7a530fef9c89f72a83ce91a1cfe640f5598357c30f2bc"
+    },
+    {
+      "id": "GFX-COLOR-ORANGE",
+      "name_id": "Jingga",
+      "name_en": "Orange",
+      "hex": "#F28C28",
+      "rgb": [
+        242,
+        140,
+        40
+      ],
+      "file": "gfx-color-orange-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-orange-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "d372241f7ab5cf3fc8567fc06ec9e5dc43f2e615b2864d04325680df972d9898"
+    },
+    {
+      "id": "GFX-COLOR-YELLOW",
+      "name_id": "Kuning",
+      "name_en": "Yellow",
+      "hex": "#F4D03F",
+      "rgb": [
+        244,
+        208,
+        63
+      ],
+      "file": "gfx-color-yellow-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-yellow-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "f065049d178df3bc417805d89f7ca0104e6b3f99a45fedd9fef9e6318f920093"
+    },
+    {
+      "id": "GFX-COLOR-GREEN",
+      "name_id": "Hijau",
+      "name_en": "Green",
+      "hex": "#2E9B50",
+      "rgb": [
+        46,
+        155,
+        80
+      ],
+      "file": "gfx-color-green-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-green-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "369c839d062b609d7cd161c21c64dad55e366411db64aff46363a2a1e85e5f75"
+    },
+    {
+      "id": "GFX-COLOR-BLUE",
+      "name_id": "Biru",
+      "name_en": "Blue",
+      "hex": "#2563C9",
+      "rgb": [
+        37,
+        99,
+        201
+      ],
+      "file": "gfx-color-blue-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-blue-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "1a2f414769c06acab6aeec26013f35ca80a29c0fe7641c6964ed866e6b02aff8"
+    },
+    {
+      "id": "GFX-COLOR-LIGHT-BLUE",
+      "name_id": "Biru Muda",
+      "name_en": "Light Blue",
+      "hex": "#70C7F2",
+      "rgb": [
+        112,
+        199,
+        242
+      ],
+      "file": "gfx-color-light-blue-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-light-blue-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "81253b5af07eda51ec40191143e84009b66b53db36b62f4684ac76beeafc7bb0"
+    },
+    {
+      "id": "GFX-COLOR-PURPLE",
+      "name_id": "Ungu",
+      "name_en": "Purple",
+      "hex": "#8E49B5",
+      "rgb": [
+        142,
+        73,
+        181
+      ],
+      "file": "gfx-color-purple-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-purple-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "e34cada40b645da2487d90e77dc12b8ca253a598fcc6a3dca211140599e33af1"
+    },
+    {
+      "id": "GFX-COLOR-PINK",
+      "name_id": "Merah Muda",
+      "name_en": "Pink",
+      "hex": "#F28AB2",
+      "rgb": [
+        242,
+        138,
+        178
+      ],
+      "file": "gfx-color-pink-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-pink-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "e20d96f2401d24d148f745f81387da0e25525a3fb5faa8549912731da6159830"
+    },
+    {
+      "id": "GFX-COLOR-BROWN",
+      "name_id": "Cokelat",
+      "name_en": "Brown",
+      "hex": "#8B573A",
+      "rgb": [
+        139,
+        87,
+        58
+      ],
+      "file": "gfx-color-brown-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-brown-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "7111b0880475264490e5802e99329fd1a9e3e1805954d16a9214d2f34c32f871"
+    },
+    {
+      "id": "GFX-COLOR-BLACK",
+      "name_id": "Hitam",
+      "name_en": "Black",
+      "hex": "#171717",
+      "rgb": [
+        23,
+        23,
+        23
+      ],
+      "file": "gfx-color-black-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-black-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "e8c757627975ac9777ab7690326d630c031ef97f4fdff2999e5c4eb8b305df98"
+    },
+    {
+      "id": "GFX-COLOR-WHITE",
+      "name_id": "Putih",
+      "name_en": "White",
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "file": "gfx-color-white-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-white-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "32613057016a0fe3997559694d926bce7756f76af89e224fe0aed14310b46c08"
+    },
+    {
+      "id": "GFX-COLOR-GRAY",
+      "name_id": "Abu-abu",
+      "name_en": "Gray",
+      "hex": "#929292",
+      "rgb": [
+        146,
+        146,
+        146
+      ],
+      "file": "gfx-color-gray-v1.png",
+      "repository_path": "02-educational-graphics/colors/gfx-color-gray-v1.png",
+      "format": "PNG",
+      "width": 1200,
+      "height": 800,
+      "transparent": true,
+      "version": "1.0",
+      "status": "Ready for Review",
+      "sha256": "7ea639d4afa1e97fcb2a08ed09929871ee1c5b28f5061f425dece5e10b594afd"
+    }
+  ]
+}
