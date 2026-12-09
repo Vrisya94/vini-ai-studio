@@ -4,7 +4,7 @@
 ## Central Creative Asset Management System
 
 Document ID: VINI-MASTER-REGISTRY
-Registry Version: 2.2
+Registry Version: 2.3
 Studio: VINI AI STUDIO
 Status: Active
 Language: English / Indonesian
@@ -52,7 +52,7 @@ repository contents.
 | Primary Purpose | Educational Content Production |
 | Primary Language | Indonesian |
 | Secondary Language | English |
-| Registry Version | 2.2 |
+| Registry Version | 2.3 |
 | Development Status | Active |
 | Repository Visibility | Private - intended configuration |
 | Target Integration | Claude AI Custom Skills |
@@ -66,7 +66,7 @@ before distributing any assets.
 
 | Category | Quantity |
 |---|---|
-| Master Repository Folders | 9 |
+| Master Repository Folders | 11 |
 | Developed Characters | 1 |
 | Primary Character PNG Assets | 6 |
 | Individual Facial Expressions | 5 |
@@ -85,7 +85,7 @@ before distributing any assets.
 | Educational Props PNG Assets | 24 |
 | Total PNG Assets | 282 |
 | Root Markdown Documents | 2 |
-| Master Folder README Documents | 9 |
+| Master Folder README Documents | 10 |
 | Character-Level Documents | 4 |
 | 2D Library Documents | 4 |
 | Skill Markdown | 1 |
@@ -93,14 +93,19 @@ before distributing any assets.
 | Educational Graphic Markdown | 8 |
 | Background Collection Markdown | 1 |
 | Props Collection Markdown | 1 |
-| Total Markdown Documents | 35 |
+| Studio Production System Markdown | 5 |
+| Total Markdown Documents | 41 |
 | Testing PDF | 3 |
 | Graphic JSON Indexes | 8 |
 | Background JSON Indexes | 1 |
 | Props JSON Indexes | 1 |
-| Total Registered Files | 330 |
+| Master Index and Validation JSON | 2 |
+| Production Template JSON | 1 |
+| HTML and Python Tools | 2 |
+| Total JSON Files | 13 |
+| Total Registered Files | 341 |
 
-Registry v2.1 recorded a target of 304 files. The owner confirmed Background Library upload and approval (11 files) and registry v2.1. Educational Props Library adds 26 files in 04-props/educational/; existing parent README remains unchanged. Target inventory: 330 files. Props upload and approval remain pending. Totals are projections, not a live repository scan. The original 32-file runtime Skill ZIP remains unchanged.
+Registry v2.2 targeted 330 files. Owner confirmed Educational Props upload/approval and Stage 21 upload (5 files) plus local validation of all 282 PNGs: 282 Passed, 0 Failed. Stage 22 adds 6 production-system files, pending upload and review. Target inventory: 341 files (282 PNG, 41 Markdown, 3 PDF, 13 JSON, 2 tools). Totals are projections, not a live repository scan. The original runtime Skill v1.0 ZIP remains unchanged.
 
 Actual files should be verified before
 production or skill packaging.
@@ -120,6 +125,8 @@ production or skill packaging.
 | DIR-007 | [07-prompts](07-prompts/) | Studio Prompt Library | Initialized |
 | DIR-008 | [08-skills](08-skills/) | Custom AI Skills | Active |
 | DIR-009 | [09-exports](09-exports/) | Production Packages | Initialized |
+| DIR-010 | [10-asset-index](10-asset-index/) | Master Asset Index | Active; owner validated |
+| DIR-011 | [11-production-system](11-production-system/) | Studio Production Rules | Ready for Review; upload pending |
 
 Initialized means that a folder and its
 initial documentation have been created.
@@ -472,8 +479,9 @@ Total Root Documents: 2
 | DOC-DIR-007 | Prompt Library | [README](07-prompts/README.md) |
 | DOC-DIR-008 | Custom Skill Library | [README](08-skills/README.md) |
 | DOC-DIR-009 | Export Library | [README](09-exports/README.md) |
+| DOC-DIR-010 | Master Asset Index | [README](10-asset-index/README.md) |
 
-Total Master Folder Documents: 9
+Total Master Folder README Documents: 10
 
 ---
 
@@ -535,12 +543,12 @@ Total 2D Library Documents: 4
 | Document Collection | Quantity |
 |---|---|
 | Root Documents | 2 |
-| Master Folder Documents | 9 |
+| Master Folder README Documents | 10 |
 | Character-Level Documents | 4 |
 | 2D Library Documents | 4 |
-| Total (original studio and character documents only) | 19 |
+| Total (root, folder README and character documents only) | 20 |
 
-Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, 8 educational graphic READMEs, 1 background collection README, and 1 props collection README. Target total Markdown: 35.
+Additional Markdown documents after this update: 1 Skill instruction, 5 testing documents, 8 educational graphic READMEs, 1 background collection README, and 1 props collection README. Stage 21 adds the master index README (included above). Stage 22 adds five production-system Markdown files. Target total Markdown: 41.
 
 ---
 
@@ -834,9 +842,9 @@ Directory: [04-props](04-props/)
 
 Collection: PROP-EDUCATIONAL — Version 1.0
 
-Current Status: Ready for Review; upload pending
+Current Status: Approved; upload confirmed by owner
 
-Registered Individual Props (target): 12 concepts / 24 PNG
+Registered Individual Props: 12 concepts / 24 PNG
 
 - [Collection README](04-props/educational/README.md)
 - [JSON asset index](04-props/educational/asset-index.json)
@@ -845,18 +853,18 @@ Registered Individual Props (target): 12 concepts / 24 PNG
 
 | Concept ID | Indonesia | English | Group | Illustration | Bilingual | Status |
 |---|---|---|---|---|---|---|
-| PROP-EDUCATIONAL-BOOK | Buku | Book | school | [PNG](04-props/educational/prop-educational-book-v1.png) | [PNG](04-props/educational/prop-educational-book-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-PENCIL | Pensil | Pencil | school | [PNG](04-props/educational/prop-educational-pencil-v1.png) | [PNG](04-props/educational/prop-educational-pencil-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-SCHOOL-BAG | Tas Sekolah | School Bag | school | [PNG](04-props/educational/prop-educational-school-bag-v1.png) | [PNG](04-props/educational/prop-educational-school-bag-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-RULER | Penggaris | Ruler | school | [PNG](04-props/educational/prop-educational-ruler-v1.png) | [PNG](04-props/educational/prop-educational-ruler-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-CRAYONS | Krayon | Crayons | art | [PNG](04-props/educational/prop-educational-crayons-v1.png) | [PNG](04-props/educational/prop-educational-crayons-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-PAINT-PALETTE | Palet Cat | Paint Palette | art | [PNG](04-props/educational/prop-educational-paint-palette-v1.png) | [PNG](04-props/educational/prop-educational-paint-palette-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-PUZZLE | Puzzle | Puzzle | play | [PNG](04-props/educational/prop-educational-puzzle-v1.png) | [PNG](04-props/educational/prop-educational-puzzle-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-TEDDY-BEAR | Boneka Beruang | Teddy Bear | play | [PNG](04-props/educational/prop-educational-teddy-bear-v1.png) | [PNG](04-props/educational/prop-educational-teddy-bear-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-BALL | Bola | Ball | play | [PNG](04-props/educational/prop-educational-ball-v1.png) | [PNG](04-props/educational/prop-educational-ball-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-MAGNIFYING-GLASS | Kaca Pembesar | Magnifying Glass | discovery | [PNG](04-props/educational/prop-educational-magnifying-glass-v1.png) | [PNG](04-props/educational/prop-educational-magnifying-glass-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-GLOBE | Globe | Globe | discovery | [PNG](04-props/educational/prop-educational-globe-v1.png) | [PNG](04-props/educational/prop-educational-globe-bilingual-v1.png) | Ready for Review |
-| PROP-EDUCATIONAL-CLOCK | Jam | Clock | discovery | [PNG](04-props/educational/prop-educational-clock-v1.png) | [PNG](04-props/educational/prop-educational-clock-bilingual-v1.png) | Ready for Review |
+| PROP-EDUCATIONAL-BOOK | Buku | Book | school | [PNG](04-props/educational/prop-educational-book-v1.png) | [PNG](04-props/educational/prop-educational-book-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-PENCIL | Pensil | Pencil | school | [PNG](04-props/educational/prop-educational-pencil-v1.png) | [PNG](04-props/educational/prop-educational-pencil-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-SCHOOL-BAG | Tas Sekolah | School Bag | school | [PNG](04-props/educational/prop-educational-school-bag-v1.png) | [PNG](04-props/educational/prop-educational-school-bag-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-RULER | Penggaris | Ruler | school | [PNG](04-props/educational/prop-educational-ruler-v1.png) | [PNG](04-props/educational/prop-educational-ruler-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-CRAYONS | Krayon | Crayons | art | [PNG](04-props/educational/prop-educational-crayons-v1.png) | [PNG](04-props/educational/prop-educational-crayons-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-PAINT-PALETTE | Palet Cat | Paint Palette | art | [PNG](04-props/educational/prop-educational-paint-palette-v1.png) | [PNG](04-props/educational/prop-educational-paint-palette-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-PUZZLE | Puzzle | Puzzle | play | [PNG](04-props/educational/prop-educational-puzzle-v1.png) | [PNG](04-props/educational/prop-educational-puzzle-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-TEDDY-BEAR | Boneka Beruang | Teddy Bear | play | [PNG](04-props/educational/prop-educational-teddy-bear-v1.png) | [PNG](04-props/educational/prop-educational-teddy-bear-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-BALL | Bola | Ball | play | [PNG](04-props/educational/prop-educational-ball-v1.png) | [PNG](04-props/educational/prop-educational-ball-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-MAGNIFYING-GLASS | Kaca Pembesar | Magnifying Glass | discovery | [PNG](04-props/educational/prop-educational-magnifying-glass-v1.png) | [PNG](04-props/educational/prop-educational-magnifying-glass-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-GLOBE | Globe | Globe | discovery | [PNG](04-props/educational/prop-educational-globe-v1.png) | [PNG](04-props/educational/prop-educational-globe-bilingual-v1.png) | Approved |
+| PROP-EDUCATIONAL-CLOCK | Jam | Clock | discovery | [PNG](04-props/educational/prop-educational-clock-v1.png) | [PNG](04-props/educational/prop-educational-clock-bilingual-v1.png) | Approved |
 
 Props contained within existing character pose images are not counted as separate individual prop assets. Additional categories such as furniture, notebooks and alphabet/number blocks remain planned.
 
@@ -1144,10 +1152,23 @@ is listed below.
     │   └── kaysan-2d-education/
     │       ├── SKILL.md
     │       └── testing/ (5 MD + 3 PDF)
-    └── 09-exports/
-        └── README.md
+    ├── 09-exports/
+    │   └── README.md
+    ├── 10-asset-index/
+    │   ├── README.md
+    │   ├── master-asset-index.json
+    │   ├── asset-explorer.html
+    │   ├── asset-tools.py
+    │   └── validation-report.json
+    └── 11-production-system/
+        ├── production-system.md
+        ├── asset-selection-rules.md
+        ├── scene-composition-rules.md
+        ├── educational-content-rules.md
+        ├── production-templates.json
+        └── quality-control.md
 
-Expected Registered Files after update: 330
+Expected Registered Files after update: 341
 
 Verify the actual repository inventory
 before using this structure for automated
@@ -1664,8 +1685,10 @@ synchronize custom skills with Claude AI.
 ### Current Development
 
 - [x] Background Library uploaded and design approved; registry v2.1 saved (owner confirmation).
-- [ ] Upload Educational Props Library v1.0 and review its design.
-- [ ] Save and verify registry v2.2.
+- [x] Educational Props Library uploaded and design approved (owner confirmation).
+- [x] Registry v2.2 saved (owner confirmation).
+- [x] Stage 21 master index uploaded; local validator 282 Passed / 0 Failed (owner confirmation).
+- [ ] Upload and approve Stage 22 production system; save Registry v2.3.
 - [ ] Align status fields in character documents.
 
 ### Planned Development
@@ -1683,6 +1706,7 @@ synchronize custom skills with Claude AI.
 - [ ] Custom Skill Installation.
 - [ ] Custom Skill Testing.
 - [ ] Automated Asset Packaging.
+- [ ] Custom Skill v2.0 integration and runtime testing (Stages 23–24).
 - [ ] Multi-Character Production System.
 
 ---
@@ -1704,6 +1728,7 @@ synchronize custom skills with Claude AI.
 | 2.0 | Insects Batch 5 approval; Reptiles & Amphibians Batch 6 registration; target inventory of 273 files |
 | 2.1 | Animal Batch 6 and Plant Library approvals; Background Library registration; target inventory of 304 files |
 | 2.2 | Background Library approval; Educational Props Library registration; target inventory of 330 files |
+| 2.3 | Props approval, Stage 21 index and owner-reported validation, Stage 22 production system registration; target inventory of 341 files |
 
 ### Registry Maintenance
 
@@ -1728,7 +1753,7 @@ Studio: VINI AI STUDIO
 
 Repository: vini-ai-studio
 
-Registry Version: 2.2
+Registry Version: 2.3
 
 Developed Characters: 1
 
@@ -1768,13 +1793,15 @@ Educational Props PNG Assets: 24
 
 Target Total PNG Assets: 282
 
-Target Total Markdown Documents: 35
+Target Total Markdown Documents: 41
 
 Target Testing PDF: 3
 
-Target JSON Indexes: 10
+Target JSON Files: 13
 
-Target Total Registered Files: 330
+Target HTML and Python Tools: 2
+
+Target Total Registered Files: 341
 
 Character Identity: Approved
 
@@ -1793,6 +1820,35 @@ Claude AI Custom Skill: v1.0 packaged locally; external runtime not validated
 Installed and Tested Custom Skills: 0
 
 Registry Status: Active
+
+---
+
+## 44. MASTER EDUCATIONAL ASSET INDEX — STAGE 21
+
+Version 1.0. 282 indexed PNGs across 11 collections. Five files uploaded; owner reports 282 Passed and 0 Failed after validating the downloaded repository in Chrome. No independent live GitHub audit; original report remains source-package evidence.
+
+| File | Function |
+|---|---|
+| [README](10-asset-index/README.md) | Documentation |
+| [Master index](10-asset-index/master-asset-index.json) | Asset records, actual paths and checksums |
+| [Explorer](10-asset-index/asset-explorer.html) | Offline search and validation |
+| [Tools](10-asset-index/asset-tools.py) | Python CLI |
+| [Validation report](10-asset-index/validation-report.json) | Historical source-package validation |
+
+## 45. STUDIO PRODUCTION SYSTEM — STAGE 22
+
+Version 1.0. Status: Ready for Review; upload pending. Six files: five Markdown and one JSON. No new PNG or runtime installation. Existing source PNGs, index v1.0 and Skill v1.0 remain unchanged.
+
+| File | Function |
+|---|---|
+| [production-system.md](11-production-system/production-system.md) | Entry point and production workflow |
+| [asset-selection-rules.md](11-production-system/asset-selection-rules.md) | ID resolution and fallback rules |
+| [scene-composition-rules.md](11-production-system/scene-composition-rules.md) | Layout and layer contract |
+| [educational-content-rules.md](11-production-system/educational-content-rules.md) | Learning and safety standards |
+| [production-templates.json](11-production-system/production-templates.json) | Seven declarative templates and worked plans |
+| [quality-control.md](11-production-system/quality-control.md) | Release gates and QC reporting |
+
+Template IDs, role compatibility, normalized bounds and referenced source bytes checked locally. No actual output rendering, game execution, or Claude Skill v2.0 installation tested here. Next: Stage 23 package actual assets and instructions; Stage 24 runtime testing.
 
 ---
 
