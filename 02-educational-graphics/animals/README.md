@@ -1,10 +1,10 @@
 # VINI AI STUDIO — ANIMAL LIBRARY
 
 Collection ID: GFX-ANIMALS  
-Version: 1.3  
-Batches: 1 — Domestic / Pet and Farm Animals; 2 — Wild Animals; 3 — Marine Animals; 4 — Birds  
-Status: Batches 1–3 Approved; Batch 4 Ready for Review  
-Scope: 33 concepts, 66 PNG files
+Version: 1.4  
+Batches: 1 — Domestic / Pet and Farm Animals; 2 — Wild Animals; 3 — Marine Animals; 4 — Birds; 5 — Insects  
+Status: Batches 1–4 Approved; Batch 5 Ready for Review  
+Scope: 42 concepts, 84 PNG files
 
 ## Purpose
 
@@ -13,7 +13,7 @@ Reusable illustrated vocabulary for early-childhood posters, flashcards, workshe
 ## Visual and technical standards
 
 - Landscape 1200 × 800 px RGBA PNG; transparent background.
-- Friendly 2D cartoon and recognizable silhouettes. Batches 1–2 use soft glossy raster art; Batches 3–4 use original smooth gradient vector-style artwork.
+- Friendly 2D cartoon and recognizable silhouettes. Batches 1–2 use soft glossy raster art; Batches 3–5 use original smooth gradient vector-style artwork.
 - Two variants per concept, sharing the same source illustration: illustration only and Indonesian/English bilingual.
 - Bilingual labels: Open Sans Bold and Regular; #2B2E30 and #4C3024. Font files are not bundled.
 - Preserve aspect ratio and alpha channel. Use light backgrounds for label readability.
@@ -47,15 +47,24 @@ Reusable illustrated vocabulary for early-childhood posters, flashcards, workshe
 | GFX-ANIMAL-CLOWNFISH | Ikan Badut | Clownfish | marine | [PNG](gfx-animal-clownfish-v1.png) | [PNG](gfx-animal-clownfish-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-JELLYFISH | Ubur-ubur | Jellyfish | marine | [PNG](gfx-animal-jellyfish-v1.png) | [PNG](gfx-animal-jellyfish-bilingual-v1.png) | Approved |
 | GFX-ANIMAL-SEA-STAR | Bintang Laut | Sea Star | marine | [PNG](gfx-animal-sea-star-v1.png) | [PNG](gfx-animal-sea-star-bilingual-v1.png) | Approved |
-| GFX-ANIMAL-PARROT | Burung Nuri | Parrot | birds | [PNG](gfx-animal-parrot-v1.png) | [PNG](gfx-animal-parrot-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-OWL | Burung Hantu | Owl | birds | [PNG](gfx-animal-owl-v1.png) | [PNG](gfx-animal-owl-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-EAGLE | Elang | Eagle | birds | [PNG](gfx-animal-eagle-v1.png) | [PNG](gfx-animal-eagle-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-PEACOCK | Merak | Peacock | birds | [PNG](gfx-animal-peacock-v1.png) | [PNG](gfx-animal-peacock-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-PENGUIN | Penguin | Penguin | birds | [PNG](gfx-animal-penguin-v1.png) | [PNG](gfx-animal-penguin-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-DUCK | Bebek | Duck | birds | [PNG](gfx-animal-duck-v1.png) | [PNG](gfx-animal-duck-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-FLAMINGO | Flamingo | Flamingo | birds | [PNG](gfx-animal-flamingo-v1.png) | [PNG](gfx-animal-flamingo-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-PIGEON | Merpati | Pigeon | birds | [PNG](gfx-animal-pigeon-v1.png) | [PNG](gfx-animal-pigeon-bilingual-v1.png) | Ready for Review |
-| GFX-ANIMAL-SPARROW | Burung Gereja | Sparrow | birds | [PNG](gfx-animal-sparrow-v1.png) | [PNG](gfx-animal-sparrow-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-PARROT | Burung Nuri | Parrot | birds | [PNG](gfx-animal-parrot-v1.png) | [PNG](gfx-animal-parrot-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-OWL | Burung Hantu | Owl | birds | [PNG](gfx-animal-owl-v1.png) | [PNG](gfx-animal-owl-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-EAGLE | Elang | Eagle | birds | [PNG](gfx-animal-eagle-v1.png) | [PNG](gfx-animal-eagle-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-PEACOCK | Merak | Peacock | birds | [PNG](gfx-animal-peacock-v1.png) | [PNG](gfx-animal-peacock-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-PENGUIN | Penguin | Penguin | birds | [PNG](gfx-animal-penguin-v1.png) | [PNG](gfx-animal-penguin-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-DUCK | Bebek | Duck | birds | [PNG](gfx-animal-duck-v1.png) | [PNG](gfx-animal-duck-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-FLAMINGO | Flamingo | Flamingo | birds | [PNG](gfx-animal-flamingo-v1.png) | [PNG](gfx-animal-flamingo-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-PIGEON | Merpati | Pigeon | birds | [PNG](gfx-animal-pigeon-v1.png) | [PNG](gfx-animal-pigeon-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-SPARROW | Burung Gereja | Sparrow | birds | [PNG](gfx-animal-sparrow-v1.png) | [PNG](gfx-animal-sparrow-bilingual-v1.png) | Approved |
+| GFX-ANIMAL-BUTTERFLY | Kupu-kupu | Butterfly | insects | [PNG](gfx-animal-butterfly-v1.png) | [PNG](gfx-animal-butterfly-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-BEE | Lebah | Bee | insects | [PNG](gfx-animal-bee-v1.png) | [PNG](gfx-animal-bee-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-ANT | Semut | Ant | insects | [PNG](gfx-animal-ant-v1.png) | [PNG](gfx-animal-ant-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-LADYBUG | Kumbang Koksi | Ladybug | insects | [PNG](gfx-animal-ladybug-v1.png) | [PNG](gfx-animal-ladybug-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-BEETLE | Kumbang | Beetle | insects | [PNG](gfx-animal-beetle-v1.png) | [PNG](gfx-animal-beetle-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-GRASSHOPPER | Belalang | Grasshopper | insects | [PNG](gfx-animal-grasshopper-v1.png) | [PNG](gfx-animal-grasshopper-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-FLY | Lalat | Fly | insects | [PNG](gfx-animal-fly-v1.png) | [PNG](gfx-animal-fly-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-MOSQUITO | Nyamuk | Mosquito | insects | [PNG](gfx-animal-mosquito-v1.png) | [PNG](gfx-animal-mosquito-bilingual-v1.png) | Ready for Review |
+| GFX-ANIMAL-DRAGONFLY | Capung | Dragonfly | insects | [PNG](gfx-animal-dragonfly-v1.png) | [PNG](gfx-animal-dragonfly-bilingual-v1.png) | Ready for Review |
 
 ## Educational grouping and notes
 
@@ -104,11 +113,23 @@ Birds are a biological class; this learning group overlaps with farm, marine and
 - **Merpati / Pigeon:** Merpati memiliki sayap dan dapat ditemukan di berbagai lingkungan.
 - **Burung Gereja / Sparrow:** Burung gereja berukuran kecil; ilustrasi ini menggambarkan burung gereja berwarna cokelat.
 
+Insects have three pairs of legs, a pair of antennae and three main body regions. These are simplified cartoon illustrations; limbs may be partly obscured by pose or wings. Ladybugs are beetles; the general beetle asset represents a different example, not a mutually exclusive category.
+
+- **Kupu-kupu / Butterfly:** Kupu-kupu memiliki dua pasang sayap dan mengalami metamorfosis sempurna.
+- **Lebah / Bee:** Banyak lebah membantu penyerbukan bunga. Amati tanpa menyentuh.
+- **Semut / Ant:** Semut memiliki enam kaki dan hidup berkoloni.
+- **Kumbang Koksi / Ladybug:** Kumbang koksi adalah jenis kumbang; warna dan pola bintiknya beragam.
+- **Kumbang / Beetle:** Kumbang memiliki sayap depan keras yang melindungi sayap belakang.
+- **Belalang / Grasshopper:** Belalang memiliki kaki belakang kuat untuk melompat.
+- **Lalat / Fly:** Lalat memiliki sepasang sayap untuk terbang.
+- **Nyamuk / Mosquito:** Nyamuk memiliki sepasang sayap; beberapa jenis dapat menularkan penyakit.
+- **Capung / Dragonfly:** Capung memiliki dua pasang sayap dan mata majemuk besar.
+
 Avoid teaching that all individuals of a species look identical. Encourage respectful observation of animals with adult supervision; do not encourage children to approach unfamiliar animals.
 
 ## Machine-readable index
 
-[asset-index.json](asset-index.json) records 66 unique asset IDs and 33 concept IDs, group, vocabulary, variants, dimensions, relative file path, repository path, status, educational note and SHA-256 checksum. Resolve `file` relative to this directory. Use `concept_id` to match a plain image with its bilingual variant.
+[asset-index.json](asset-index.json) records 84 unique asset IDs and 42 concept IDs, group, vocabulary, variants, dimensions, relative file path, repository path, status, educational note and SHA-256 checksum. Resolve `file` relative to this directory. Use `concept_id` to match a plain image with its bilingual variant.
 
 ## AI production workflow
 
@@ -122,7 +143,7 @@ Avoid teaching that all individuals of a species look identical. Encourage respe
 
 ## Validation and scope
 
-All 66 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and SHA-256. Batches 1–3 are owner-approved; all 48 earlier PNGs remain byte-identical to the saved v1.2 package. Batch 4 uses original gradient vector illustrations following the approved marine style after an image generator error. Batch 4 is pending owner review and upload. Both variants share the same artwork. No animal assets are in Skill v1.0. Insects, reptiles and amphibians remain planned; no sound files or 3D models are included.
+All 84 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and SHA-256. Batches 1–4 are owner-approved; all 66 earlier PNGs remain byte-identical to the saved v1.3 package. Batch 5 uses original gradient vector illustrations following the approved marine and bird style after an image generator error. Batch 5 is pending owner review and upload. Both variants share the same artwork. No animal assets are in Skill v1.0. Reptiles and amphibians remain planned; no sound files or 3D models are included.
 
 ## Version history
 
@@ -132,5 +153,6 @@ All 66 PNGs were checked for decoding, dimensions, alpha, unique IDs, paths and 
 | 1.1 | Batch 1 owner approval; nine wild animal concepts added |
 | 1.2 | Batch 2 owner approval; nine marine animal concepts added |
 | 1.3 | Batch 3 owner approval; nine bird concepts added |
+| 1.4 | Batch 4 owner approval; nine insect concepts added |
 
 Developed by VINI AI STUDIO.
