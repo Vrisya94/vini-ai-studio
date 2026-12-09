@@ -1,0 +1,1137 @@
+{
+  "studio": "VINI AI STUDIO",
+  "version": "1.0",
+  "schema_version": "1.0",
+  "status": "Ready for Review",
+  "index_path": "10-asset-index/master-asset-index.json",
+  "index_version": "1.0",
+  "asset_count": 282,
+  "coordinate_system": {
+    "box": "[x,y,width,height]",
+    "origin": "top-left",
+    "units": "normalized",
+    "background_index_placement_zone": "[left,top,right,bottom]"
+  },
+  "layer_order": {
+    "background": 0,
+    "panel": 10,
+    "object": 20,
+    "character": 30,
+    "text": 40,
+    "control": 50
+  },
+  "defaults": {
+    "audience_age": [
+      4,
+      6
+    ],
+    "language": "id",
+    "font_heading": [
+      "Nunito ExtraBold",
+      "Fredoka Bold"
+    ],
+    "font_body": [
+      "Nunito",
+      "Open Sans"
+    ],
+    "source_assets_read_only": true,
+    "release_requires_qc": true
+  },
+  "templates": [
+    {
+      "template_id": "TPL-FLASHCARD",
+      "name": "Flashcard bilingual",
+      "canvas": {
+        "width_px": 1240,
+        "height_px": 1748,
+        "width_mm": 105,
+        "height_mm": 148,
+        "ppi": 300,
+        "safe_margin": [
+          0.1,
+          0.07,
+          0.1,
+          0.07
+        ]
+      },
+      "output_formats": [
+        "PDF",
+        "PNG"
+      ],
+      "slots": [
+        {
+          "slot_id": "title",
+          "role": "text",
+          "box": [
+            0.1,
+            0.08,
+            0.8,
+            0.1
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "concept",
+          "role": "bilingual",
+          "box": [
+            0.1,
+            0.2,
+            0.8,
+            0.51
+          ],
+          "z": 20,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "character",
+          "role": "character",
+          "box": [
+            0.33,
+            0.73,
+            0.34,
+            0.18
+          ],
+          "z": 30,
+          "required": false,
+          "fit": "contain"
+        }
+      ],
+      "example": {
+        "project_id": "VINI-FLASHCARD-DEMO-001-v1.0",
+        "template_id": "TPL-FLASHCARD",
+        "topic": "Kucing",
+        "audience_age": [
+          4,
+          6
+        ],
+        "language": "id-en",
+        "learning_objective": "Menyebut nama kucing dalam dua bahasa.",
+        "quantity": 1,
+        "output_format": "PDF",
+        "canvas": {
+          "width_px": 1240,
+          "height_px": 1748,
+          "width_mm": 105,
+          "height_mm": 148,
+          "ppi": 300,
+          "safe_margin": [
+            0.1,
+            0.07,
+            0.1,
+            0.07
+          ]
+        },
+        "asset_index_version": "1.0",
+        "status": "Plan Only",
+        "scenes": [
+          {
+            "scene_id": "SCENE-001",
+            "learning_objective": "Menyebut nama kucing dalam dua bahasa.",
+            "layers": [
+              {
+                "slot_id": "title",
+                "text": "Hewan Peliharaan"
+              },
+              {
+                "slot_id": "concept",
+                "asset_id": "GFX-ANIMAL-CAT-BILINGUAL",
+                "repository_path": "02-educational-graphics/animals/gfx-animal-cat-bilingual-v1.png",
+                "sha256": "d46baeb3d26f7720c67cb9a17e1ce1c23bd37a69ac1d746975acc736181744cb"
+              },
+              {
+                "slot_id": "character",
+                "asset_id": "CHAR-001-POSE-009",
+                "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+                "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f"
+              }
+            ],
+            "learning_content": {
+              "topic": "Kucing",
+              "language": "id-en",
+              "answer": "Kucing / Cat"
+            }
+          }
+        ]
+      },
+      "background_color": "#FFF9EF",
+      "rules": [
+        "One concept per card; label already embedded; no duplicate label."
+      ]
+    },
+    {
+      "template_id": "TPL-WORKSHEET",
+      "name": "Worksheet counting",
+      "canvas": {
+        "width_px": 2480,
+        "height_px": 3508,
+        "width_mm": 210,
+        "height_mm": 297,
+        "ppi": 300,
+        "safe_margin": [
+          0.06,
+          0.05,
+          0.06,
+          0.05
+        ]
+      },
+      "output_formats": [
+        "PDF",
+        "PNG"
+      ],
+      "slots": [
+        {
+          "slot_id": "title",
+          "role": "text",
+          "box": [
+            0.06,
+            0.06,
+            0.88,
+            0.08
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "instruction",
+          "role": "text",
+          "box": [
+            0.06,
+            0.16,
+            0.88,
+            0.08
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "object1",
+          "role": "illustration",
+          "box": [
+            0.08,
+            0.28,
+            0.26,
+            0.18
+          ],
+          "z": 20,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "object2",
+          "role": "illustration",
+          "box": [
+            0.37,
+            0.28,
+            0.26,
+            0.18
+          ],
+          "z": 20,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "object3",
+          "role": "illustration",
+          "box": [
+            0.66,
+            0.28,
+            0.26,
+            0.18
+          ],
+          "z": 20,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "response",
+          "role": "text",
+          "box": [
+            0.1,
+            0.52,
+            0.8,
+            0.23
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "character",
+          "role": "character",
+          "box": [
+            0.65,
+            0.77,
+            0.23,
+            0.17
+          ],
+          "z": 30,
+          "required": false,
+          "fit": "contain"
+        }
+      ],
+      "example": {
+        "project_id": "VINI-WORKSHEET-DEMO-001-v1.0",
+        "template_id": "TPL-WORKSHEET",
+        "topic": "Menghitung apel",
+        "audience_age": [
+          4,
+          6
+        ],
+        "language": "id",
+        "learning_objective": "Menghitung tiga apel.",
+        "quantity": 1,
+        "output_format": "PDF",
+        "canvas": {
+          "width_px": 2480,
+          "height_px": 3508,
+          "width_mm": 210,
+          "height_mm": 297,
+          "ppi": 300,
+          "safe_margin": [
+            0.06,
+            0.05,
+            0.06,
+            0.05
+          ]
+        },
+        "asset_index_version": "1.0",
+        "status": "Plan Only",
+        "scenes": [
+          {
+            "scene_id": "SCENE-001",
+            "learning_objective": "Menghitung tiga apel.",
+            "layers": [
+              {
+                "slot_id": "title",
+                "text": "Ayo Berhitung"
+              },
+              {
+                "slot_id": "instruction",
+                "text": "Hitung jumlah apel di bawah ini."
+              },
+              {
+                "slot_id": "object1",
+                "asset_id": "GFX-FRUIT-APPLE",
+                "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-v1.png",
+                "sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4"
+              },
+              {
+                "slot_id": "object2",
+                "asset_id": "GFX-FRUIT-APPLE",
+                "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-v1.png",
+                "sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4"
+              },
+              {
+                "slot_id": "object3",
+                "asset_id": "GFX-FRUIT-APPLE",
+                "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-v1.png",
+                "sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4"
+              },
+              {
+                "slot_id": "response",
+                "text": "Jumlah apel: __________"
+              },
+              {
+                "slot_id": "character",
+                "asset_id": "CHAR-001-POSE-004",
+                "repository_path": "01-characters/CHAR-001/2D/poses/pose-writing.png",
+                "sha256": "8505ac961678fd877d30f32cfe444329bf8d39585fb3f38d0cd0f6c955fccb6c"
+              }
+            ],
+            "learning_content": {
+              "topic": "Menghitung apel",
+              "answer_key": [
+                {
+                  "item_id": "Q1",
+                  "answer": 3,
+                  "distribution": "teacher only; export separately"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "background_color": "#FFFFFF",
+      "rules": [
+        "Three separate one-apple illustrations; answer key must not appear on student page."
+      ]
+    },
+    {
+      "template_id": "TPL-POSTER",
+      "name": "Educational poster",
+      "canvas": {
+        "width_px": 2480,
+        "height_px": 3508,
+        "width_mm": 210,
+        "height_mm": 297,
+        "ppi": 300,
+        "safe_margin": [
+          0.06,
+          0.05,
+          0.06,
+          0.05
+        ]
+      },
+      "output_formats": [
+        "PDF",
+        "PNG"
+      ],
+      "slots": [
+        {
+          "slot_id": "title",
+          "role": "text",
+          "box": [
+            0.06,
+            0.06,
+            0.88,
+            0.12
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "concept",
+          "role": "symbol",
+          "box": [
+            0.12,
+            0.2,
+            0.76,
+            0.45
+          ],
+          "z": 20,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "character",
+          "role": "character",
+          "box": [
+            0.08,
+            0.68,
+            0.31,
+            0.25
+          ],
+          "z": 30,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "caption",
+          "role": "text",
+          "box": [
+            0.43,
+            0.7,
+            0.5,
+            0.18
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        }
+      ],
+      "example": {
+        "project_id": "VINI-POSTER-DEMO-001-v1.0",
+        "template_id": "TPL-POSTER",
+        "topic": "Huruf A",
+        "audience_age": [
+          4,
+          6
+        ],
+        "language": "id",
+        "learning_objective": "Mengenali huruf A.",
+        "quantity": 1,
+        "output_format": "PDF",
+        "canvas": {
+          "width_px": 2480,
+          "height_px": 3508,
+          "width_mm": 210,
+          "height_mm": 297,
+          "ppi": 300,
+          "safe_margin": [
+            0.06,
+            0.05,
+            0.06,
+            0.05
+          ]
+        },
+        "asset_index_version": "1.0",
+        "status": "Plan Only",
+        "scenes": [
+          {
+            "scene_id": "SCENE-001",
+            "learning_objective": "Mengenali huruf A.",
+            "layers": [
+              {
+                "slot_id": "title",
+                "text": "Ayo Mengenal Huruf A"
+              },
+              {
+                "slot_id": "concept",
+                "asset_id": "GFX-ALPHABET-A",
+                "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-a-v1.png",
+                "sha256": "a5e70df51172c76c8c7a96d131ff0132d74e6e26cd3a565fdee69715d65c84a3"
+              },
+              {
+                "slot_id": "character",
+                "asset_id": "CHAR-001-POSE-002",
+                "repository_path": "01-characters/CHAR-001/2D/poses/pose-pointing.png",
+                "sha256": "d8ef9259e89d2514eb9345657d0390b35500cad94ee5417bb52689f7cc7c4b92"
+              },
+              {
+                "slot_id": "caption",
+                "text": "Ayo sebutkan huruf ini!"
+              }
+            ],
+            "learning_content": {
+              "topic": "Huruf A",
+              "answer": "A"
+            }
+          }
+        ]
+      },
+      "background_color": "#FFF9EF"
+    },
+    {
+      "template_id": "TPL-STORYBOOK",
+      "name": "Storybook page",
+      "canvas": {
+        "width_px": 2480,
+        "height_px": 3508,
+        "width_mm": 210,
+        "height_mm": 297,
+        "ppi": 300,
+        "safe_margin": [
+          0.06,
+          0.05,
+          0.06,
+          0.05
+        ]
+      },
+      "output_formats": [
+        "PDF",
+        "PNG"
+      ],
+      "slots": [
+        {
+          "slot_id": "title",
+          "role": "text",
+          "box": [
+            0.06,
+            0.06,
+            0.88,
+            0.1
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "background",
+          "role": "background",
+          "box": [
+            0.06,
+            0.2,
+            0.88,
+            0.49
+          ],
+          "z": 0,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "plant",
+          "role": "illustration",
+          "box": [
+            0.55,
+            0.32,
+            0.32,
+            0.28
+          ],
+          "z": 20,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "character",
+          "role": "character",
+          "box": [
+            0.12,
+            0.32,
+            0.32,
+            0.31
+          ],
+          "z": 30,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "story",
+          "role": "text",
+          "box": [
+            0.06,
+            0.74,
+            0.88,
+            0.18
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        }
+      ],
+      "example": {
+        "project_id": "VINI-STORYBOOK-DEMO-001-v1.0",
+        "template_id": "TPL-STORYBOOK",
+        "topic": "Bunga matahari",
+        "audience_age": [
+          4,
+          6
+        ],
+        "language": "id",
+        "learning_objective": "Mengenali bunga matahari.",
+        "quantity": 1,
+        "output_format": "PDF",
+        "canvas": {
+          "width_px": 2480,
+          "height_px": 3508,
+          "width_mm": 210,
+          "height_mm": 297,
+          "ppi": 300,
+          "safe_margin": [
+            0.06,
+            0.05,
+            0.06,
+            0.05
+          ]
+        },
+        "asset_index_version": "1.0",
+        "status": "Plan Only",
+        "scenes": [
+          {
+            "scene_id": "SCENE-001",
+            "learning_objective": "Mengenali bunga matahari.",
+            "layers": [
+              {
+                "slot_id": "title",
+                "text": "Kaysan di Taman"
+              },
+              {
+                "slot_id": "background",
+                "asset_id": "BG-NATURE-GARDEN",
+                "repository_path": "03-backgrounds/environments/bg-nature-garden-v1.png",
+                "sha256": "b53ce142b26f08e71c47c2de60a5c3ba89b6b67e6d583e721aeb002c8d3d55a1"
+              },
+              {
+                "slot_id": "plant",
+                "asset_id": "GFX-PLANT-SUNFLOWER",
+                "repository_path": "02-educational-graphics/plants/gfx-plant-sunflower-v1.png",
+                "sha256": "ff858a74988dc2be7eca1eea0c05dbcccee17fa5e792bcfcaef32b40b28b2cef"
+              },
+              {
+                "slot_id": "character",
+                "asset_id": "CHAR-001-POSE-009",
+                "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+                "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f"
+              },
+              {
+                "slot_id": "story",
+                "text": "Kaysan melihat bunga matahari. Ia mengamati bunga kuning itu dari dekat tanpa memetiknya."
+              }
+            ],
+            "learning_content": {
+              "topic": "Bunga matahari"
+            }
+          }
+        ]
+      },
+      "background_color": "#FFF9EF",
+      "rules": [
+        "Background is a landscape panel; review ground alignment after contain fit."
+      ]
+    },
+    {
+      "template_id": "TPL-GAME",
+      "name": "Educational game screen",
+      "canvas": {
+        "width_px": 1920,
+        "height_px": 1080,
+        "safe_margin": [
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ]
+      },
+      "output_formats": [
+        "HTML"
+      ],
+      "slots": [
+        {
+          "slot_id": "background",
+          "role": "background",
+          "box": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "z": 0,
+          "required": true,
+          "fit": "cover"
+        },
+        {
+          "slot_id": "instruction",
+          "role": "text",
+          "box": [
+            0.1,
+            0.06,
+            0.8,
+            0.12
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "character",
+          "role": "character",
+          "box": [
+            0.06,
+            0.27,
+            0.27,
+            0.61
+          ],
+          "z": 30,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "choice1",
+          "role": "illustration",
+          "box": [
+            0.37,
+            0.24,
+            0.26,
+            0.48
+          ],
+          "z": 20,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "choice2",
+          "role": "illustration",
+          "box": [
+            0.66,
+            0.24,
+            0.26,
+            0.48
+          ],
+          "z": 20,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "feedback",
+          "role": "control",
+          "box": [
+            0.38,
+            0.76,
+            0.54,
+            0.15
+          ],
+          "z": 50,
+          "required": true,
+          "fit": "contain"
+        }
+      ],
+      "example": {
+        "project_id": "VINI-GAME-DEMO-001-v1.0",
+        "template_id": "TPL-GAME",
+        "topic": "Tebak hewan",
+        "audience_age": [
+          4,
+          6
+        ],
+        "language": "id",
+        "learning_objective": "Memilih gambar kucing.",
+        "quantity": 1,
+        "output_format": "HTML",
+        "canvas": {
+          "width_px": 1920,
+          "height_px": 1080,
+          "safe_margin": [
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ]
+        },
+        "asset_index_version": "1.0",
+        "status": "Plan Only",
+        "scenes": [
+          {
+            "scene_id": "SCENE-001",
+            "learning_objective": "Memilih gambar kucing.",
+            "layers": [
+              {
+                "slot_id": "background",
+                "asset_id": "BG-INDOOR-PLAYROOM",
+                "repository_path": "03-backgrounds/environments/bg-indoor-playroom-v1.png",
+                "sha256": "05b28298e8452edb9cabf856bc43c12dc77428eaa38b6549f2f4a241a05b536d"
+              },
+              {
+                "slot_id": "instruction",
+                "text": "Mana gambar kucing?"
+              },
+              {
+                "slot_id": "character",
+                "asset_id": "CHAR-001-POSE-008",
+                "repository_path": "01-characters/CHAR-001/2D/poses/pose-thinking.png",
+                "sha256": "cd1346b3437013e57377c7c0b84c0352085985184a4fc31d11329fd0d13a2638"
+              },
+              {
+                "slot_id": "choice1",
+                "asset_id": "GFX-ANIMAL-CAT",
+                "repository_path": "02-educational-graphics/animals/gfx-animal-cat-v1.png",
+                "sha256": "92faf57d1590693a9ccce34d6cf77755c1e1c66c25d7dc8b83586c11cf9ea690"
+              },
+              {
+                "slot_id": "choice2",
+                "asset_id": "GFX-ANIMAL-DOG",
+                "repository_path": "02-educational-graphics/animals/gfx-animal-dog-v1.png",
+                "sha256": "f501d0e0e838dc771161fc5437f97787c912c7670af43085160d75d30ccaec88"
+              },
+              {
+                "slot_id": "feedback",
+                "text": "Pilih salah satu gambar."
+              }
+            ],
+            "learning_content": {
+              "topic": "Tebak hewan",
+              "interaction": {
+                "choices": [
+                  {
+                    "slot_id": "choice1",
+                    "accessible_label": "Kucing",
+                    "correct": true
+                  },
+                  {
+                    "slot_id": "choice2",
+                    "accessible_label": "Anjing",
+                    "correct": false
+                  }
+                ],
+                "correct_feedback": "Bagus! Ini kucing.",
+                "incorrect_feedback": "Coba lagi, ya.",
+                "retry": true,
+                "restart": true,
+                "keyboard": true,
+                "visible_answer_labels": false
+              }
+            }
+          }
+        ]
+      },
+      "rules": [
+        "Actual game requires code and runtime tests; accessible labels name the images for assistive technology."
+      ]
+    },
+    {
+      "template_id": "TPL-STORYBOARD",
+      "name": "Video storyboard frame",
+      "canvas": {
+        "width_px": 1920,
+        "height_px": 1080,
+        "safe_margin": [
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ]
+      },
+      "output_formats": [
+        "JSON",
+        "PDF"
+      ],
+      "slots": [
+        {
+          "slot_id": "background",
+          "role": "background",
+          "box": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "z": 0,
+          "required": true,
+          "fit": "cover"
+        },
+        {
+          "slot_id": "title",
+          "role": "text",
+          "box": [
+            0.1,
+            0.06,
+            0.8,
+            0.12
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "character",
+          "role": "character",
+          "box": [
+            0.08,
+            0.25,
+            0.32,
+            0.64
+          ],
+          "z": 30,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "object",
+          "role": "illustration",
+          "box": [
+            0.46,
+            0.25,
+            0.46,
+            0.58
+          ],
+          "z": 20,
+          "required": true,
+          "fit": "contain"
+        }
+      ],
+      "example": {
+        "project_id": "VINI-STORYBOARD-DEMO-001-v1.0",
+        "template_id": "TPL-STORYBOARD",
+        "topic": "Buku",
+        "audience_age": [
+          4,
+          6
+        ],
+        "language": "id",
+        "learning_objective": "Mengenal buku sebagai alat belajar.",
+        "quantity": 1,
+        "output_format": "JSON",
+        "canvas": {
+          "width_px": 1920,
+          "height_px": 1080,
+          "safe_margin": [
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ]
+        },
+        "asset_index_version": "1.0",
+        "status": "Plan Only",
+        "scenes": [
+          {
+            "scene_id": "SCENE-001",
+            "learning_objective": "Mengenal buku sebagai alat belajar.",
+            "layers": [
+              {
+                "slot_id": "background",
+                "asset_id": "BG-INDOOR-CLASSROOM",
+                "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+                "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71"
+              },
+              {
+                "slot_id": "title",
+                "text": "Ayo Membaca"
+              },
+              {
+                "slot_id": "character",
+                "asset_id": "CHAR-001-POSE-009",
+                "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+                "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f"
+              },
+              {
+                "slot_id": "object",
+                "asset_id": "PROP-EDUCATIONAL-BOOK",
+                "repository_path": "04-props/educational/prop-educational-book-v1.png",
+                "sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2"
+              }
+            ],
+            "learning_content": {
+              "topic": "Buku",
+              "duration_seconds": 6,
+              "camera": "medium wide, static",
+              "motion_intent": "Optional gentle camera push; not rendered",
+              "narration": "Ini buku. Buku membantu kita belajar.",
+              "transition": "cut",
+              "audio_status": "text only"
+            }
+          }
+        ]
+      },
+      "rules": [
+        "Static scene specification only; no MP4 or audio produced."
+      ]
+    },
+    {
+      "template_id": "TPL-PRESENTATION",
+      "name": "Educational presentation slide",
+      "canvas": {
+        "width_px": 1920,
+        "height_px": 1080,
+        "safe_margin": [
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ]
+      },
+      "output_formats": [
+        "PPTX",
+        "PNG",
+        "PDF"
+      ],
+      "slots": [
+        {
+          "slot_id": "background",
+          "role": "background",
+          "box": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "z": 0,
+          "required": true,
+          "fit": "cover"
+        },
+        {
+          "slot_id": "title",
+          "role": "text",
+          "box": [
+            0.1,
+            0.06,
+            0.8,
+            0.12
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "character",
+          "role": "character",
+          "box": [
+            0.06,
+            0.25,
+            0.3,
+            0.63
+          ],
+          "z": 30,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "concept",
+          "role": "symbol",
+          "box": [
+            0.39,
+            0.22,
+            0.53,
+            0.49
+          ],
+          "z": 20,
+          "required": true,
+          "fit": "contain"
+        },
+        {
+          "slot_id": "caption",
+          "role": "text",
+          "box": [
+            0.39,
+            0.75,
+            0.53,
+            0.15
+          ],
+          "z": 40,
+          "required": true,
+          "fit": "contain"
+        }
+      ],
+      "example": {
+        "project_id": "VINI-PRESENTATION-DEMO-001-v1.0",
+        "template_id": "TPL-PRESENTATION",
+        "topic": "Angka lima",
+        "audience_age": [
+          4,
+          6
+        ],
+        "language": "id",
+        "learning_objective": "Mengenali angka lima.",
+        "quantity": 1,
+        "output_format": "PPTX",
+        "canvas": {
+          "width_px": 1920,
+          "height_px": 1080,
+          "safe_margin": [
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ]
+        },
+        "asset_index_version": "1.0",
+        "status": "Plan Only",
+        "scenes": [
+          {
+            "scene_id": "SCENE-001",
+            "learning_objective": "Mengenali angka lima.",
+            "layers": [
+              {
+                "slot_id": "background",
+                "asset_id": "BG-INDOOR-EDUCATIONAL-STUDIO",
+                "repository_path": "03-backgrounds/environments/bg-indoor-educational-studio-v1.png",
+                "sha256": "bcbd6860361de2a58f6d5608cadce129eabee71aca3642d61aad283534035005"
+              },
+              {
+                "slot_id": "title",
+                "text": "Angka 5"
+              },
+              {
+                "slot_id": "character",
+                "asset_id": "CHAR-001-POSE-009",
+                "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+                "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f"
+              },
+              {
+                "slot_id": "concept",
+                "asset_id": "GFX-NUMBER-05",
+                "repository_path": "02-educational-graphics/numbers/gfx-number-05-v1.png",
+                "sha256": "126e981c2c222a5380ca95bc58dbc1cfc843d9600cb506339fb894b445e877ba"
+              },
+              {
+                "slot_id": "caption",
+                "text": "Ayo hitung titiknya bersama-sama."
+              }
+            ],
+            "learning_content": {
+              "topic": "Angka lima",
+              "answer": 5
+            }
+          }
+        ]
+      },
+      "rules": [
+        "Verify five dots and correct symbol; not a hidden-answer quiz."
+      ]
+    }
+  ]
+}
