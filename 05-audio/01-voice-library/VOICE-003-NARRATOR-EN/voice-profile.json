@@ -1,0 +1,141 @@
+{
+  "document_id": "VOICE-003-PROFILE",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 5",
+  "voice_id": "VOICE-003",
+  "name": "English Narrator",
+  "character_id": null,
+  "role": "Narator pembelajaran bahasa Inggris",
+  "status": "Planned",
+  "documentation_approval": "Pending",
+  "license_status": "Pending",
+  "rights_reference": null,
+  "language": {
+    "primary": "en-US",
+    "additional_planned": [],
+    "approved": []
+  },
+  "style_targets": {
+    "tone": "Friendly, calm, clear, naturally expressive.",
+    "pitch": "Comfortable conversational range.",
+    "delivery": "Use consistent en-US pronunciation as a provisional house choice; articulate word endings and pause between items.",
+    "avoid": "Exaggerated accent, rushed delivery, spelling words instead of speaking them unless instructed.",
+    "narrative_words_per_minute": [
+      100,
+      120
+    ],
+    "notes": "Indicative targets for continuous speech only; not measured. Do not force short words or unnatural pacing."
+  },
+  "intended_uses": [
+    "English narration",
+    "English vocabulary",
+    "letter names",
+    "number names"
+  ],
+  "source": {
+    "type": "unknown",
+    "provider": null,
+    "model_version": null,
+    "source_reference": null
+  },
+  "master_target": {
+    "container": "WAV",
+    "codec": "PCM signed 24-bit",
+    "sample_rate": 48000,
+    "bit_depth": 24,
+    "channels": 1
+  },
+  "distribution_target": {
+    "container": "MP3",
+    "bitrate_kbps": 128,
+    "channels": 1
+  },
+  "test_script": "../../06-audio-production/templates/voice-test-script.md",
+  "quality_checklist": "../../06-audio-production/quality-control/voice-quality-checklist.md",
+  "approved_samples": [],
+  "test_samples": [
+    {
+      "audio_id": "AUD-VOICE-003-INTRO-EN",
+      "language": "en-US",
+      "transcript": "Hello! Today we will learn about the number five.",
+      "delivery_direction": "Friendly and clear",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-003-narrator-en-intro-en-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-003-STORY-EN",
+      "language": "en-US",
+      "transcript": "Kaysan sees a butterfly near a flower.",
+      "delivery_direction": "Gentle storytelling",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-003-narrator-en-story-en-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-003-COUNT-EN",
+      "language": "en-US",
+      "transcript": "One, two, three, four, five.",
+      "delivery_direction": "Pause briefly between numbers",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-003-narrator-en-count-en-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-003-WORD-EN",
+      "language": "en-US",
+      "transcript": "Cat.",
+      "delivery_direction": "One concept; clear final consonant",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-003-narrator-en-word-en-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-003-LETTER-EN",
+      "language": "en-US",
+      "transcript": "A.",
+      "delivery_direction": "Letter name, not phonics",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-003-narrator-en-letter-en-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-003-CLOSING-EN",
+      "language": "en-US",
+      "transcript": "Great work! See you next time.",
+      "delivery_direction": "Warm, no shouting",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-003-narrator-en-closing-en-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    }
+  ],
+  "owner_approval": {
+    "status": "Pending",
+    "date": null
+  },
+  "notes": "Documentation only. No audio, actual source, measured metadata, license clearance or listening approval yet. No identifiable voice imitation or cloning."
+}

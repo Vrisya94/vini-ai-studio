@@ -1,0 +1,144 @@
+{
+  "document_id": "VOICE-001-PROFILE",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 5",
+  "voice_id": "VOICE-001",
+  "name": "Kaysan Character Voice",
+  "character_id": "CHAR-001",
+  "role": "Fictional educational explorer / CHAR-001",
+  "status": "Planned",
+  "documentation_approval": "Pending",
+  "license_status": "Pending",
+  "rights_reference": null,
+  "language": {
+    "primary": "id-ID",
+    "additional_planned": [
+      "en-US"
+    ],
+    "approved": []
+  },
+  "style_targets": {
+    "tone": "Ceria, hangat, penasaran, spontan tetapi jelas.",
+    "pitch": "Ringan dan nyaman dalam rentang alami pengisi suara; tidak dipaksa menjadi suara balita.",
+    "delivery": "Kalimat pendek, penekanan kata kunci, jeda ringan; ekspresif tanpa berteriak.",
+    "avoid": "Meniru anak sungguhan, suara melengking, baby talk, cadel yang disengaja, teriakan.",
+    "narrative_words_per_minute": [
+      100,
+      120
+    ],
+    "notes": "Indicative targets for continuous speech only; not measured. Do not force short words or unnatural pacing."
+  },
+  "intended_uses": [
+    "dialog karakter",
+    "sapaan",
+    "pertanyaan",
+    "apresiasi",
+    "cerita pendek"
+  ],
+  "source": {
+    "type": "unknown",
+    "provider": null,
+    "model_version": null,
+    "source_reference": null
+  },
+  "master_target": {
+    "container": "WAV",
+    "codec": "PCM signed 24-bit",
+    "sample_rate": 48000,
+    "bit_depth": 24,
+    "channels": 1
+  },
+  "distribution_target": {
+    "container": "MP3",
+    "bitrate_kbps": 128,
+    "channels": 1
+  },
+  "test_script": "../../06-audio-production/templates/voice-test-script.md",
+  "quality_checklist": "../../06-audio-production/quality-control/voice-quality-checklist.md",
+  "approved_samples": [],
+  "test_samples": [
+    {
+      "audio_id": "AUD-VOICE-001-GREETING-ID",
+      "language": "id-ID",
+      "transcript": "Halo, teman-teman! Ayo belajar bersama Kaysan.",
+      "delivery_direction": "Hangat dan ceria",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-001-kaysan-greeting-id-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-001-CURIOUS-ID",
+      "language": "id-ID",
+      "transcript": "Wah, apa yang ada di dalam buku ini?",
+      "delivery_direction": "Penasaran, bukan terkejut keras",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-001-kaysan-curious-id-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-001-EXPLAIN-ID",
+      "language": "id-ID",
+      "transcript": "Ini apel. Apel dimulai dengan huruf A.",
+      "delivery_direction": "Artikulasi jelas, jeda antarkalimat",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-001-kaysan-explain-id-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-001-QUESTION-ID",
+      "language": "id-ID",
+      "transcript": "Apel dimulai dengan huruf apa?",
+      "delivery_direction": "Intonasi tanya; uji alokasi scene 05",
+      "planned_max_duration_seconds": 3,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-001-kaysan-question-id-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-001-CELEBRATE-ID",
+      "language": "id-ID",
+      "transcript": "Hebat! Kita sudah belajar hal baru hari ini.",
+      "delivery_direction": "Gembira, volume stabil",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-001-kaysan-celebrate-id-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-001-GREETING-EN",
+      "language": "en-US",
+      "transcript": "Hello, friends! Let’s learn together.",
+      "delivery_direction": "Ceria, pengucapan natural",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": true,
+      "planned_master_filename": "voice-001-kaysan-greeting-en-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    }
+  ],
+  "owner_approval": {
+    "status": "Pending",
+    "date": null
+  },
+  "notes": "Documentation only. No audio, actual source, measured metadata, license clearance or listening approval yet. No identifiable voice imitation or cloning."
+}

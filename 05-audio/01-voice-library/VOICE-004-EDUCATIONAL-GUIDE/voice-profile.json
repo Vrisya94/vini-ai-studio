@@ -1,0 +1,143 @@
+{
+  "document_id": "VOICE-004-PROFILE",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 5",
+  "voice_id": "VOICE-004",
+  "name": "Educational Guide",
+  "character_id": null,
+  "role": "Pemandu aktivitas dan evaluasi edukatif",
+  "status": "Planned",
+  "documentation_approval": "Pending",
+  "license_status": "Pending",
+  "rights_reference": null,
+  "language": {
+    "primary": "id-ID",
+    "additional_planned": [
+      "en-US"
+    ],
+    "approved": []
+  },
+  "style_targets": {
+    "tone": "Sabar, suportif, interaktif, jelas.",
+    "pitch": "Rentang percakapan stabil dengan penekanan ringan.",
+    "delivery": "Satu instruksi per kalimat; beri waktu menjawab; apresiasi usaha, bukan hanya hasil.",
+    "avoid": "Menyalahkan, mempermalukan, memberi tekanan waktu, membocorkan jawaban sebelum kesempatan menjawab.",
+    "narrative_words_per_minute": [
+      100,
+      120
+    ],
+    "notes": "Indicative targets for continuous speech only; not measured. Do not force short words or unnatural pacing."
+  },
+  "intended_uses": [
+    "instruksi game",
+    "pertanyaan",
+    "feedback",
+    "aktivitas presentasi"
+  ],
+  "source": {
+    "type": "unknown",
+    "provider": null,
+    "model_version": null,
+    "source_reference": null
+  },
+  "master_target": {
+    "container": "WAV",
+    "codec": "PCM signed 24-bit",
+    "sample_rate": 48000,
+    "bit_depth": 24,
+    "channels": 1
+  },
+  "distribution_target": {
+    "container": "MP3",
+    "bitrate_kbps": 128,
+    "channels": 1
+  },
+  "test_script": "../../06-audio-production/templates/voice-test-script.md",
+  "quality_checklist": "../../06-audio-production/quality-control/voice-quality-checklist.md",
+  "approved_samples": [],
+  "test_samples": [
+    {
+      "audio_id": "AUD-VOICE-004-INSTRUCTION-ID",
+      "language": "id-ID",
+      "transcript": "Pilih gambar yang menunjukkan lima apel.",
+      "delivery_direction": "Satu instruksi yang jelas",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-004-educational-guide-instruction-id-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-004-QUESTION-ID",
+      "language": "id-ID",
+      "transcript": "Berapa jumlah bola?",
+      "delivery_direction": "Tanya, sisakan waktu untuk menjawab di timeline",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-004-educational-guide-question-id-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-004-CORRECT-ID",
+      "language": "id-ID",
+      "transcript": "Bagus! Jawabanmu tepat.",
+      "delivery_direction": "Apresiasi, tidak berteriak",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-004-educational-guide-correct-id-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-004-RETRY-ID",
+      "language": "id-ID",
+      "transcript": "Ayo coba lagi. Hitung satu per satu.",
+      "delivery_direction": "Sabar dan tidak menghakimi",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": false,
+      "planned_master_filename": "voice-004-educational-guide-retry-id-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-004-INSTRUCTION-EN",
+      "language": "en-US",
+      "transcript": "Count the apples, one at a time.",
+      "delivery_direction": "Clear instruction",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": true,
+      "planned_master_filename": "voice-004-educational-guide-instruction-en-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    },
+    {
+      "audio_id": "AUD-VOICE-004-RETRY-EN",
+      "language": "en-US",
+      "transcript": "Let’s try again. Take your time.",
+      "delivery_direction": "Supportive and calm",
+      "planned_max_duration_seconds": null,
+      "optional_language_pilot": true,
+      "planned_master_filename": "voice-004-educational-guide-retry-en-v1.wav",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "files": []
+    }
+  ],
+  "owner_approval": {
+    "status": "Pending",
+    "date": null
+  },
+  "notes": "Documentation only. No audio, actual source, measured metadata, license clearance or listening approval yet. No identifiable voice imitation or cloning."
+}
