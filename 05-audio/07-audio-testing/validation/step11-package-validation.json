@@ -1,0 +1,50 @@
+{
+  "document_id": "VINI-AUD-PRON-VALID-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 11",
+  "source": {
+    "repository_path": "10-asset-index/master-asset-index.json",
+    "index_id": "VINI-MASTER-EDUCATIONAL-ASSET-INDEX",
+    "version": "1.0",
+    "sha256": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+    "source_archive": "vini-ai-studio-education-v2.zip",
+    "verification_scope": "Packaged index and PNG bytes; live private repository not accessed"
+  },
+  "counts": {
+    "source_png": 282,
+    "mapped_png": 253,
+    "concepts": 162,
+    "planned_audio": 324,
+    "previous_package_files": 74,
+    "new_files": 9
+  },
+  "checks": {
+    "source_index_and_282_png_sha256": "PASS",
+    "concept_grouping_and_label_consistency": "PASS",
+    "unique_audio_ids_and_paths": "PASS",
+    "no_collision_with_58_prior_audio_ids": "PASS",
+    "visual_mapping_referential_integrity": "PASS",
+    "planned_status_and_empty_files": "PASS",
+    "prior_file_path_conflicts": "PASS",
+    "relative_markdown_links": "PASS",
+    "json_parse": "PASS"
+  },
+  "runtime": {
+    "macbook_step07": "NOT_RUN",
+    "macbook_step09": "NOT_RUN",
+    "macbook_step10": "NOT_RUN",
+    "macbook_step11": "NOT_RUN",
+    "actual_audio": "NOT_RUN",
+    "release_status": "BLOCKED"
+  },
+  "browser_tests": {
+    "file_uri": "NOT_VERIFIED",
+    "initial_324_rows": "PASS",
+    "indonesian_animals_51": "PASS",
+    "search_kucing": "PASS",
+    "download_json": "PASS",
+    "english_numbers_21": "PASS",
+    "empty_filter": "PASS"
+  },
+  "browser_page_errors": []
+}

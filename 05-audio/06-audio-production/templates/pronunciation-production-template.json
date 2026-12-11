@@ -1,0 +1,68 @@
+{
+  "document_id": "VINI-AUD-PRON-TPL-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 11",
+  "template_only": true,
+  "record": {
+    "audio_id": null,
+    "category": "pronunciation",
+    "language": null,
+    "voice_id": null,
+    "related_visual_assets": [],
+    "related_project": null,
+    "scene_id": null,
+    "planned_duration_seconds": null,
+    "transcript": null,
+    "version": "1.0",
+    "status": "Planned",
+    "license_status": "Pending",
+    "rights_reference": null,
+    "source": {
+      "type": "unknown",
+      "provider": null,
+      "model_version": null,
+      "source_reference": null,
+      "original_sha256": null,
+      "original_bytes": null,
+      "original_format": null
+    },
+    "files": [],
+    "qc": {
+      "results": [],
+      "owner_approval": "Pending",
+      "approval_date": null
+    },
+    "concept_id": null,
+    "collection_id": null,
+    "learning_category": null,
+    "speech_kind": null,
+    "display_label": null,
+    "profile_path": null,
+    "delivery_direction": null,
+    "planned_master_filename": null,
+    "planned_master_path": null,
+    "planned_distribution_path": null,
+    "actual_duration_seconds": null,
+    "inspection_report_reference": null,
+    "language_review_status": "Pending"
+  },
+  "master_target": {
+    "container": "WAV",
+    "codec": "pcm_s24le",
+    "sample_rate": 48000,
+    "bit_depth": 24,
+    "channels": 1
+  },
+  "distribution_target": {
+    "container": "MP3",
+    "bitrate_kbps": 128,
+    "channels": 1
+  },
+  "instructions": [
+    "Copy the canonical record by Audio ID; preserve concept and language.",
+    "Review letter names separately from phonics; one word or concept per file.",
+    "Do not set rights or approval based on a plan.",
+    "Use STEP 7 metadata file_item_template and STEP 9 QC report; actual durations and hashes measured only.",
+    "Do not send files to external services from this workflow."
+  ]
+}
