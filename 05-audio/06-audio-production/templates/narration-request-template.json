@@ -1,0 +1,26 @@
+{
+  "document_id": "VINI-AUD-NAR-REQ-TPL-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 7",
+  "template_only": true,
+  "request": {
+    "project_id": null,
+    "audio_id": null,
+    "scene_id": null,
+    "voice_id": null,
+    "language": null,
+    "transcript": null,
+    "delivery_direction": null,
+    "scene_start_seconds": null,
+    "scene_end_seconds": null,
+    "narration_start_seconds": null,
+    "narration_end_seconds": null,
+    "response_pause": null,
+    "planned_max_duration_seconds": null,
+    "planned_master_filename": null,
+    "rights_reference": null,
+    "license_status": "Pending",
+    "status": "Planned"
+  },
+  "notes": "Provider-neutral brief for approved original or authorized supplied audio, not an API request or authorization. No service credentials or calls. Verify rights before creation; preserve exact script and timing."
+}

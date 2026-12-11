@@ -1,0 +1,53 @@
+{
+  "document_id": "VINI-AUD-IMPORT-META-TPL-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 7",
+  "template_only": true,
+  "record": {
+    "audio_id": null,
+    "category": null,
+    "language": null,
+    "voice_id": null,
+    "related_visual_assets": [],
+    "related_project": null,
+    "scene_id": null,
+    "planned_duration_seconds": null,
+    "transcript": null,
+    "version": "1.0",
+    "status": "Planned",
+    "license_status": "Pending",
+    "rights_reference": null,
+    "source": {
+      "type": "unknown",
+      "provider": null,
+      "model_version": null,
+      "source_reference": null,
+      "original_sha256": null,
+      "original_bytes": null,
+      "original_format": null
+    },
+    "files": [],
+    "qc": {
+      "results": [],
+      "owner_approval": "Pending",
+      "approval_date": null
+    }
+  },
+  "file_item_template": {
+    "variant": null,
+    "relative_path": null,
+    "storage_reference": null,
+    "format": null,
+    "codec": null,
+    "sample_rate": null,
+    "bit_depth": null,
+    "channels": null,
+    "duration_seconds": null,
+    "bytes": null,
+    "sha256": null,
+    "parent_master_sha256": null,
+    "source_sha256": null,
+    "processing_notes": null
+  },
+  "instructions": "Copy record only for actual eligible source. Source original is protected, not an approved index variant. File variant master or distribution. Use actual measurements; null means unknown/not measured (MP3 bit depth not applicable). Never invent approvals or hashes. Rights register is authoritative; inspector report is only supporting evidence."
+}

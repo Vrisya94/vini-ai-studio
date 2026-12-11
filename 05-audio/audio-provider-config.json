@@ -1,0 +1,48 @@
+{
+  "document_id": "VINI-AUD-PROVIDER-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 7",
+  "method": "Hybrid Audio & Video Production",
+  "mode": "manual_import_only",
+  "local_tts_installation": "Skipped by owner decision",
+  "network_access": false,
+  "provider_api_integration": false,
+  "providers": [
+    {
+      "provider_id": "PROVIDER-001",
+      "name": "ElevenLabs",
+      "role": "Preferred conditional candidate only",
+      "enabled": false,
+      "license_status": "Pending",
+      "rights_reference": null,
+      "requirements": [
+        "Independent eligible adult operator; comply with all applicable provider terms and age requirements",
+        "Written approval for child-directed use where required",
+        "Verified permission for each intended use and output version"
+      ],
+      "notes": "No account setup, synthesis, API, upload, or service access is performed by this package."
+    },
+    {
+      "provider_id": "PROVIDER-002",
+      "name": "Authorized external audio / original adult-performer recording",
+      "role": "Provider-neutral alternative",
+      "enabled": false,
+      "license_status": "Pending",
+      "rights_reference": null
+    }
+  ],
+  "accepted_input_extensions": [
+    "wav",
+    "mp3"
+  ],
+  "master_target": {
+    "container": "WAV",
+    "codec": "pcm_s24le",
+    "sample_rate": 48000,
+    "bit_depth": 24,
+    "channels": 1
+  },
+  "rights_register": "audio-rights-register.json",
+  "rights_policy": "audio-rights-policy.md",
+  "notes": "No credentials, endpoints, voice IDs of external services or tokens. A preferred provider is not an approved source. The import tool does not read this config as an authorization mechanism."
+}
