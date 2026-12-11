@@ -1,0 +1,34 @@
+{
+  "document_id": "VINI-AUD-STEP12-VAL-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 12",
+  "path_base": "05-audio/",
+  "scope": "Local package data checks; private repository not accessed; README.md baseline path reserved",
+  "checks": {
+    "prior_package_files": 83,
+    "new_files": 8,
+    "path_conflicts": 0,
+    "json_parse": "PASS",
+    "relative_links": "PASS",
+    "sfx_count": 16,
+    "music_count": 6,
+    "event_keys_unique": 22,
+    "prior_audio_ids": 382,
+    "combined_unique_audio_ids": 404,
+    "planned_paths_parent_exists": "PASS",
+    "no_approval_or_actual_files": "PASS",
+    "pilot_cues_fit_and_do_not_overlap_speech_or_response_pause": "PASS"
+  },
+  "runtime": {
+    "actual_audio": "NOT_RUN",
+    "listening": "NOT_RUN",
+    "loop": "NOT_RUN",
+    "mix_lufs_true_peak": "NOT_RUN",
+    "owner_macbook": "NOT_RUN",
+    "step07_inspector": "NOT_RUN",
+    "step09_validator": "NOT_RUN",
+    "step10_planner": "NOT_RUN",
+    "step11_explorer": "NOT_RUN"
+  },
+  "release_gate": "BLOCKED"
+}

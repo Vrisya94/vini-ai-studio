@@ -1,0 +1,276 @@
+{
+  "document_id": "VINI-AUD-CUE-MAP-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 12",
+  "path_base": "05-audio/",
+  "counts": {
+    "audio_ids": 22,
+    "event_keys": 22,
+    "test006_planned_cues": 3
+  },
+  "event_map": [
+    {
+      "event_key": "ui.click",
+      "audio_id": "AUD-SFX-INTERFACE-CLICK",
+      "category": "sfx",
+      "subcategory": "interface",
+      "title": "Soft Click"
+    },
+    {
+      "event_key": "ui.start",
+      "audio_id": "AUD-SFX-INTERFACE-START",
+      "category": "sfx",
+      "subcategory": "interface",
+      "title": "Game Start"
+    },
+    {
+      "event_key": "ui.next",
+      "audio_id": "AUD-SFX-INTERFACE-NEXT",
+      "category": "sfx",
+      "subcategory": "interface",
+      "title": "Next Page"
+    },
+    {
+      "event_key": "ui.select",
+      "audio_id": "AUD-SFX-INTERFACE-SELECT",
+      "category": "sfx",
+      "subcategory": "interface",
+      "title": "Item Select"
+    },
+    {
+      "event_key": "feedback.correct",
+      "audio_id": "AUD-SFX-FEEDBACK-CORRECT",
+      "category": "sfx",
+      "subcategory": "feedback",
+      "title": "Correct Answer"
+    },
+    {
+      "event_key": "feedback.retry",
+      "audio_id": "AUD-SFX-FEEDBACK-RETRY",
+      "category": "sfx",
+      "subcategory": "feedback",
+      "title": "Try Again"
+    },
+    {
+      "event_key": "feedback.achievement",
+      "audio_id": "AUD-SFX-FEEDBACK-ACHIEVEMENT",
+      "category": "sfx",
+      "subcategory": "feedback",
+      "title": "Achievement"
+    },
+    {
+      "event_key": "feedback.complete",
+      "audio_id": "AUD-SFX-FEEDBACK-COMPLETE",
+      "category": "sfx",
+      "subcategory": "feedback",
+      "title": "Game Complete"
+    },
+    {
+      "event_key": "transition.page_turn",
+      "audio_id": "AUD-SFX-TRANSITIONS-PAGE-TURN",
+      "category": "sfx",
+      "subcategory": "transitions",
+      "title": "Page Turn"
+    },
+    {
+      "event_key": "transition.soft_pop",
+      "audio_id": "AUD-SFX-TRANSITIONS-SOFT-POP",
+      "category": "sfx",
+      "subcategory": "transitions",
+      "title": "Soft Pop"
+    },
+    {
+      "event_key": "transition.scene",
+      "audio_id": "AUD-SFX-TRANSITIONS-SCENE",
+      "category": "sfx",
+      "subcategory": "transitions",
+      "title": "Scene Transition"
+    },
+    {
+      "event_key": "transition.sparkle",
+      "audio_id": "AUD-SFX-TRANSITIONS-SPARKLE",
+      "category": "sfx",
+      "subcategory": "transitions",
+      "title": "Gentle Sparkle"
+    },
+    {
+      "event_key": "environment.birds",
+      "audio_id": "AUD-SFX-ENVIRONMENT-BIRDS",
+      "category": "sfx",
+      "subcategory": "environment",
+      "title": "Bird Ambience"
+    },
+    {
+      "event_key": "environment.garden",
+      "audio_id": "AUD-SFX-ENVIRONMENT-GARDEN",
+      "category": "sfx",
+      "subcategory": "environment",
+      "title": "Garden Ambience"
+    },
+    {
+      "event_key": "environment.rain",
+      "audio_id": "AUD-SFX-ENVIRONMENT-RAIN",
+      "category": "sfx",
+      "subcategory": "environment",
+      "title": "Gentle Rain"
+    },
+    {
+      "event_key": "environment.classroom",
+      "audio_id": "AUD-SFX-ENVIRONMENT-CLASSROOM",
+      "category": "sfx",
+      "subcategory": "environment",
+      "title": "Quiet Classroom"
+    },
+    {
+      "event_key": "music.opening",
+      "audio_id": "AUD-MUS-001",
+      "category": "music",
+      "subcategory": "opening",
+      "title": "Kaysan Opening Theme"
+    },
+    {
+      "event_key": "music.learning",
+      "audio_id": "AUD-MUS-002",
+      "category": "music",
+      "subcategory": "learning",
+      "title": "Happy Learning"
+    },
+    {
+      "event_key": "music.storybook",
+      "audio_id": "AUD-MUS-003",
+      "category": "music",
+      "subcategory": "storybook",
+      "title": "Storybook Adventure"
+    },
+    {
+      "event_key": "music.reading",
+      "audio_id": "AUD-MUS-004",
+      "category": "music",
+      "subcategory": "storybook",
+      "title": "Calm Reading"
+    },
+    {
+      "event_key": "music.game",
+      "audio_id": "AUD-MUS-005",
+      "category": "music",
+      "subcategory": "learning",
+      "title": "Play and Learn"
+    },
+    {
+      "event_key": "music.closing",
+      "audio_id": "AUD-MUS-006",
+      "category": "music",
+      "subcategory": "closing",
+      "title": "Kaysan Closing Theme"
+    }
+  ],
+  "test006_pilot": {
+    "test_id": "TEST-006",
+    "project_id": "VINI-STORYBOARD-DEMO-001-v1.0",
+    "timeline_seconds": 45,
+    "source_mapping": "02-narration/storyboard/scene-audio-mapping.json",
+    "source_mapping_sha256": "66d6887572b9613a52bf716dc7a019e3d7d7dc950a712bfeef42fc9732798654",
+    "narration_windows": [
+      {
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-NAR-002-SC01-ID",
+        "narration_start_seconds": 0.4,
+        "narration_end_seconds": 4.6,
+        "response_pause": null
+      },
+      {
+        "scene_id": "SCENE-002",
+        "audio_id": "AUD-NAR-002-SC02-ID",
+        "narration_start_seconds": 5.4,
+        "narration_end_seconds": 11.5,
+        "response_pause": null
+      },
+      {
+        "scene_id": "SCENE-003",
+        "audio_id": "AUD-NAR-002-SC03-ID",
+        "narration_start_seconds": 12.5,
+        "narration_end_seconds": 20.5,
+        "response_pause": null
+      },
+      {
+        "scene_id": "SCENE-004",
+        "audio_id": "AUD-NAR-002-SC04-ID",
+        "narration_start_seconds": 22.4,
+        "narration_end_seconds": 30.5,
+        "response_pause": null
+      },
+      {
+        "scene_id": "SCENE-005",
+        "audio_id": "AUD-NAR-002-SC05-ID",
+        "narration_start_seconds": 32.3,
+        "narration_end_seconds": 35,
+        "response_pause": {
+          "start_seconds": 35,
+          "end_seconds": 40
+        }
+      },
+      {
+        "scene_id": "SCENE-006",
+        "audio_id": "AUD-NAR-002-SC06-ID",
+        "narration_start_seconds": 40.2,
+        "narration_end_seconds": 44.5,
+        "response_pause": null
+      }
+    ],
+    "proposed_cues": [
+      {
+        "scene_id": "SCENE-001",
+        "event_key": "ui.start",
+        "audio_id": "AUD-SFX-INTERFACE-START",
+        "start_seconds": 0,
+        "end_seconds": 0.4,
+        "max_duration_seconds": 0.4,
+        "source_cue": "Narasi 0.4–4.6 dtk; nada pembuka pendek 0–0.4.",
+        "status": "Planned",
+        "actual_duration_seconds": null,
+        "enabled": false,
+        "placement_origin": "Proposed cue placement; source narration windows unchanged"
+      },
+      {
+        "scene_id": "SCENE-002",
+        "event_key": "transition.page_turn",
+        "audio_id": "AUD-SFX-TRANSITIONS-PAGE-TURN",
+        "start_seconds": 5,
+        "end_seconds": 5.4,
+        "max_duration_seconds": 0.4,
+        "source_cue": "Narasi 5.4–11.5 dtk; bunyi halaman ringan di awal.",
+        "status": "Planned",
+        "actual_duration_seconds": null,
+        "enabled": false,
+        "placement_origin": "Proposed cue placement; source narration windows unchanged"
+      },
+      {
+        "scene_id": "SCENE-006",
+        "event_key": "transition.sparkle",
+        "audio_id": "AUD-SFX-TRANSITIONS-SPARKLE",
+        "start_seconds": 44.5,
+        "end_seconds": 45,
+        "max_duration_seconds": 0.5,
+        "source_cue": "Narasi 40.2–44.5 dtk; nada penutup lembut.",
+        "status": "Planned",
+        "actual_duration_seconds": null,
+        "enabled": false,
+        "placement_origin": "Proposed cue placement; source narration windows unchanged"
+      }
+    ],
+    "music_track": {
+      "candidate_audio_id": "AUD-MUS-004",
+      "enabled": false,
+      "start_seconds": null,
+      "end_seconds": null,
+      "note": "Optional; no background music selected by default. Preserve 35–40 s response pause and other learning pauses."
+    },
+    "protected_response_pause": {
+      "start_seconds": 35,
+      "end_seconds": 40,
+      "policy": "No speech, cues, music or ambience in pilot; preserve full five seconds."
+    },
+    "release_gate": "BLOCKED"
+  },
+  "game_policy": "Map by event key; play optional feedback after spoken guide or before next prompt without covering speech. Do not layer multiple feedback cues. Do not reveal answers early."
+}

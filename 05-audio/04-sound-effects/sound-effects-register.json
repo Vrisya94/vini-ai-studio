@@ -1,0 +1,2052 @@
+{
+  "document_id": "VINI-AUD-SFX-REG-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 12",
+  "path_base": "05-audio/",
+  "status": "Planned — no imported audio",
+  "counts": {
+    "planned": 16,
+    "imported": 0,
+    "approved": 0
+  },
+  "subcategory_counts": {
+    "interface": 4,
+    "feedback": 4,
+    "transitions": 4,
+    "environment": 4
+  },
+  "records": [
+    {
+      "audio_id": "AUD-SFX-INTERFACE-CLICK",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 0.25,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "interface",
+      "title": "Soft Click",
+      "event_key": "ui.click",
+      "delivery_direction": "Klik lembut, pendek, tanpa transien tajam.",
+      "planned_master_filename": "sfx-interface-click-v1.wav",
+      "planned_master_path": "04-sound-effects/interface/master/sfx-interface-click-v1.wav",
+      "planned_distribution_path": "04-sound-effects/interface/distribution/sfx-interface-click-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-INTERFACE-START",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 0.4,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "interface",
+      "title": "Game Start",
+      "event_key": "ui.start",
+      "delivery_direction": "Nada pembuka pendek, ramah, tidak menyerupai alarm.",
+      "planned_master_filename": "sfx-interface-start-v1.wav",
+      "planned_master_path": "04-sound-effects/interface/master/sfx-interface-start-v1.wav",
+      "planned_distribution_path": "04-sound-effects/interface/distribution/sfx-interface-start-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-INTERFACE-NEXT",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 0.4,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "interface",
+      "title": "Next Page",
+      "event_key": "ui.next",
+      "delivery_direction": "Bunyi navigasi ringan; bukan bunyi kertas.",
+      "planned_master_filename": "sfx-interface-next-v1.wav",
+      "planned_master_path": "04-sound-effects/interface/master/sfx-interface-next-v1.wav",
+      "planned_distribution_path": "04-sound-effects/interface/distribution/sfx-interface-next-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-INTERFACE-SELECT",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 0.25,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "interface",
+      "title": "Item Select",
+      "event_key": "ui.select",
+      "delivery_direction": "Ketukan lembut sebagai konfirmasi pilihan.",
+      "planned_master_filename": "sfx-interface-select-v1.wav",
+      "planned_master_path": "04-sound-effects/interface/master/sfx-interface-select-v1.wav",
+      "planned_distribution_path": "04-sound-effects/interface/distribution/sfx-interface-select-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-FEEDBACK-CORRECT",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 0.7,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "feedback",
+      "title": "Correct Answer",
+      "event_key": "feedback.correct",
+      "delivery_direction": "Nada naik yang hangat; jangan menutupi ucapan apresiasi.",
+      "planned_master_filename": "sfx-feedback-correct-v1.wav",
+      "planned_master_path": "04-sound-effects/feedback/master/sfx-feedback-correct-v1.wav",
+      "planned_distribution_path": "04-sound-effects/feedback/distribution/sfx-feedback-correct-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-FEEDBACK-RETRY",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 0.5,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "feedback",
+      "title": "Try Again",
+      "event_key": "feedback.retry",
+      "delivery_direction": "Nada netral dan lembut, tanpa buzzer atau kesan hukuman.",
+      "planned_master_filename": "sfx-feedback-retry-v1.wav",
+      "planned_master_path": "04-sound-effects/feedback/master/sfx-feedback-retry-v1.wav",
+      "planned_distribution_path": "04-sound-effects/feedback/distribution/sfx-feedback-retry-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-FEEDBACK-ACHIEVEMENT",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 1.2,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "feedback",
+      "title": "Achievement",
+      "event_key": "feedback.achievement",
+      "delivery_direction": "Chime pencapaian yang tenang, tanpa ledakan.",
+      "planned_master_filename": "sfx-feedback-achievement-v1.wav",
+      "planned_master_path": "04-sound-effects/feedback/master/sfx-feedback-achievement-v1.wav",
+      "planned_distribution_path": "04-sound-effects/feedback/distribution/sfx-feedback-achievement-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-FEEDBACK-COMPLETE",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 1.5,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "feedback",
+      "title": "Game Complete",
+      "event_key": "feedback.complete",
+      "delivery_direction": "Penutup permainan singkat, tidak mengejutkan.",
+      "planned_master_filename": "sfx-feedback-complete-v1.wav",
+      "planned_master_path": "04-sound-effects/feedback/master/sfx-feedback-complete-v1.wav",
+      "planned_distribution_path": "04-sound-effects/feedback/distribution/sfx-feedback-complete-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-TRANSITIONS-PAGE-TURN",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 0.4,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "transitions",
+      "title": "Page Turn",
+      "event_key": "transition.page_turn",
+      "delivery_direction": "Gesekan halaman buku ringan.",
+      "planned_master_filename": "sfx-transitions-page-turn-v1.wav",
+      "planned_master_path": "04-sound-effects/transitions/master/sfx-transitions-page-turn-v1.wav",
+      "planned_distribution_path": "04-sound-effects/transitions/distribution/sfx-transitions-page-turn-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-TRANSITIONS-SOFT-POP",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 0.3,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "transitions",
+      "title": "Soft Pop",
+      "event_key": "transition.soft_pop",
+      "delivery_direction": "Pop halus untuk objek muncul; tanpa hentakan.",
+      "planned_master_filename": "sfx-transitions-soft-pop-v1.wav",
+      "planned_master_path": "04-sound-effects/transitions/master/sfx-transitions-soft-pop-v1.wav",
+      "planned_distribution_path": "04-sound-effects/transitions/distribution/sfx-transitions-soft-pop-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-TRANSITIONS-SCENE",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 0.6,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "transitions",
+      "title": "Scene Transition",
+      "event_key": "transition.scene",
+      "delivery_direction": "Sapuan suara halus untuk perpindahan visual.",
+      "planned_master_filename": "sfx-transitions-scene-v1.wav",
+      "planned_master_path": "04-sound-effects/transitions/master/sfx-transitions-scene-v1.wav",
+      "planned_distribution_path": "04-sound-effects/transitions/distribution/sfx-transitions-scene-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-TRANSITIONS-SPARKLE",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 0.5,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "transitions",
+      "title": "Gentle Sparkle",
+      "event_key": "transition.sparkle",
+      "delivery_direction": "Kilau nada singkat; ekor bunyi harus tetap masuk jendela.",
+      "planned_master_filename": "sfx-transitions-sparkle-v1.wav",
+      "planned_master_path": "04-sound-effects/transitions/master/sfx-transitions-sparkle-v1.wav",
+      "planned_distribution_path": "04-sound-effects/transitions/distribution/sfx-transitions-sparkle-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-ENVIRONMENT-BIRDS",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 15,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "environment",
+      "title": "Bird Ambience",
+      "event_key": "environment.birds",
+      "delivery_direction": "Kicau burung lembut; tanpa suara manusia.",
+      "planned_master_filename": "sfx-environment-birds-v1.wav",
+      "planned_master_path": "04-sound-effects/environment/master/sfx-environment-birds-v1.wav",
+      "planned_distribution_path": "04-sound-effects/environment/distribution/sfx-environment-birds-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": true,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-ENVIRONMENT-GARDEN",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 30,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "environment",
+      "title": "Garden Ambience",
+      "event_key": "environment.garden",
+      "delivery_direction": "Suasana taman tenang, tidak ramai.",
+      "planned_master_filename": "sfx-environment-garden-v1.wav",
+      "planned_master_path": "04-sound-effects/environment/master/sfx-environment-garden-v1.wav",
+      "planned_distribution_path": "04-sound-effects/environment/distribution/sfx-environment-garden-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": true,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-ENVIRONMENT-RAIN",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 30,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "environment",
+      "title": "Gentle Rain",
+      "event_key": "environment.rain",
+      "delivery_direction": "Hujan lembut tanpa petir keras.",
+      "planned_master_filename": "sfx-environment-rain-v1.wav",
+      "planned_master_path": "04-sound-effects/environment/master/sfx-environment-rain-v1.wav",
+      "planned_distribution_path": "04-sound-effects/environment/distribution/sfx-environment-rain-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": true,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    },
+    {
+      "audio_id": "AUD-SFX-ENVIRONMENT-CLASSROOM",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 20,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "environment",
+      "title": "Quiet Classroom",
+      "event_key": "environment.classroom",
+      "delivery_direction": "Suasana kelas tenang tanpa percakapan yang dapat dikenali.",
+      "planned_master_filename": "sfx-environment-classroom-v1.wav",
+      "planned_master_path": "04-sound-effects/environment/master/sfx-environment-classroom-v1.wav",
+      "planned_distribution_path": "04-sound-effects/environment/distribution/sfx-environment-classroom-v1.wav",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "mono or stereo according to source"
+      },
+      "loop": {
+        "candidate": true,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED"
+    }
+  ]
+}

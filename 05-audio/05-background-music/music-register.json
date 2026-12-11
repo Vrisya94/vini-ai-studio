@@ -1,0 +1,788 @@
+{
+  "document_id": "VINI-AUD-MUS-REG-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 12",
+  "path_base": "05-audio/",
+  "status": "Planned — no imported audio",
+  "counts": {
+    "planned": 6,
+    "imported": 0,
+    "approved": 0
+  },
+  "subcategory_counts": {
+    "opening": 1,
+    "learning": 2,
+    "storybook": 2,
+    "closing": 1
+  },
+  "records": [
+    {
+      "audio_id": "AUD-MUS-001",
+      "category": "music",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 10,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "opening",
+      "title": "Kaysan Opening Theme",
+      "event_key": "music.opening",
+      "delivery_direction": "Instrumental original yang hangat, identitas pembuka.",
+      "planned_master_filename": "mus-001-opening-v1.wav",
+      "planned_master_path": "05-background-music/opening/master/mus-001-opening-v1.wav",
+      "planned_distribution_path": "05-background-music/opening/distribution/mus-001-opening-v1.mp3",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "stereo when source is stereo; preserve mono if original mono"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED",
+      "music_id": "MUS-001"
+    },
+    {
+      "audio_id": "AUD-MUS-002",
+      "category": "music",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 60,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "learning",
+      "title": "Happy Learning",
+      "event_key": "music.learning",
+      "delivery_direction": "Instrumental ceria ringan; ruang frekuensi untuk narasi.",
+      "planned_master_filename": "mus-002-happy-learning-v1.wav",
+      "planned_master_path": "05-background-music/learning/master/mus-002-happy-learning-v1.wav",
+      "planned_distribution_path": "05-background-music/learning/distribution/mus-002-happy-learning-v1.mp3",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "stereo when source is stereo; preserve mono if original mono"
+      },
+      "loop": {
+        "candidate": true,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED",
+      "music_id": "MUS-002"
+    },
+    {
+      "audio_id": "AUD-MUS-003",
+      "category": "music",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 60,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "storybook",
+      "title": "Storybook Adventure",
+      "event_key": "music.storybook",
+      "delivery_direction": "Instrumental petualangan lembut; hindari perubahan mendadak.",
+      "planned_master_filename": "mus-003-storybook-adventure-v1.wav",
+      "planned_master_path": "05-background-music/storybook/master/mus-003-storybook-adventure-v1.wav",
+      "planned_distribution_path": "05-background-music/storybook/distribution/mus-003-storybook-adventure-v1.mp3",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "stereo when source is stereo; preserve mono if original mono"
+      },
+      "loop": {
+        "candidate": true,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED",
+      "music_id": "MUS-003"
+    },
+    {
+      "audio_id": "AUD-MUS-004",
+      "category": "music",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 60,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "storybook",
+      "title": "Calm Reading",
+      "event_key": "music.reading",
+      "delivery_direction": "Instrumental tenang, sedikit elemen ritmis.",
+      "planned_master_filename": "mus-004-calm-reading-v1.wav",
+      "planned_master_path": "05-background-music/storybook/master/mus-004-calm-reading-v1.wav",
+      "planned_distribution_path": "05-background-music/storybook/distribution/mus-004-calm-reading-v1.mp3",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "stereo when source is stereo; preserve mono if original mono"
+      },
+      "loop": {
+        "candidate": true,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED",
+      "music_id": "MUS-004"
+    },
+    {
+      "audio_id": "AUD-MUS-005",
+      "category": "music",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 60,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "learning",
+      "title": "Play and Learn",
+      "event_key": "music.game",
+      "delivery_direction": "Instrumental menyenangkan, tidak mempercepat tekanan permainan.",
+      "planned_master_filename": "mus-005-play-and-learn-v1.wav",
+      "planned_master_path": "05-background-music/learning/master/mus-005-play-and-learn-v1.wav",
+      "planned_distribution_path": "05-background-music/learning/distribution/mus-005-play-and-learn-v1.mp3",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "stereo when source is stereo; preserve mono if original mono"
+      },
+      "loop": {
+        "candidate": true,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED",
+      "music_id": "MUS-005"
+    },
+    {
+      "audio_id": "AUD-MUS-006",
+      "category": "music",
+      "language": null,
+      "voice_id": null,
+      "related_visual_assets": [],
+      "related_project": null,
+      "scene_id": null,
+      "planned_duration_seconds": 10,
+      "transcript": null,
+      "version": "1.0",
+      "status": "Planned",
+      "license_status": "Pending",
+      "rights_reference": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null,
+        "original_sha256": null,
+        "original_bytes": null,
+        "original_format": null
+      },
+      "files": [],
+      "qc": {
+        "results": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "owner_approval": "Pending",
+        "approval_date": null
+      },
+      "subcategory": "closing",
+      "title": "Kaysan Closing Theme",
+      "event_key": "music.closing",
+      "delivery_direction": "Instrumental penutup yang tenang, akhir natural.",
+      "planned_master_filename": "mus-006-closing-v1.wav",
+      "planned_master_path": "05-background-music/closing/master/mus-006-closing-v1.wav",
+      "planned_distribution_path": "05-background-music/closing/distribution/mus-006-closing-v1.mp3",
+      "actual_duration_seconds": null,
+      "inspection_report_reference": null,
+      "master_target": {
+        "format": "WAV",
+        "codec": "PCM signed 24-bit",
+        "sample_rate": 48000,
+        "bit_depth": 24,
+        "channels": "stereo when source is stereo; preserve mono if original mono"
+      },
+      "loop": {
+        "candidate": false,
+        "start_seconds": null,
+        "end_seconds": null,
+        "seam_verified": false
+      },
+      "contains_speech": false,
+      "release_gate": "BLOCKED",
+      "music_id": "MUS-006"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "document_id": "VINI-AUD-SFX-MUS-TPL-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 12",
+  "path_base": "05-audio/",
+  "template_only": true,
+  "record": {
+    "audio_id": null,
+    "category": null,
+    "language": null,
+    "voice_id": null,
+    "related_visual_assets": [],
+    "related_project": null,
+    "scene_id": null,
+    "planned_duration_seconds": null,
+    "transcript": null,
+    "version": "1.0",
+    "status": "Planned",
+    "license_status": "Pending",
+    "rights_reference": null,
+    "source": {
+      "type": "unknown",
+      "provider": null,
+      "model_version": null,
+      "source_reference": null,
+      "original_sha256": null,
+      "original_bytes": null,
+      "original_format": null
+    },
+    "files": [],
+    "qc": {
+      "results": [],
+      "owner_approval": "Pending",
+      "approval_date": null
+    },
+    "subcategory": null,
+    "title": null,
+    "event_key": null,
+    "delivery_direction": null,
+    "contains_speech": false,
+    "planned_master_filename": null,
+    "planned_master_path": null,
+    "planned_distribution_path": null,
+    "actual_duration_seconds": null,
+    "loop": {
+      "candidate": false,
+      "start_seconds": null,
+      "end_seconds": null,
+      "seam_verified": false
+    },
+    "release_gate": "BLOCKED"
+  },
+  "file_item_template": {
+    "variant": null,
+    "relative_path": null,
+    "storage_reference": null,
+    "format": null,
+    "codec": null,
+    "sample_rate": null,
+    "bit_depth": null,
+    "channels": null,
+    "duration_seconds": null,
+    "bytes": null,
+    "sha256": null,
+    "parent_master_sha256": null,
+    "source_sha256": null,
+    "processing_notes": null
+  },
+  "mix_plan": {
+    "project_id": null,
+    "timeline_seconds": null,
+    "tracks": [
+      {
+        "role": "narration",
+        "audio_id": null,
+        "start_seconds": null,
+        "end_seconds": null,
+        "gain_db": 0
+      },
+      {
+        "role": "music",
+        "audio_id": null,
+        "start_seconds": null,
+        "end_seconds": null,
+        "gain_db": -20,
+        "enabled": false
+      },
+      {
+        "role": "sfx",
+        "audio_id": null,
+        "start_seconds": null,
+        "end_seconds": null,
+        "gain_db": -12,
+        "enabled": false
+      },
+      {
+        "role": "ambience",
+        "audio_id": null,
+        "start_seconds": null,
+        "end_seconds": null,
+        "gain_db": -24,
+        "enabled": false
+      }
+    ],
+    "protected_pauses": [],
+    "ducking": {
+      "enabled": false,
+      "additional_music_reduction_db": -6,
+      "attack_seconds": 0.2,
+      "release_seconds": 0.5
+    },
+    "final_mix_target": {
+      "integrated_lufs": -16,
+      "tolerance_lu": 2,
+      "max_true_peak_dbtp": -1
+    },
+    "measured_integrated_lufs": null,
+    "measured_true_peak_dbtp": null,
+    "listening_qc": "NOT_RUN",
+    "owner_approval": "Pending",
+    "release_gate": "BLOCKED"
+  },
+  "instructions": "All gains are proposed starting fader offsets relative to each prepared source at unity, not absolute loudness targets. Verify levels by listening and measuring the full mix. No voice or transcript for non-speech assets. Use actual source rights for every track and derivative."
+}
