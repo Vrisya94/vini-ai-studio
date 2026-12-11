@@ -1,0 +1,10 @@
+{
+  "document_id": "VINI-AUD-RIGHTS-REG-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 3",
+  "status": "Initialized — no rights records",
+  "policy": "audio-rights-policy.md",
+  "record_template": "audio-license-metadata-template.json",
+  "records": [],
+  "notes": "Non-sensitive metadata only. Rights proofs and private recordings remain outside GitHub. An empty register grants no permissions. Populate only after real source review; manual release checks until validator is implemented."
+}

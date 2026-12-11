@@ -1,0 +1,105 @@
+{
+  "document_id": "VINI-AUD-LIC-TPL-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 3",
+  "template_only": true,
+  "instructions": {
+    "usage": "Copy record into register records only when a real source is identified. Replace nulls with verified non-sensitive values. Never store personal information or private evidence here.",
+    "rights_id_example": "RIGHTS-0001",
+    "linked_asset_item_shape": {
+      "audio_id": "AUD-NAR-002-SC01-ID",
+      "version": "1.0",
+      "variants": [
+        "master",
+        "distribution"
+      ]
+    },
+    "evidence_reference_item_example": "EVID-0001",
+    "date_format": "YYYY-MM-DD",
+    "permission_values": [
+      "Allowed",
+      "Not allowed",
+      "Unknown",
+      "Not applicable"
+    ],
+    "license_status_values": [
+      "Pending",
+      "Cleared",
+      "Restricted",
+      "Rejected"
+    ],
+    "source_type_values": [
+      "original_synthesis",
+      "adult_performer",
+      "licensed_synthetic",
+      "third_party_licensed",
+      "public_domain_or_cc0",
+      "extracted_audio",
+      "unknown"
+    ],
+    "intended_uses": "List exact keys from permissions; only Allowed is permission. AI training and cloning are out of scope.",
+    "change_history_item_shape": {
+      "date": null,
+      "reviewer_role": null,
+      "change_summary": null
+    },
+    "examples_are_not_records": true
+  },
+  "record": {
+    "rights_id": null,
+    "linked_assets": [],
+    "source": {
+      "type": "unknown",
+      "source_reference": null,
+      "public_source_url": null,
+      "provider": null,
+      "model_version": null,
+      "service_plan": null,
+      "terms_version": null
+    },
+    "license": {
+      "identifier": null,
+      "version": null,
+      "public_license_url": null,
+      "terms_reviewed_on": null,
+      "effective_date": null,
+      "expiry_date": null,
+      "no_expiry_verified": false,
+      "territory": null,
+      "platforms": []
+    },
+    "permissions": {
+      "local_production": "Unknown",
+      "editing": "Unknown",
+      "sync_with_visuals": "Unknown",
+      "finished_product_distribution": "Unknown",
+      "commercial_use": "Unknown",
+      "standalone_audio_redistribution": "Unknown",
+      "repository_storage": "Unknown",
+      "skill_package_distribution": "Unknown",
+      "third_party_ai_processing": "Unknown",
+      "ai_training": "Unknown",
+      "voice_cloning": "Not allowed"
+    },
+    "intended_uses": [],
+    "restrictions": [],
+    "attribution": {
+      "required": null,
+      "credit_text": null,
+      "public_credit_url": null,
+      "conditions": []
+    },
+    "evidence_references": [],
+    "evidence_verified": false,
+    "review": {
+      "reviewed_on": null,
+      "reviewer_role": null,
+      "review_due_on": null,
+      "license_status": "Pending",
+      "conditions_met": false,
+      "review_notes": null
+    },
+    "affected_projects": [],
+    "change_history": []
+  }
+}
