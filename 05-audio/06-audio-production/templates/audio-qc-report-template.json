@@ -1,0 +1,153 @@
+{
+  "document_id": "VINI-AUD-QC-REPORT-TPL-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 9",
+  "template_only": true,
+  "record": {
+    "audio_id": null,
+    "voice_id": null,
+    "version": null,
+    "variant": "master",
+    "file_name": null,
+    "bytes": null,
+    "sha256": null,
+    "expected_sha256": null,
+    "measurements": {
+      "format": null,
+      "codec": null,
+      "sample_rate": null,
+      "bit_depth": null,
+      "channels": null,
+      "duration_seconds": null,
+      "sample_peak_dbfs": null,
+      "rms_dbfs": null,
+      "rail_hits": null,
+      "integrated_lufs": null,
+      "true_peak_dbtp": null
+    },
+    "technical_checks": [],
+    "rights_reference": null,
+    "intended_uses": [],
+    "rights_preflight": "NOT_RUN",
+    "qc": {
+      "results": [
+        {
+          "id": "AQC-01",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-02",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-03",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-04",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-05",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-06",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-07",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-08",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-09",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-10",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-11",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-12",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-01",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-02",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-03",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-04",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-05",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-06",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        }
+      ],
+      "owner_approval": "Pending",
+      "approval_date": null
+    },
+    "release_gate": {
+      "status": "BLOCKED",
+      "reasons": [
+        "Independent index and full human review not integrated"
+      ]
+    }
+  }
+}

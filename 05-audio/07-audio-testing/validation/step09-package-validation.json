@@ -1,0 +1,70 @@
+{
+  "document_id": "VINI-AUD-QC-PACKAGE-TEST-009",
+  "tool_version": "1.0",
+  "environment": "Node.js v22 (core JS extracted from exact HTML); Python ZIP/path checks",
+  "results": [
+    {
+      "test": "30 unique embedded IDs",
+      "status": "PASS"
+    },
+    {
+      "test": "PCM metadata and peak RMS",
+      "status": "PASS"
+    },
+    {
+      "test": "format target",
+      "status": "PASS"
+    },
+    {
+      "test": "clip rejection",
+      "status": "PASS"
+    },
+    {
+      "test": "broken RIFF rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "scene 05 duration and pause",
+      "status": "PASS"
+    },
+    {
+      "test": "expected hash comparison and missing hash",
+      "status": "PASS"
+    },
+    {
+      "test": "empty rights blocked",
+      "status": "PASS"
+    },
+    {
+      "test": "synthetic rights preflight valid, forbidden scope and expired review",
+      "status": "PASS"
+    },
+    {
+      "test": "Web Crypto digest equals independent SHA-256",
+      "status": "PASS"
+    },
+    {
+      "test": "JavaScript UI syntax",
+      "status": "PASS"
+    },
+    {
+      "test": "No overlap with 59 paths from prior packages",
+      "status": "PASS"
+    },
+    {
+      "test": "JSON template parse",
+      "status": "PASS"
+    },
+    {
+      "test": "Markdown relative links",
+      "status": "PASS"
+    }
+  ],
+  "browser_end_to_end": "NOT_RUN \u2014 Chromium navigation to file and localhost blocked by environment policy",
+  "macbook_runtime": "NOT_RUN",
+  "step07_runtime": "NOT_RUN",
+  "mp3_browser_decode": "NOT_RUN",
+  "offline_disconnect_test": "NOT_RUN",
+  "actual_voice_and_rights": "NOT_RUN",
+  "notes": "Synthetic fixtures only. Scope checks use fictional in-memory metadata; no actual rights granted. No actual asset release."
+}
