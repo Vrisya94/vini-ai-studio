@@ -1,0 +1,180 @@
+{
+  "document_id": "VINI-AUD-VOICE-INTEG-TPL-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 8",
+  "template_only": true,
+  "path_base": "05-audio/",
+  "source_map": "01-voice-library/voice-source-map.json",
+  "sample_register": "01-voice-library/voice-sample-register.json",
+  "rights_register": "audio-rights-register.json",
+  "record": {
+    "audio_id": null,
+    "category": "voice",
+    "language": null,
+    "voice_id": null,
+    "related_visual_assets": [],
+    "related_project": null,
+    "scene_id": null,
+    "planned_duration_seconds": null,
+    "transcript": null,
+    "version": "1.0",
+    "status": "Planned",
+    "license_status": "Pending",
+    "rights_reference": null,
+    "source": {
+      "type": "unknown",
+      "provider": null,
+      "model_version": null,
+      "source_reference": null,
+      "original_sha256": null,
+      "original_bytes": null,
+      "original_format": null
+    },
+    "files": [],
+    "qc": {
+      "results": [
+        {
+          "id": "AQC-01",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-02",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-03",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-04",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-05",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-06",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-07",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-08",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-09",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-10",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-11",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "AQC-12",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-01",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-02",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-03",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-04",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-05",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "id": "VQC-06",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        }
+      ],
+      "owner_approval": "Pending",
+      "approval_date": null
+    },
+    "candidate_provider_id": null,
+    "active_provider_id": null,
+    "source_binding_reference": null,
+    "inspection_report_reference": null,
+    "actual_duration_seconds": null,
+    "intended_uses": [],
+    "reviewer_role": null,
+    "review_date": null
+  },
+  "file_item_template": {
+    "variant": null,
+    "relative_path": null,
+    "storage_reference": null,
+    "format": null,
+    "codec": null,
+    "sample_rate": null,
+    "bit_depth": null,
+    "channels": null,
+    "duration_seconds": null,
+    "bytes": null,
+    "sha256": null,
+    "parent_master_sha256": null,
+    "source_sha256": null,
+    "processing_notes": null
+  },
+  "instructions": [
+    "Copy record locally per actual sample/version. Match voice_id, audio_id, language, exact transcript and filename with register. Source binding is an opaque non-personal reference, not an account or credential.",
+    "Check rights before inspection and each downstream action. Do not record or process restricted or personal source material. Keep source, consent and unapproved audio in protected local storage.",
+    "Record measurements and independent SHA-256 recheck. Never infer MP3 source bit depth from browser decode. Use actual version and file variant.",
+    "AQC and VQC use PASS, FAIL, NOT_RUN or NA with documented reason; mandatory checks cannot be NA. Owner acceptance and Cleared scoped permission required.",
+    "Do not populate register with actual records until approved for that storage scope. No automated release gate or provider call is implemented."
+  ]
+}

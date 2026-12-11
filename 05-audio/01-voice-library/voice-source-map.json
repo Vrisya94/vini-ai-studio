@@ -1,0 +1,118 @@
+{
+  "document_id": "VINI-AUD-VOICE-MAP-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 8",
+  "status": "Planned — no active source bindings",
+  "path_base": "05-audio/",
+  "provider_config": "audio-provider-config.json",
+  "rights_register": "audio-rights-register.json",
+  "voice_count": 4,
+  "active_bindings_count": 0,
+  "voices": [
+    {
+      "voice_id": "VOICE-001",
+      "name": "Kaysan Character Voice",
+      "character_id": "CHAR-001",
+      "profile_path": "01-voice-library/VOICE-001-KAYSAN/voice-profile.json",
+      "profile_sha256": "c2eadc9c0f9b89965c047744e43582d208a8ad5923e28bb1bc93b025fac931f6",
+      "primary_language": "id-ID",
+      "additional_planned_languages": [
+        "en-US"
+      ],
+      "approved_languages": [],
+      "preferred_candidate_provider_id": "PROVIDER-001",
+      "alternative_provider_id": "PROVIDER-002",
+      "active_provider_id": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null
+      },
+      "source_binding": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "approved_samples": [],
+      "owner_approval": "Pending"
+    },
+    {
+      "voice_id": "VOICE-002",
+      "name": "Indonesian Narrator",
+      "character_id": null,
+      "profile_path": "01-voice-library/VOICE-002-NARRATOR-ID/voice-profile.json",
+      "profile_sha256": "2c78fc264a39c6cf3e486a9abc62194af6df8ab72db2b6b3324b19f4df088d70",
+      "primary_language": "id-ID",
+      "additional_planned_languages": [],
+      "approved_languages": [],
+      "preferred_candidate_provider_id": "PROVIDER-001",
+      "alternative_provider_id": "PROVIDER-002",
+      "active_provider_id": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null
+      },
+      "source_binding": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "approved_samples": [],
+      "owner_approval": "Pending"
+    },
+    {
+      "voice_id": "VOICE-003",
+      "name": "English Narrator",
+      "character_id": null,
+      "profile_path": "01-voice-library/VOICE-003-NARRATOR-EN/voice-profile.json",
+      "profile_sha256": "8c5c336f88e1cf29a0ebb287698d1a566a69b90f108f092925aa739bff54c335",
+      "primary_language": "en-US",
+      "additional_planned_languages": [],
+      "approved_languages": [],
+      "preferred_candidate_provider_id": "PROVIDER-001",
+      "alternative_provider_id": "PROVIDER-002",
+      "active_provider_id": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null
+      },
+      "source_binding": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "approved_samples": [],
+      "owner_approval": "Pending"
+    },
+    {
+      "voice_id": "VOICE-004",
+      "name": "Educational Guide",
+      "character_id": null,
+      "profile_path": "01-voice-library/VOICE-004-EDUCATIONAL-GUIDE/voice-profile.json",
+      "profile_sha256": "8fb07cc0dd0b91fdb0cfd480fe216096814d20afe0292c2e69817afd713563ad",
+      "primary_language": "id-ID",
+      "additional_planned_languages": [
+        "en-US"
+      ],
+      "approved_languages": [],
+      "preferred_candidate_provider_id": "PROVIDER-001",
+      "alternative_provider_id": "PROVIDER-002",
+      "active_provider_id": null,
+      "source": {
+        "type": "unknown",
+        "provider": null,
+        "model_version": null,
+        "source_reference": null
+      },
+      "source_binding": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "approved_samples": [],
+      "owner_approval": "Pending"
+    }
+  ],
+  "notes": "Candidate IDs refer to STEP 7 only; no access, API, credentials, external voice design or generation. Actual source binding requires independently verified rights and eligible source; this map is not permission. Preserve STEP 5 profile baseline; later changes must be versioned and reconciled."
+}
