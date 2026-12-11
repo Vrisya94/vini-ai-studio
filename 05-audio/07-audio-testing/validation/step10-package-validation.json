@@ -1,0 +1,23 @@
+{
+  "document_id": "VINI-AUD-NAR-PACKAGE-VALIDATION-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 10",
+  "results": {
+    "json_parse": "PASS",
+    "source_storyboard_sha256": "PASS",
+    "scene_mapping_exact_step07": "PASS",
+    "register_unique_audio_ids_34": "PASS",
+    "relative_links_against_prior_packages": "PASS",
+    "new_paths_no_conflict": "PASS",
+    "node_syntax": "PASS",
+    "node_core_11_assertions": "PASS",
+    "chromium_set_content_ui_and_download_events": "PASS",
+    "file_url_browser": "BLOCKED_BY_ENVIRONMENT",
+    "macbook_runtime": "NOT_RUN",
+    "step07_macbook": "NOT_RUN",
+    "step09_macbook": "NOT_RUN",
+    "actual_audio_and_alignment": "NOT_RUN"
+  },
+  "prior_package_paths_checked": 65,
+  "notes": "Browser test used set_content, not actual file URL. Tested 1s simulation, 4s scene 05, stale export invalidation and download filenames. No actual licensed audio, timing alignment or MP4. GitHub not accessed. Release BLOCKED."
+}

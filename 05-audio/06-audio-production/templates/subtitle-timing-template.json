@@ -1,0 +1,21 @@
+{
+  "document_id": "VINI-AUD-SUB-TPL-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 10",
+  "template_only": true,
+  "project_id": null,
+  "language": "id-ID",
+  "timing_basis": "actual speech alignment required",
+  "cues": [
+    {
+      "audio_id": null,
+      "start_seconds": null,
+      "end_seconds": null,
+      "text": null,
+      "alignment_evidence": null,
+      "status": "NOT_RUN"
+    }
+  ],
+  "review_status": "NOT_RUN",
+  "release_gate": "BLOCKED"
+}
