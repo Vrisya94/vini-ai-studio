@@ -1,0 +1,6 @@
+# Safe Area and Screen Space Rules
+Document ID: VINI-MOT-CAM-SAFE-001 | Version 1.0 | TAHAP 26 STEP 7
+
+5% safe margins [0.05,0.05,0.95,0.95] LTRB. Use AABB of visible sprite after STEP 4–6 transforms, then project camera; verify at every output frame including terminal hold. Reserve hidden reveal objects in pilot too. Background exempt from safe margin but must cover canvas. Reject unsafe framing rather than silently changing camera or layout. Essential content cannot be cropped. Camera scaling must remain uniform; original bilingual pixels remain upright. Z 40/50 bypass camera, no changes to screen slots. Check title and subtitle overlap, font contrast, final readable size, framing and visual continuity in actual render. AABB safety does not establish absence of occlusion or adequate reading time. No subtitle slot in original pilot; synthetic subtitle/controls invariance test is not actual caption layout validation. No new overlays added.
+
+Protected response pause [1050,1200) requires camera identity, static Thinking pose, static apple, no answer reveal and no audio. Do not add transitions during pause. No zoom/pan/focus clip or hold of a nonidentity camera in scene 005. Actual animation, cloud and release remain NOT_RUN/BLOCKED.

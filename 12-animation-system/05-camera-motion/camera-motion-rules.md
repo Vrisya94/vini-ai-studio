@@ -1,0 +1,8 @@
+# Camera Motion and Transform Rules
+Document ID: VINI-MOT-CAM-RULES-001 | Version 1.0 | TAHAP 26 STEP 7
+
+Design canvas 1920×1080, 16:9; 30 fps. Coordinates normalized x right, y down. Camera state = center_xy and uniform zoom. Transform after asset fit, pivot-scale/rotate and translate. screen = 0.5 + zoom × (world − center), componentwise. Identity center [0.5,0.5], zoom 1. Pan left means camera center moves left; the scene moves right. Pan up moves center up. No camera rotation. Apply same transform to z 0/10/20/30. Z 40/50 bypass camera. Draw in original layer order. Zoom range [1,1.12]. For a background covering full canvas the visible world viewport is center ±0.5/zoom; reject any uncovered edge. Do not stretch backgrounds or automatically pad missing pixels.
+
+Integer half-open clip intervals, terminal keyframe N is a control point. Interpolate zoom and affine translation using the same easing value u: zoom=(1-u)z0+uz1; center=((1-u)z0*c0+u*z1*c1)/zoom. This is not linear center interpolation for changing zoom. Sample absolute time, one-shot hold terminal. Pan begins at zoom 1.12; Zoom Out begins at 1.06. Nonidentity starts require a matching prior camera state or explicit scene-boundary reframe; never silently jump mid-scene. Static duration 30 frames; zoom/pan 60; focus 90. Review joins and motion visually. All presets Pending, no approval inferred from numerical checks.
+
+Pilot only supports one identity-start Zoom In per scene, no camera motion in scene 005. Scene 002 proposed 8–10s, holds until scene cut 12s, no conflict with object pulse 6–7s; original camera intent permits push-in. All other scene camera states identity. Original 6 narration windows preserved; no audio added. General clip orchestration STEP 9.

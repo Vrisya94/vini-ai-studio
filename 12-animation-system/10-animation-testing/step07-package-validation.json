@@ -1,0 +1,91 @@
+{
+  "document_id": "VINI-MOT-CAM-VALID-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 7",
+  "release_gate": "BLOCKED",
+  "status": "PASS",
+  "visual_png_verified": 282,
+  "audio_ids": 404,
+  "presets": 8,
+  "preset_samples": 488,
+  "reference_geometry_samples": 976,
+  "synthetic_screen_invariance_samples": 1464,
+  "pilot_frames": 1350,
+  "pilot_foreground_geometry_samples": 3000,
+  "pilot_screen_samples": 1350,
+  "pilot_background_samples": 1350,
+  "pilot_nonidentity_frames": 119,
+  "protected_frames": 150,
+  "minimum_pilot_margin_normalized": 0.05479999999999996,
+  "title_aabb_overlap_pairs": 0,
+  "focus_reference": {
+    "camera": {
+      "center_xy": [
+        0.5535714285714286,
+        0.5
+      ],
+      "zoom": 1.12
+    },
+    "desired_center_xy": [
+      0.69,
+      0.5
+    ],
+    "feasible_center_ranges": [
+      [
+        0.4464285714285714,
+        0.5535714285714286
+      ],
+      [
+        0.4464285714285714,
+        0.5535714285714286
+      ]
+    ],
+    "required_envelope_ltrb": [
+      0.22,
+      0.26,
+      0.78,
+      0.72
+    ],
+    "center_constrained": true
+  },
+  "negative_cases_rejected": [
+    "zoom below 1",
+    "zoom above max",
+    "background gap",
+    "nonfinite camera",
+    "unknown layer",
+    "inverted AABB",
+    "unresolved focus",
+    "impossible focus envelope",
+    "focus envelope unsafe at identity",
+    "exclusive end frame",
+    "camera clip in pause scene",
+    "unknown preset",
+    "wrong clip duration",
+    "audio enabled",
+    "wrong background bounds"
+  ],
+  "checks": [
+    "282 original PNG checksums",
+    "404 unique planned Audio IDs",
+    "source hashes",
+    "eight unique presets",
+    "focus feasible and constrained",
+    "all preset samples, coverage, reference geometry and terminal holds",
+    "pan directions and inverse scene movement",
+    "zoom endpoints",
+    "exact original storyboard background and screen projection",
+    "1350 combined pilot frames and 150 protected frames",
+    "15 invalid inputs rejected"
+  ],
+  "storyboard_comparison": "PASS",
+  "source_scope": "Available v3.0 ZIP and STEP 1–6 ZIPs; not live GitHub",
+  "previous_files": 84,
+  "new_files": 19,
+  "path_conflicts": 0,
+  "zip_validation": "Verified after creation",
+  "visual_render": "NOT_RUN",
+  "macbook": "NOT_RUN",
+  "cloud": "NOT_RUN",
+  "actual_audio": false
+}

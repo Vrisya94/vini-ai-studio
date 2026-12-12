@@ -1,0 +1,308 @@
+{
+  "document_id": "VINI-MOT-CAM-PILOT-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 7",
+  "release_gate": "BLOCKED",
+  "test_id": "TEST-006",
+  "status": "Plan Only",
+  "fps": 30,
+  "total_frames": 1350,
+  "protected_pause_frames": [
+    1050,
+    1200
+  ],
+  "source_sha256": {
+    "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+    "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+    "12-animation-system/animation-standards.md": "fe79dd1995c951815a5c54e74f0d823664fe58c883002e0299693da16f5677ed",
+    "12-animation-system/animation-config.json": "f55304b46b7c4505a30fe31bc5a62b70d6778df4979987cb71998afcb2a4b872",
+    "12-animation-system/01-motion-assets/motion-asset-register.json": "2adcf5103e0141a10b9f280a56cff30c7e616033b3cbc53f27918c2c487a1c40",
+    "12-animation-system/02-character-motion/sample-character-motion.py": "b7aebcc6d08ac657b11932328c54e1828d3846fb84b412b4139be2bf7c023945",
+    "12-animation-system/03-expression-system/sample-character-state.py": "e4c96d58bd64cbbf34f4cca3ae92557a54ab564ef9fefe1f094e1bacd4b7e163",
+    "12-animation-system/03-expression-system/TEST-006-character-state-plan.json": "4bc8478c1dded258ac86f8e250e6b0801e2071cd2a1a35ce17b29633996807db",
+    "12-animation-system/04-object-motion/sample-object-motion.py": "2a92dce643fc0622f07e22b5c05b8044722bb18a3853b116eafda42a3caf0177",
+    "12-animation-system/04-object-motion/TEST-006-object-motion-plan.json": "14e3c99f6a1ac1579bda3d84a1a836b7645b43e71f95dcd91136a3e66d29d9cb",
+    "05-audio/06-audio-production/templates/TEST-006-unified-production-plan.json": "5176d140754cfae5ba204ef1d98ee1f6990dd8b738fbe750bbba75065a340c24"
+  },
+  "storyboard_source": {
+    "archive": "vini-tahap24-test-006-v1.0.zip",
+    "member": "VINI-TEST-006/storyboard-plan.json",
+    "sha256": "7bfec00885c51967743fc5fe62067687bf6467c67dfe36e0204cc042c640840d"
+  },
+  "scenes": [
+    {
+      "scene_id": "SCENE-001",
+      "start_frame": 0,
+      "end_frame_exclusive": 150,
+      "narration_audio_id": "AUD-NAR-002-SC01-ID",
+      "narration_window_frames": [
+        12,
+        138
+      ],
+      "source_camera_intent": "Medium wide, statis.",
+      "background_asset_id": "BG-INDOOR-CLASSROOM",
+      "background_sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+      "background_box_ltrb": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "character_asset_id": "CHAR-001-POSE-001",
+      "object_track_ids": [
+        "SCENE-001-OBJECT"
+      ],
+      "screen_layers": [
+        {
+          "slot_id": "title",
+          "z": 40,
+          "text": "Ayo Membaca!",
+          "box_ltrb": [
+            0.1,
+            0.06,
+            0.9,
+            0.18
+          ]
+        }
+      ],
+      "base_camera": {
+        "center_xy": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "camera_clip": null
+    },
+    {
+      "scene_id": "SCENE-002",
+      "start_frame": 150,
+      "end_frame_exclusive": 360,
+      "narration_audio_id": "AUD-NAR-002-SC02-ID",
+      "narration_window_frames": [
+        162,
+        345
+      ],
+      "source_camera_intent": "Medium wide; usulan push-in lembut.",
+      "background_asset_id": "BG-INDOOR-CLASSROOM",
+      "background_sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+      "background_box_ltrb": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "character_asset_id": "CHAR-001-POSE-009",
+      "object_track_ids": [
+        "SCENE-002-OBJECT"
+      ],
+      "screen_layers": [
+        {
+          "slot_id": "title",
+          "z": 40,
+          "text": "Ini buku",
+          "box_ltrb": [
+            0.1,
+            0.06,
+            0.9,
+            0.18
+          ]
+        }
+      ],
+      "base_camera": {
+        "center_xy": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "camera_clip": {
+        "motion_id": "MOT-CAM-ZOOM-001",
+        "start_frame": 240,
+        "end_frame_exclusive": 300
+      }
+    },
+    {
+      "scene_id": "SCENE-003",
+      "start_frame": 360,
+      "end_frame_exclusive": 660,
+      "narration_audio_id": "AUD-NAR-002-SC03-ID",
+      "narration_window_frames": [
+        375,
+        615
+      ],
+      "source_camera_intent": "Medium wide, fokus pada buku dan Kaysan.",
+      "background_asset_id": "BG-INDOOR-PLAYROOM",
+      "background_sha256": "05b28298e8452edb9cabf856bc43c12dc77428eaa38b6549f2f4a241a05b536d",
+      "background_box_ltrb": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "character_asset_id": "CHAR-001-POSE-003",
+      "object_track_ids": [
+        "SCENE-003-OBJECT"
+      ],
+      "screen_layers": [
+        {
+          "slot_id": "title",
+          "z": 40,
+          "text": "Buka buku dan baca",
+          "box_ltrb": [
+            0.1,
+            0.06,
+            0.9,
+            0.18
+          ]
+        }
+      ],
+      "base_camera": {
+        "center_xy": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "camera_clip": null
+    },
+    {
+      "scene_id": "SCENE-004",
+      "start_frame": 660,
+      "end_frame_exclusive": 960,
+      "narration_audio_id": "AUD-NAR-002-SC04-ID",
+      "narration_window_frames": [
+        672,
+        915
+      ],
+      "source_camera_intent": "Medium wide, tetap memperlihatkan kedua objek.",
+      "background_asset_id": "BG-INDOOR-EDUCATIONAL-STUDIO",
+      "background_sha256": "bcbd6860361de2a58f6d5608cadce129eabee71aca3642d61aad283534035005",
+      "background_box_ltrb": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "character_asset_id": "CHAR-001-POSE-002",
+      "object_track_ids": [
+        "SCENE-004-OBJECT",
+        "SCENE-004-OBJECT-EXTRA"
+      ],
+      "screen_layers": [
+        {
+          "slot_id": "title",
+          "z": 40,
+          "text": "A untuk apel",
+          "box_ltrb": [
+            0.1,
+            0.06,
+            0.9,
+            0.18
+          ]
+        }
+      ],
+      "base_camera": {
+        "center_xy": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "camera_clip": null
+    },
+    {
+      "scene_id": "SCENE-005",
+      "start_frame": 960,
+      "end_frame_exclusive": 1200,
+      "narration_audio_id": "AUD-NAR-002-SC05-ID",
+      "narration_window_frames": [
+        969,
+        1050
+      ],
+      "source_camera_intent": "Medium wide statis; ruang visual untuk pertanyaan.",
+      "background_asset_id": "BG-INDOOR-EDUCATIONAL-STUDIO",
+      "background_sha256": "bcbd6860361de2a58f6d5608cadce129eabee71aca3642d61aad283534035005",
+      "background_box_ltrb": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "character_asset_id": "CHAR-001-POSE-008",
+      "object_track_ids": [
+        "SCENE-005-OBJECT"
+      ],
+      "screen_layers": [
+        {
+          "slot_id": "title",
+          "z": 40,
+          "text": "Apel dimulai dengan huruf apa?",
+          "box_ltrb": [
+            0.1,
+            0.06,
+            0.9,
+            0.18
+          ]
+        }
+      ],
+      "base_camera": {
+        "center_xy": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "camera_clip": null
+    },
+    {
+      "scene_id": "SCENE-006",
+      "start_frame": 1200,
+      "end_frame_exclusive": 1350,
+      "narration_audio_id": "AUD-NAR-002-SC06-ID",
+      "narration_window_frames": [
+        1206,
+        1335
+      ],
+      "source_camera_intent": "Medium wide statis, akhiri dengan fade.",
+      "background_asset_id": "BG-INDOOR-EDUCATIONAL-STUDIO",
+      "background_sha256": "bcbd6860361de2a58f6d5608cadce129eabee71aca3642d61aad283534035005",
+      "background_box_ltrb": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "character_asset_id": "CHAR-001-POSE-007",
+      "object_track_ids": [
+        "SCENE-006-OBJECT"
+      ],
+      "screen_layers": [
+        {
+          "slot_id": "title",
+          "z": 40,
+          "text": "A! Hebat, teman-teman!",
+          "box_ltrb": [
+            0.1,
+            0.06,
+            0.9,
+            0.18
+          ]
+        }
+      ],
+      "base_camera": {
+        "center_xy": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1
+      },
+      "camera_clip": null
+    }
+  ],
+  "audio_enabled": false,
+  "optional_sfx_enabled": false,
+  "music_enabled": false,
+  "actual_outputs": [],
+  "note": "Only scene 002 proposed push-in 8–10s (after object pulse), holds zoom 1.06 until cut at 12s. Other scenes identity; no original scene, asset, cue or title changed. No source subtitle layout; test subtitle bypass synthetically, actual caption placement pending. Scene 003 retains wide view of book and Kaysan. No measured audio alignment."
+}

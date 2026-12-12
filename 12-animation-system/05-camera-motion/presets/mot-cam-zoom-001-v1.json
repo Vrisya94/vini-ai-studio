@@ -1,0 +1,50 @@
+{
+  "document_id": "MOT-CAM-ZOOM-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 7",
+  "release_gate": "BLOCKED",
+  "motion_id": "MOT-CAM-ZOOM-001",
+  "title": "Zoom In",
+  "scope": "camera_transform",
+  "fps": 30,
+  "duration_frames": 60,
+  "duration_seconds": 2.0,
+  "playback": "once",
+  "end_behavior": "hold_terminal",
+  "keyframes": [
+    {
+      "frame": 0,
+      "center_xy": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1,
+      "easing_to_next": "smoothstep"
+    },
+    {
+      "frame": 60,
+      "center_xy": [
+        0.5,
+        0.5
+      ],
+      "zoom": 1.06,
+      "easing_to_next": null
+    }
+  ],
+  "interpolation": "affine_zoom_weighted_center",
+  "world_z": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "screen_z": [
+    40,
+    50
+  ],
+  "requires_foreground_safe_area": true,
+  "requires_background_coverage": true,
+  "requires_visual_review": true,
+  "approval_status": "Pending",
+  "runtime_status": "NOT_RUN"
+}
