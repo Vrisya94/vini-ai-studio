@@ -1,0 +1,780 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:vini:motion:timeline:pilot:1.0",
+  "title": "VINI TEST-006 Unified Motion Timeline v1.0",
+  "description": "Fixed pilot structural schema; semantic validation and source parity are required separately.",
+  "type": "object",
+  "required": [
+    "document_id",
+    "version",
+    "stage",
+    "test_id",
+    "status",
+    "fps",
+    "canvas_px",
+    "total_frames",
+    "duration_seconds",
+    "duration_extension_frames",
+    "protected_pause_frames",
+    "counts",
+    "source_sha256",
+    "storyboard_source",
+    "scenes",
+    "boundaries",
+    "audio_cues",
+    "audio_enabled",
+    "optional_sfx_enabled",
+    "music_enabled",
+    "subtitle_slot",
+    "subtitle_review",
+    "actual_outputs",
+    "release_gate"
+  ],
+  "properties": {
+    "document_id": {
+      "const": "VINI-MOT-UNIFIED-PILOT-001"
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "stage": {
+      "const": "TAHAP 26 — STEP 9"
+    },
+    "test_id": {
+      "const": "TEST-006"
+    },
+    "status": {
+      "const": "Plan Only"
+    },
+    "fps": {
+      "const": 30
+    },
+    "canvas_px": {
+      "const": [
+        1920,
+        1080
+      ]
+    },
+    "total_frames": {
+      "const": 1350
+    },
+    "duration_seconds": {
+      "const": 45
+    },
+    "duration_extension_frames": {
+      "const": 0
+    },
+    "protected_pause_frames": {
+      "const": [
+        1050,
+        1200
+      ]
+    },
+    "counts": {
+      "type": "object"
+    },
+    "source_sha256": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    },
+    "storyboard_source": {
+      "type": "object"
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/scene"
+      },
+      "minItems": 6,
+      "maxItems": 6
+    },
+    "boundaries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/boundary"
+      },
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "audio_cues": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/cue"
+      },
+      "minItems": 9,
+      "maxItems": 9
+    },
+    "audio_enabled": {
+      "const": false
+    },
+    "optional_sfx_enabled": {
+      "const": false
+    },
+    "music_enabled": {
+      "const": false
+    },
+    "subtitle_slot": {
+      "const": null
+    },
+    "subtitle_review": {
+      "const": "NOT_RUN"
+    },
+    "actual_outputs": {
+      "const": []
+    },
+    "release_gate": {
+      "const": "BLOCKED"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "clip": {
+      "type": "object",
+      "required": [
+        "clip_id",
+        "motion_id",
+        "version",
+        "start_frame",
+        "end_frame_exclusive",
+        "terminal_policy"
+      ],
+      "properties": {
+        "clip_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "motion_id": {
+          "type": "string",
+          "pattern": "^MOT-(CHAR|OBJ|CAM|TRANS)-"
+        },
+        "version": {
+          "const": "1.0"
+        },
+        "start_frame": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1350
+        },
+        "end_frame_exclusive": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1350
+        },
+        "terminal_policy": {
+          "enum": [
+            "identity_after",
+            "hold_terminal",
+            "hold_visible",
+            "scene_end"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "track": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "track_id",
+            "kind",
+            "z",
+            "start_frame",
+            "end_frame_exclusive",
+            "clips",
+            "asset_id",
+            "box_ltrb"
+          ],
+          "properties": {
+            "track_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "const": "background"
+            },
+            "z": {
+              "enum": [
+                0,
+                20,
+                30,
+                40,
+                null
+              ]
+            },
+            "start_frame": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "end_frame_exclusive": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "clips": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/clip"
+              }
+            },
+            "asset_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "box_ltrb": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "track_id",
+            "kind",
+            "z",
+            "start_frame",
+            "end_frame_exclusive",
+            "clips",
+            "asset_id",
+            "state_id",
+            "alignment_mode",
+            "slot_xywh"
+          ],
+          "properties": {
+            "track_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "const": "character"
+            },
+            "z": {
+              "enum": [
+                0,
+                20,
+                30,
+                40,
+                null
+              ]
+            },
+            "start_frame": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "end_frame_exclusive": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "clips": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/clip"
+              }
+            },
+            "asset_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "state_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "alignment_mode": {
+              "const": "step02_centered_contain"
+            },
+            "slot_xywh": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "track_id",
+            "kind",
+            "z",
+            "start_frame",
+            "end_frame_exclusive",
+            "clips",
+            "asset_id",
+            "slot_xywh",
+            "fit"
+          ],
+          "properties": {
+            "track_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "const": "object"
+            },
+            "z": {
+              "enum": [
+                0,
+                20,
+                30,
+                40,
+                null
+              ]
+            },
+            "start_frame": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "end_frame_exclusive": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "clips": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/clip"
+              }
+            },
+            "asset_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "slot_xywh": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "fit": {
+              "const": "contain"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "track_id",
+            "kind",
+            "z",
+            "start_frame",
+            "end_frame_exclusive",
+            "clips",
+            "slot_id",
+            "text",
+            "box_ltrb"
+          ],
+          "properties": {
+            "track_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "const": "screen"
+            },
+            "z": {
+              "enum": [
+                0,
+                20,
+                30,
+                40,
+                null
+              ]
+            },
+            "start_frame": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "end_frame_exclusive": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "clips": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/clip"
+              }
+            },
+            "slot_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1
+            },
+            "box_ltrb": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "track_id",
+            "kind",
+            "z",
+            "start_frame",
+            "end_frame_exclusive",
+            "clips",
+            "base_camera"
+          ],
+          "properties": {
+            "track_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "const": "camera"
+            },
+            "z": {
+              "enum": [
+                0,
+                20,
+                30,
+                40,
+                null
+              ]
+            },
+            "start_frame": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "end_frame_exclusive": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "clips": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/clip"
+              }
+            },
+            "base_camera": {
+              "type": "object",
+              "required": [
+                "center_xy",
+                "zoom"
+              ],
+              "properties": {
+                "center_xy": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "zoom": {
+                  "type": "number"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "track_id",
+            "kind",
+            "z",
+            "start_frame",
+            "end_frame_exclusive",
+            "clips",
+            "ordered_track_ids",
+            "step_frames"
+          ],
+          "properties": {
+            "track_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "const": "reveal"
+            },
+            "z": {
+              "enum": [
+                0,
+                20,
+                30,
+                40,
+                null
+              ]
+            },
+            "start_frame": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "end_frame_exclusive": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "clips": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/clip"
+              }
+            },
+            "ordered_track_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 2,
+              "maxItems": 6,
+              "uniqueItems": true
+            },
+            "step_frames": {
+              "const": 30
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "track_id",
+            "kind",
+            "z",
+            "start_frame",
+            "end_frame_exclusive",
+            "clips",
+            "from_scene_id",
+            "to_scene_id",
+            "color_hex"
+          ],
+          "properties": {
+            "track_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "const": "transition"
+            },
+            "z": {
+              "enum": [
+                0,
+                20,
+                30,
+                40,
+                null
+              ]
+            },
+            "start_frame": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "end_frame_exclusive": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1350
+            },
+            "clips": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/clip"
+              }
+            },
+            "from_scene_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "to_scene_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "color_hex": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "scene": {
+      "type": "object",
+      "required": [
+        "scene_id",
+        "start_frame",
+        "end_frame_exclusive",
+        "narration_audio_id",
+        "narration_window_frames",
+        "tracks"
+      ],
+      "properties": {
+        "scene_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start_frame": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1350
+        },
+        "end_frame_exclusive": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1350
+        },
+        "narration_audio_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "narration_window_frames": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1350
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "tracks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/track"
+          },
+          "minItems": 3
+        }
+      },
+      "additionalProperties": false
+    },
+    "boundary": {
+      "type": "object",
+      "required": [
+        "boundary_id",
+        "from_scene_id",
+        "to_scene_id",
+        "frame",
+        "source_transition",
+        "motion_id",
+        "duration_frames",
+        "protected_answer_boundary"
+      ],
+      "properties": {
+        "boundary_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "from_scene_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "to_scene_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "frame": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1350
+        },
+        "source_transition": {
+          "const": "cut"
+        },
+        "motion_id": {
+          "const": "MOT-TRANS-CUT-001"
+        },
+        "duration_frames": {
+          "const": 0
+        },
+        "protected_answer_boundary": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "cue": {
+      "type": "object",
+      "required": [
+        "cue_id",
+        "start_frame",
+        "end_frame_exclusive",
+        "cue"
+      ],
+      "properties": {
+        "cue_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "start_frame": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1350
+        },
+        "end_frame_exclusive": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1350
+        },
+        "cue": {
+          "type": "object",
+          "required": [
+            "audio_id",
+            "scene_id",
+            "enabled",
+            "actual_file"
+          ],
+          "properties": {
+            "audio_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "scene_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "enabled": {
+              "const": false
+            },
+            "actual_file": {
+              "const": null
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
