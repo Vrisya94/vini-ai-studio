@@ -1,0 +1,54 @@
+{
+  "document_id": "VINI-AUD-STEP13-VALIDATION-001",
+  "stage": "TAHAP 25 — STEP 13",
+  "version": "1.0",
+  "counts": {
+    "total": 404,
+    "voice": 24,
+    "narration": 34,
+    "pronunciation": 324,
+    "sfx": 16,
+    "music": 6,
+    "imported": 0,
+    "approved": 0,
+    "released": 0
+  },
+  "visual_links": {
+    "visual_assets": 282,
+    "pronunciation_mapped": 253,
+    "concepts": 162,
+    "with_any_audio_link": 265
+  },
+  "source_packages_file_count": 91,
+  "old_root_readme_not_in_source_packages": true,
+  "checks": {
+    "source_register_inventory": "PASS",
+    "visual_png_sha256_282": "PASS",
+    "voice_profile_sha256_4": "PASS",
+    "unique_audio_ids_and_paths": "PASS",
+    "visual_and_event_references": "PASS",
+    "scene_mapping_preserved": "PASS",
+    "merged_snapshot_python_validation": "PASS",
+    "javascript_syntax": "PASS",
+    "node_core_assertions_14": "PASS",
+    "relative_markdown_links": "PASS",
+    "existing_path_conflicts": "NONE",
+    "browser_end_to_end": "PARTIAL",
+    "macbook_runtime": "NOT_RUN",
+    "actual_audio_qc": "NOT_RUN",
+    "rights_clearance": "Pending",
+    "actual_stereo_pcm_parse_and_category_rules": "PASS",
+    "browser_explorer_filter_search_export_set_content": "PASS",
+    "browser_qc_405_options_and_fixture_report_export_set_content": "PASS",
+    "browser_qc_sha256_set_content": "NOT_VERIFIED_WEB_CRYPTO_UNAVAILABLE",
+    "browser_file_url": "BLOCKED_BY_ADMINISTRATOR"
+  },
+  "limitations": [
+    "Node core tests use original STEP 9 fixture files and a separately generated temporary 24-bit stereo fixture; no production audio.",
+    "Chromium direct HTML injection: Explorer filters/search/download passed; QC options and report download passed, three technical subchecks passed; SHA-256 failed because Web Crypto unavailable in that context. Node SHA-256 comparison passed. file:/// blocked by administrator; real MacBook runtime NOT_RUN.",
+    "No live GitHub access.",
+    "No audio generated for production, imported or approved.",
+    "Release is always BLOCKED; preflight is not approval."
+  ],
+  "index_sha256": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7"
+}
