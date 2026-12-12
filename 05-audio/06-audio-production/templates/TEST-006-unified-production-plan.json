@@ -1,0 +1,836 @@
+{
+  "document_id": "VINI-AUD-UNIFIED-PILOT-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 14",
+  "status": "Plan Only",
+  "test_id": "TEST-006",
+  "brief": {
+    "project_id": "VINI-STORYBOARD-DEMO-001-v1.0",
+    "template_id": "TPL-STORYBOARD",
+    "audio_template_id": "AUD-TPL-VIDEO",
+    "topic": "Ayo Membaca Bersama Kaysan",
+    "audience_age": [
+      4,
+      6
+    ],
+    "language": "id",
+    "learning_objective": "Mengenal buku dan huruf A serta menjawab pertanyaan tentang apel.",
+    "quantity": 6,
+    "output_format": "JSON",
+    "canvas": {
+      "width_px": 1920,
+      "height_px": 1080,
+      "safe_margin": [
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ]
+    },
+    "asset_index_version": "1.0",
+    "audio_index_version": "1.0",
+    "audio_mode": "plan_only",
+    "audio_required": true,
+    "intended_uses": [
+      "local_production"
+    ],
+    "destinations": [],
+    "commercial_use": null,
+    "target_environment": "Planning only; future local renderer not selected"
+  },
+  "source_sha256": {
+    "11-production-system/production-templates.json": "1e4d48feb2d6e0e4d8c761316074a069e3345885a95a3a695ecc3a520d3a7a82",
+    "11-production-system/production-system.md": "b92ad23c957e1a7e6fda672b9610a4162e84924fb7fce2a73a7770da1a13c340",
+    "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+    "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+    "05-audio/visual-audio-link-index.json": "b3564ab4ac8d1785c7a00b7b9dfd11a86c6263394196db11f90a3350c5003f88",
+    "05-audio/02-narration/storyboard/scene-audio-mapping.json": "66d6887572b9613a52bf716dc7a019e3d7d7dc950a712bfeef42fc9732798654",
+    "05-audio/06-audio-production/templates/audio-cue-mapping.json": "c22433fd548a0095f6119012ad223ef8fe41087e47743a72152f68c30f694628",
+    "05-audio/audio-rights-policy.md": "dbe0372d78d46e66e334f3543d55d8288c6d94e5e086e6ff1cec2c8c51a1f70b",
+    "05-audio/audio-format-standard.md": "a2b24817d1f6ece765eadad04c29e0a71c872507a3de7b6500dee83db9c16460",
+    "05-audio/06-audio-production/quality-control/audio-release-gate-v1.1.md": "141ffc51dc342781abecf57e4956794a84ce32a3cf2e43714c0fee26814660a3"
+  },
+  "timeline_seconds": 45,
+  "scenes": [
+    {
+      "scene_id": "SCENE-001",
+      "title": "Pembukaan",
+      "scene_start_seconds": 0,
+      "scene_end_seconds": 5,
+      "audio_id": "AUD-NAR-002-SC01-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "transcript": "Halo, teman-teman! Ayo membaca bersama Kaysan.",
+      "related_visual_assets": [
+        "BG-INDOOR-CLASSROOM",
+        "CHAR-001-POSE-001",
+        "PROP-EDUCATIONAL-BOOK"
+      ],
+      "audio_cue": "Narasi 0.4–4.6 dtk; nada pembuka pendek 0–0.4.",
+      "narration_start_seconds": 0.4,
+      "narration_end_seconds": 4.6,
+      "planned_max_duration_seconds": 4.2,
+      "response_pause": null,
+      "planned_master_filename": "nar-002-sc01-id-v1.wav",
+      "actual_duration_seconds": null,
+      "actual_end_seconds": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "files": []
+    },
+    {
+      "scene_id": "SCENE-002",
+      "title": "Mengenal Buku",
+      "scene_start_seconds": 5,
+      "scene_end_seconds": 12,
+      "audio_id": "AUD-NAR-002-SC02-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "transcript": "Ini buku. Di dalam buku ada gambar, huruf, dan cerita.",
+      "related_visual_assets": [
+        "BG-INDOOR-CLASSROOM",
+        "CHAR-001-POSE-009",
+        "PROP-EDUCATIONAL-BOOK"
+      ],
+      "audio_cue": "Narasi 5.4–11.5 dtk; bunyi halaman ringan di awal.",
+      "narration_start_seconds": 5.4,
+      "narration_end_seconds": 11.5,
+      "planned_max_duration_seconds": 6.1,
+      "response_pause": null,
+      "planned_master_filename": "nar-002-sc02-id-v1.wav",
+      "actual_duration_seconds": null,
+      "actual_end_seconds": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "files": []
+    },
+    {
+      "scene_id": "SCENE-003",
+      "title": "Ayo Membaca",
+      "scene_start_seconds": 12,
+      "scene_end_seconds": 22,
+      "audio_id": "AUD-NAR-002-SC03-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "transcript": "Kita buka buku pelan-pelan. Lihat gambarnya, dengarkan ceritanya, lalu sebutkan kata bersama.",
+      "related_visual_assets": [
+        "BG-INDOOR-PLAYROOM",
+        "CHAR-001-POSE-003",
+        "PROP-EDUCATIONAL-BOOK"
+      ],
+      "audio_cue": "Narasi 12.5–20.5 dtk; jeda 1.5 dtk untuk melihat gambar.",
+      "narration_start_seconds": 12.5,
+      "narration_end_seconds": 20.5,
+      "planned_max_duration_seconds": 8.0,
+      "response_pause": null,
+      "planned_master_filename": "nar-002-sc03-id-v1.wav",
+      "actual_duration_seconds": null,
+      "actual_end_seconds": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "files": []
+    },
+    {
+      "scene_id": "SCENE-004",
+      "title": "Mengenal Huruf A",
+      "scene_start_seconds": 22,
+      "scene_end_seconds": 32,
+      "audio_id": "AUD-NAR-002-SC04-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "transcript": "Ini huruf A besar dan a kecil. Apel dimulai dengan huruf A. Ayo ucapkan, A, apel!",
+      "related_visual_assets": [
+        "BG-INDOOR-EDUCATIONAL-STUDIO",
+        "CHAR-001-POSE-002",
+        "GFX-ALPHABET-A",
+        "GFX-FRUIT-APPLE"
+      ],
+      "audio_cue": "Narasi 22.4–30.5 dtk; jeda pengulangan hingga 32.",
+      "narration_start_seconds": 22.4,
+      "narration_end_seconds": 30.5,
+      "planned_max_duration_seconds": 8.1,
+      "response_pause": null,
+      "planned_master_filename": "nar-002-sc04-id-v1.wav",
+      "actual_duration_seconds": null,
+      "actual_end_seconds": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "files": []
+    },
+    {
+      "scene_id": "SCENE-005",
+      "title": "Pertanyaan Interaktif",
+      "scene_start_seconds": 32,
+      "scene_end_seconds": 40,
+      "audio_id": "AUD-NAR-002-SC05-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "transcript": "Apel dimulai dengan huruf apa?",
+      "related_visual_assets": [
+        "BG-INDOOR-EDUCATIONAL-STUDIO",
+        "CHAR-001-POSE-008",
+        "GFX-FRUIT-APPLE"
+      ],
+      "audio_cue": "Narasi 32.3–35 dtk; jeda menjawab 35–40 dtk.",
+      "narration_start_seconds": 32.3,
+      "narration_end_seconds": 35,
+      "planned_max_duration_seconds": 2.7,
+      "response_pause": {
+        "start_seconds": 35,
+        "end_seconds": 40
+      },
+      "planned_master_filename": "nar-002-sc05-id-v1.wav",
+      "actual_duration_seconds": null,
+      "actual_end_seconds": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "files": []
+    },
+    {
+      "scene_id": "SCENE-006",
+      "title": "Penutup",
+      "scene_start_seconds": 40,
+      "scene_end_seconds": 45,
+      "audio_id": "AUD-NAR-002-SC06-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "transcript": "Huruf A! Hebat! Ayo membaca lagi besok.",
+      "related_visual_assets": [
+        "BG-INDOOR-EDUCATIONAL-STUDIO",
+        "CHAR-001-POSE-007",
+        "GFX-ALPHABET-A"
+      ],
+      "audio_cue": "Narasi 40.2–44.5 dtk; nada penutup lembut.",
+      "narration_start_seconds": 40.2,
+      "narration_end_seconds": 44.5,
+      "planned_max_duration_seconds": 4.3,
+      "response_pause": null,
+      "planned_master_filename": "nar-002-sc06-id-v1.wav",
+      "actual_duration_seconds": null,
+      "actual_end_seconds": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "files": []
+    }
+  ],
+  "visual_manifest": [
+    {
+      "id": "BG-INDOOR-CLASSROOM",
+      "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+      "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71"
+    },
+    {
+      "id": "BG-INDOOR-EDUCATIONAL-STUDIO",
+      "repository_path": "03-backgrounds/environments/bg-indoor-educational-studio-v1.png",
+      "sha256": "bcbd6860361de2a58f6d5608cadce129eabee71aca3642d61aad283534035005"
+    },
+    {
+      "id": "BG-INDOOR-PLAYROOM",
+      "repository_path": "03-backgrounds/environments/bg-indoor-playroom-v1.png",
+      "sha256": "05b28298e8452edb9cabf856bc43c12dc77428eaa38b6549f2f4a241a05b536d"
+    },
+    {
+      "id": "CHAR-001-POSE-001",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-waving.png",
+      "sha256": "8e7fed4ec32d01efad41fd5a46575971fb36437eac2449291492164173c556a0"
+    },
+    {
+      "id": "CHAR-001-POSE-002",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-pointing.png",
+      "sha256": "d8ef9259e89d2514eb9345657d0390b35500cad94ee5417bb52689f7cc7c4b92"
+    },
+    {
+      "id": "CHAR-001-POSE-003",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-reading.png",
+      "sha256": "c207723db27e6b0f1230a03dc185e295cdd1dd36094abdc467b1f7b31770bcd0"
+    },
+    {
+      "id": "CHAR-001-POSE-007",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-celebrating.png",
+      "sha256": "daf36420fc00fae89192862c7a23db1b26aa0e625202bbe0b5d9150e7a4b04d2"
+    },
+    {
+      "id": "CHAR-001-POSE-008",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-thinking.png",
+      "sha256": "cd1346b3437013e57377c7c0b84c0352085985184a4fc31d11329fd0d13a2638"
+    },
+    {
+      "id": "CHAR-001-POSE-009",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+      "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f"
+    },
+    {
+      "id": "GFX-ALPHABET-A",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-a-v1.png",
+      "sha256": "a5e70df51172c76c8c7a96d131ff0132d74e6e26cd3a565fdee69715d65c84a3"
+    },
+    {
+      "id": "GFX-FRUIT-APPLE",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-v1.png",
+      "sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4"
+    },
+    {
+      "id": "PROP-EDUCATIONAL-BOOK",
+      "repository_path": "04-props/educational/prop-educational-book-v1.png",
+      "sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2"
+    }
+  ],
+  "cues": [
+    {
+      "audio_id": "AUD-NAR-002-SC01-ID",
+      "version": "1.0",
+      "category": "narration",
+      "language": "id-ID",
+      "voice_id": "VOICE-001",
+      "scene_id": "SCENE-001",
+      "event_key": null,
+      "required": true,
+      "planned_start_seconds": 0.4,
+      "planned_end_seconds": 4.6,
+      "actual_duration_seconds": null,
+      "enabled": false,
+      "actual_file": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "release_gate": "BLOCKED",
+      "related_visual_assets": [
+        "BG-INDOOR-CLASSROOM",
+        "CHAR-001-POSE-001",
+        "PROP-EDUCATIONAL-BOOK"
+      ],
+      "planned_master_path": "02-narration/storyboard/master/nar-002-sc01-id-v1.wav",
+      "transcript": "Halo, teman-teman! Ayo membaca bersama Kaysan."
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC02-ID",
+      "version": "1.0",
+      "category": "narration",
+      "language": "id-ID",
+      "voice_id": "VOICE-001",
+      "scene_id": "SCENE-002",
+      "event_key": null,
+      "required": true,
+      "planned_start_seconds": 5.4,
+      "planned_end_seconds": 11.5,
+      "actual_duration_seconds": null,
+      "enabled": false,
+      "actual_file": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "release_gate": "BLOCKED",
+      "related_visual_assets": [
+        "BG-INDOOR-CLASSROOM",
+        "CHAR-001-POSE-009",
+        "PROP-EDUCATIONAL-BOOK"
+      ],
+      "planned_master_path": "02-narration/storyboard/master/nar-002-sc02-id-v1.wav",
+      "transcript": "Ini buku. Di dalam buku ada gambar, huruf, dan cerita."
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC03-ID",
+      "version": "1.0",
+      "category": "narration",
+      "language": "id-ID",
+      "voice_id": "VOICE-001",
+      "scene_id": "SCENE-003",
+      "event_key": null,
+      "required": true,
+      "planned_start_seconds": 12.5,
+      "planned_end_seconds": 20.5,
+      "actual_duration_seconds": null,
+      "enabled": false,
+      "actual_file": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "release_gate": "BLOCKED",
+      "related_visual_assets": [
+        "BG-INDOOR-PLAYROOM",
+        "CHAR-001-POSE-003",
+        "PROP-EDUCATIONAL-BOOK"
+      ],
+      "planned_master_path": "02-narration/storyboard/master/nar-002-sc03-id-v1.wav",
+      "transcript": "Kita buka buku pelan-pelan. Lihat gambarnya, dengarkan ceritanya, lalu sebutkan kata bersama."
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC04-ID",
+      "version": "1.0",
+      "category": "narration",
+      "language": "id-ID",
+      "voice_id": "VOICE-001",
+      "scene_id": "SCENE-004",
+      "event_key": null,
+      "required": true,
+      "planned_start_seconds": 22.4,
+      "planned_end_seconds": 30.5,
+      "actual_duration_seconds": null,
+      "enabled": false,
+      "actual_file": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "release_gate": "BLOCKED",
+      "related_visual_assets": [
+        "BG-INDOOR-EDUCATIONAL-STUDIO",
+        "CHAR-001-POSE-002",
+        "GFX-ALPHABET-A",
+        "GFX-FRUIT-APPLE"
+      ],
+      "planned_master_path": "02-narration/storyboard/master/nar-002-sc04-id-v1.wav",
+      "transcript": "Ini huruf A besar dan a kecil. Apel dimulai dengan huruf A. Ayo ucapkan, A, apel!"
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC05-ID",
+      "version": "1.0",
+      "category": "narration",
+      "language": "id-ID",
+      "voice_id": "VOICE-001",
+      "scene_id": "SCENE-005",
+      "event_key": null,
+      "required": true,
+      "planned_start_seconds": 32.3,
+      "planned_end_seconds": 35,
+      "actual_duration_seconds": null,
+      "enabled": false,
+      "actual_file": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "release_gate": "BLOCKED",
+      "related_visual_assets": [
+        "BG-INDOOR-EDUCATIONAL-STUDIO",
+        "CHAR-001-POSE-008",
+        "GFX-FRUIT-APPLE"
+      ],
+      "planned_master_path": "02-narration/storyboard/master/nar-002-sc05-id-v1.wav",
+      "transcript": "Apel dimulai dengan huruf apa?"
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC06-ID",
+      "version": "1.0",
+      "category": "narration",
+      "language": "id-ID",
+      "voice_id": "VOICE-001",
+      "scene_id": "SCENE-006",
+      "event_key": null,
+      "required": true,
+      "planned_start_seconds": 40.2,
+      "planned_end_seconds": 44.5,
+      "actual_duration_seconds": null,
+      "enabled": false,
+      "actual_file": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "release_gate": "BLOCKED",
+      "related_visual_assets": [
+        "BG-INDOOR-EDUCATIONAL-STUDIO",
+        "CHAR-001-POSE-007",
+        "GFX-ALPHABET-A"
+      ],
+      "planned_master_path": "02-narration/storyboard/master/nar-002-sc06-id-v1.wav",
+      "transcript": "Huruf A! Hebat! Ayo membaca lagi besok."
+    },
+    {
+      "audio_id": "AUD-SFX-INTERFACE-START",
+      "version": "1.0",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "scene_id": "SCENE-001",
+      "event_key": "ui.start",
+      "required": false,
+      "planned_start_seconds": 0,
+      "planned_end_seconds": 0.4,
+      "actual_duration_seconds": null,
+      "enabled": false,
+      "actual_file": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "release_gate": "BLOCKED",
+      "related_visual_assets": [],
+      "planned_master_path": "04-sound-effects/interface/master/sfx-interface-start-v1.wav",
+      "transcript": null
+    },
+    {
+      "audio_id": "AUD-SFX-TRANSITIONS-PAGE-TURN",
+      "version": "1.0",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "scene_id": "SCENE-002",
+      "event_key": "transition.page_turn",
+      "required": false,
+      "planned_start_seconds": 5,
+      "planned_end_seconds": 5.4,
+      "actual_duration_seconds": null,
+      "enabled": false,
+      "actual_file": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "release_gate": "BLOCKED",
+      "related_visual_assets": [],
+      "planned_master_path": "04-sound-effects/transitions/master/sfx-transitions-page-turn-v1.wav",
+      "transcript": null
+    },
+    {
+      "audio_id": "AUD-SFX-TRANSITIONS-SPARKLE",
+      "version": "1.0",
+      "category": "sfx",
+      "language": null,
+      "voice_id": null,
+      "scene_id": "SCENE-006",
+      "event_key": "transition.sparkle",
+      "required": false,
+      "planned_start_seconds": 44.5,
+      "planned_end_seconds": 45,
+      "actual_duration_seconds": null,
+      "enabled": false,
+      "actual_file": null,
+      "rights_reference": null,
+      "license_status": "Pending",
+      "status": "Planned",
+      "release_gate": "BLOCKED",
+      "related_visual_assets": [],
+      "planned_master_path": "04-sound-effects/transitions/master/sfx-transitions-sparkle-v1.wav",
+      "transcript": null
+    }
+  ],
+  "optional_music_candidate": {
+    "audio_id": "AUD-MUS-004",
+    "enabled": false,
+    "actual_file": null,
+    "release_gate": "BLOCKED"
+  },
+  "protected_pauses": [
+    {
+      "start_seconds": 35,
+      "end_seconds": 40,
+      "policy": "No speech, cues, music or ambience in pilot; preserve full five seconds."
+    }
+  ],
+  "missing_assets": [
+    {
+      "audio_id": "AUD-NAR-002-SC01-ID",
+      "required": true,
+      "reason": "No actual approved file in master index"
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC02-ID",
+      "required": true,
+      "reason": "No actual approved file in master index"
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC03-ID",
+      "required": true,
+      "reason": "No actual approved file in master index"
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC04-ID",
+      "required": true,
+      "reason": "No actual approved file in master index"
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC05-ID",
+      "required": true,
+      "reason": "No actual approved file in master index"
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC06-ID",
+      "required": true,
+      "reason": "No actual approved file in master index"
+    },
+    {
+      "audio_id": "AUD-SFX-INTERFACE-START",
+      "required": false,
+      "reason": "No actual approved file in master index"
+    },
+    {
+      "audio_id": "AUD-SFX-TRANSITIONS-PAGE-TURN",
+      "required": false,
+      "reason": "No actual approved file in master index"
+    },
+    {
+      "audio_id": "AUD-SFX-TRANSITIONS-SPARKLE",
+      "required": false,
+      "reason": "No actual approved file in master index"
+    }
+  ],
+  "mix": {
+    "narration_gain_db": 0,
+    "music_gain_db": -20,
+    "sfx_gain_db": -12,
+    "ambience_gain_db": -24,
+    "additional_duck_db": -6,
+    "attack_seconds": 0.2,
+    "release_seconds": 0.5,
+    "measured_lufs": null,
+    "measured_true_peak_dbtp": null
+  },
+  "draft_subtitle_reference": "05-audio/02-narration/storyboard/TEST-006-planned-subtitle-template.srt",
+  "actual_outputs": [],
+  "qc": {
+    "visual_checks": [
+      {
+        "id": "QC-01",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-02",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-03",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-04",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-05",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-06",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-07",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-08",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-09",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-10",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-11",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-12",
+        "result": "NOT_RUN",
+        "evidence": null
+      },
+      {
+        "id": "QC-13",
+        "result": "NOT_RUN",
+        "evidence": null
+      }
+    ],
+    "asset_qc_template": {
+      "audio_id": null,
+      "version": null,
+      "variant": null,
+      "aqc": [
+        {
+          "check_id": "AQC-01",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-02",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-03",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-04",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-05",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-06",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-07",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-08",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-09",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-10",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-11",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "AQC-12",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        }
+      ],
+      "vqc": [
+        {
+          "check_id": "VQC-01",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "VQC-02",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "VQC-03",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "VQC-04",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "VQC-05",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "VQC-06",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        }
+      ]
+    },
+    "project_checks": [
+      {
+        "check_id": "APQC-01",
+        "status": "NOT_RUN",
+        "evidence_reference": null,
+        "notes": null
+      },
+      {
+        "check_id": "APQC-02",
+        "status": "NOT_RUN",
+        "evidence_reference": null,
+        "notes": null
+      },
+      {
+        "check_id": "APQC-03",
+        "status": "NOT_RUN",
+        "evidence_reference": null,
+        "notes": null
+      },
+      {
+        "check_id": "APQC-04",
+        "status": "NOT_RUN",
+        "evidence_reference": null,
+        "notes": null
+      },
+      {
+        "check_id": "APQC-05",
+        "status": "NOT_RUN",
+        "evidence_reference": null,
+        "notes": null
+      },
+      {
+        "check_id": "APQC-06",
+        "status": "NOT_RUN",
+        "evidence_reference": null,
+        "notes": null
+      },
+      {
+        "check_id": "APQC-07",
+        "status": "NOT_RUN",
+        "evidence_reference": null,
+        "notes": null
+      },
+      {
+        "check_id": "APQC-08",
+        "status": "NOT_RUN",
+        "evidence_reference": null,
+        "notes": null
+      },
+      {
+        "check_id": "APQC-09",
+        "status": "NOT_RUN",
+        "evidence_reference": null,
+        "notes": null
+      },
+      {
+        "check_id": "APQC-10",
+        "status": "NOT_RUN",
+        "evidence_reference": null,
+        "notes": null
+      }
+    ],
+    "reviewer_role": null,
+    "owner_approval": "Pending",
+    "approval_date": null,
+    "release_decision": "BLOCKED"
+  },
+  "release_gate": "BLOCKED",
+  "note": "Six required narration clips missing; three optional SFX disabled; music candidate disabled. This is not an audio or video output; no actual duration, rights or approval."
+}

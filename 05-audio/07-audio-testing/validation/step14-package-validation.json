@@ -1,0 +1,107 @@
+{
+  "document_id": "VINI-AUD-STEP14-PACKAGE-VALIDATION-001",
+  "stage": "TAHAP 25 — STEP 14",
+  "version": "1.0",
+  "scope": "Local archived FULL EDITION v2.0 plus STEP 2–13 packages, not live GitHub",
+  "checks": [
+    {
+      "check": "STEP 13 baseline validation",
+      "status": "PASS",
+      "detail": {
+        "status": "PASS",
+        "audio_ids": 404,
+        "visual_assets": 282,
+        "pronunciation_visuals": 253,
+        "release_gate": "BLOCKED",
+        "scope": "planning snapshot only"
+      }
+    },
+    {
+      "check": "source hashes",
+      "status": "PASS",
+      "detail": 10
+    },
+    {
+      "check": "404 audio category counts",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "visual profile mapping",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "worked example pronunciation",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "event example",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "pilot IDs/fields",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "pilot exact source windows",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "pilot no overlap and pause",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "no actual audio/approval",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "QC not run",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "JSON parse",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "relative Markdown references",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "no collision with previous packages",
+      "status": "PASS",
+      "detail": 100
+    }
+  ],
+  "file_sha256": {
+    "audio-production-rules.md": "d83ff4fdbf2ce2d9eac96b865c2d0ba2ee61ee7303a624584c54ab5732e0100c",
+    "06-audio-production/audio-asset-selection-rules.md": "1cb92908ffaca84a9059134f04a835b77b617b656d715d457253e64ce6b34620",
+    "06-audio-production/voice-selection-rules.md": "d26e0ca2825a99e2f73f77356d5732fb3dfef079bd4cffaee9d50fde3c7d43c0",
+    "06-audio-production/audio-visual-composition-rules.md": "e72c78e8a09f12f46498b46d35126bd7ca588baa8f1ca962778f1b4e0150fb2b",
+    "06-audio-production/quality-control/audio-production-qc.md": "cf3cc11dd9d77267f873fddecb31581c88d957098beb82f02578e05c027ccfcd",
+    "06-audio-production/unified-production-workflow.md": "a4594742c5623a51b70db800beb8b68674402f7c6806d11a02b6f56ce1076e2a",
+    "06-audio-production/templates/audio-production-templates.json": "41ef534b7568c4cea5e543c846d198d617a2492e0aef0300cfe5439061d7bfe0",
+    "06-audio-production/templates/TEST-006-unified-production-plan.json": "5176d140754cfae5ba204ef1d98ee1f6990dd8b738fbe750bbba75065a340c24",
+    "07-audio-testing/runtime-tests/step14-production-rules-test-plan.md": "ba9dc27b7954adb99a6f9fea72be1f672d9fd3289a23014ba695b9f18efcc154"
+  },
+  "expected_file_count_including_this_report": 10,
+  "runtime": {
+    "owner_full_suite": "NOT_RUN",
+    "step13_fixture_screenshot": "Four technical checks PASS; filename/timeline NOT_RUN; index/rights BLOCKED. Report save and Explorer not confirmed. Latest owner message: not tested.",
+    "actual_production_audio": "NOT_RUN",
+    "renderer": "NOT_RUN",
+    "release_gate": "BLOCKED"
+  },
+  "limitations": [
+    "No new executable or rendered media. No live GitHub read. Existing provider disabled. No actual audio rights review. Report excludes its own hash."
+  ]
+}

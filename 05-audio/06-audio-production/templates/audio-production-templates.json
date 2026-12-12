@@ -1,0 +1,555 @@
+{
+  "document_id": "VINI-AUD-PROD-TPL-001",
+  "version": "1.0",
+  "stage": "TAHAP 25 — STEP 14",
+  "template_only": true,
+  "path_base": "repository root; audio index record paths relative to 05-audio/",
+  "source_sha256": {
+    "11-production-system/production-templates.json": "1e4d48feb2d6e0e4d8c761316074a069e3345885a95a3a695ecc3a520d3a7a82",
+    "11-production-system/production-system.md": "b92ad23c957e1a7e6fda672b9610a4162e84924fb7fce2a73a7770da1a13c340",
+    "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+    "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+    "05-audio/visual-audio-link-index.json": "b3564ab4ac8d1785c7a00b7b9dfd11a86c6263394196db11f90a3350c5003f88",
+    "05-audio/02-narration/storyboard/scene-audio-mapping.json": "66d6887572b9613a52bf716dc7a019e3d7d7dc950a712bfeef42fc9732798654",
+    "05-audio/06-audio-production/templates/audio-cue-mapping.json": "c22433fd548a0095f6119012ad223ef8fe41087e47743a72152f68c30f694628",
+    "05-audio/audio-rights-policy.md": "dbe0372d78d46e66e334f3543d55d8288c6d94e5e086e6ff1cec2c8c51a1f70b",
+    "05-audio/audio-format-standard.md": "a2b24817d1f6ece765eadad04c29e0a71c872507a3de7b6500dee83db9c16460",
+    "05-audio/06-audio-production/quality-control/audio-release-gate-v1.1.md": "141ffc51dc342781abecf57e4956794a84ce32a3cf2e43714c0fee26814660a3"
+  },
+  "profiles": [
+    {
+      "audio_template_id": "AUD-TPL-FLASHCARD",
+      "base_template_id": "TPL-FLASHCARD",
+      "base_output_formats": [
+        "PDF",
+        "PNG"
+      ],
+      "canvas": {
+        "width_px": 1240,
+        "height_px": 1748,
+        "width_mm": 105,
+        "height_mm": 148,
+        "ppi": 300,
+        "safe_margin": [
+          0.1,
+          0.07,
+          0.1,
+          0.07
+        ]
+      },
+      "default_audio_mode": "none",
+      "audio_required_default": false,
+      "trigger_rules": "Optional separate audio companion; exact concept ID, bilingual id then en; explicit playback; do not claim audio embedded in print."
+    },
+    {
+      "audio_template_id": "AUD-TPL-WORKSHEET",
+      "base_template_id": "TPL-WORKSHEET",
+      "base_output_formats": [
+        "PDF",
+        "PNG"
+      ],
+      "canvas": {
+        "width_px": 2480,
+        "height_px": 3508,
+        "width_mm": 210,
+        "height_mm": 297,
+        "ppi": 300,
+        "safe_margin": [
+          0.06,
+          0.05,
+          0.06,
+          0.05
+        ]
+      },
+      "default_audio_mode": "none",
+      "audio_required_default": false,
+      "trigger_rules": "Optional spoken instructions; do not speak answers early; separate teacher answer key."
+    },
+    {
+      "audio_template_id": "AUD-TPL-POSTER",
+      "base_template_id": "TPL-POSTER",
+      "base_output_formats": [
+        "PDF",
+        "PNG"
+      ],
+      "canvas": {
+        "width_px": 2480,
+        "height_px": 3508,
+        "width_mm": 210,
+        "height_mm": 297,
+        "ppi": 300,
+        "safe_margin": [
+          0.06,
+          0.05,
+          0.06,
+          0.05
+        ]
+      },
+      "default_audio_mode": "none",
+      "audio_required_default": false,
+      "trigger_rules": "Optional short narration companion; one objective; static output stays silent."
+    },
+    {
+      "audio_template_id": "AUD-TPL-STORYBOOK",
+      "base_template_id": "TPL-STORYBOOK",
+      "base_output_formats": [
+        "PDF",
+        "PNG"
+      ],
+      "canvas": {
+        "width_px": 2480,
+        "height_px": 3508,
+        "width_mm": 210,
+        "height_mm": 297,
+        "ppi": 300,
+        "safe_margin": [
+          0.06,
+          0.05,
+          0.06,
+          0.05
+        ]
+      },
+      "default_audio_mode": "plan_only",
+      "audio_required_default": false,
+      "trigger_rules": "Page-triggered narration; duration unknown until measured; stop on page navigation; optional music."
+    },
+    {
+      "audio_template_id": "AUD-TPL-GAME",
+      "base_template_id": "TPL-GAME",
+      "base_output_formats": [
+        "HTML"
+      ],
+      "canvas": {
+        "width_px": 1920,
+        "height_px": 1080,
+        "safe_margin": [
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ]
+      },
+      "default_audio_mode": "plan_only",
+      "audio_required_default": false,
+      "trigger_rules": "Question/event ID triggers, feedback after response, stop on restart/navigation, mute/replay and equivalent text."
+    },
+    {
+      "audio_template_id": "AUD-TPL-STORYBOARD",
+      "base_template_id": "TPL-STORYBOARD",
+      "base_output_formats": [
+        "JSON",
+        "PDF"
+      ],
+      "canvas": {
+        "width_px": 1920,
+        "height_px": 1080,
+        "safe_margin": [
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ]
+      },
+      "default_audio_mode": "plan_only",
+      "audio_required_default": false,
+      "trigger_rules": "Fixed scene windows, draft SRT and timeline; no rendered video claim."
+    },
+    {
+      "audio_template_id": "AUD-TPL-PRESENTATION",
+      "base_template_id": "TPL-PRESENTATION",
+      "base_output_formats": [
+        "PPTX",
+        "PNG",
+        "PDF"
+      ],
+      "canvas": {
+        "width_px": 1920,
+        "height_px": 1080,
+        "safe_margin": [
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ]
+      },
+      "default_audio_mode": "plan_only",
+      "audio_required_default": false,
+      "trigger_rules": "Slide-triggered narration, optional timed export only after measurement; no premature answer."
+    },
+    {
+      "audio_template_id": "AUD-TPL-VIDEO",
+      "base_template_id": "TPL-STORYBOARD",
+      "base_output_formats": [
+        "JSON",
+        "PDF"
+      ],
+      "canvas": {
+        "width_px": 1920,
+        "height_px": 1080,
+        "safe_margin": [
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ]
+      },
+      "default_audio_mode": "plan_only",
+      "audio_required_default": true,
+      "trigger_rules": "Fixed timeline from reviewed storyboard, measured audio and subtitle, mix QC; MP4 future only, requires actual renderer and playback validation.",
+      "future_output_format": "MP4",
+      "rendering_available": false
+    }
+  ],
+  "brief_template": {
+    "project_id": null,
+    "template_id": null,
+    "audio_template_id": null,
+    "topic": null,
+    "audience_age": [
+      4,
+      6
+    ],
+    "language": null,
+    "learning_objective": null,
+    "quantity": null,
+    "output_format": null,
+    "canvas": null,
+    "asset_index_version": "1.0",
+    "audio_index_version": "1.0",
+    "audio_mode": "plan_only",
+    "audio_required": null,
+    "intended_uses": [
+      "local_production"
+    ],
+    "destinations": [],
+    "commercial_use": null,
+    "target_environment": null
+  },
+  "cue_template": {
+    "audio_id": null,
+    "version": null,
+    "category": null,
+    "language": null,
+    "voice_id": null,
+    "scene_id": null,
+    "event_key": null,
+    "required": null,
+    "planned_start_seconds": null,
+    "planned_end_seconds": null,
+    "actual_duration_seconds": null,
+    "enabled": false,
+    "actual_file": null,
+    "rights_reference": null,
+    "license_status": "Pending",
+    "status": "Planned",
+    "release_gate": "BLOCKED",
+    "related_visual_assets": []
+  },
+  "plan_template": {
+    "brief": {
+      "project_id": null,
+      "template_id": null,
+      "audio_template_id": null,
+      "topic": null,
+      "audience_age": [
+        4,
+        6
+      ],
+      "language": null,
+      "learning_objective": null,
+      "quantity": null,
+      "output_format": null,
+      "canvas": null,
+      "asset_index_version": "1.0",
+      "audio_index_version": "1.0",
+      "audio_mode": "plan_only",
+      "audio_required": null,
+      "intended_uses": [
+        "local_production"
+      ],
+      "destinations": [],
+      "commercial_use": null,
+      "target_environment": null
+    },
+    "source_indexes": {
+      "visual": "10-asset-index/master-asset-index.json",
+      "audio": "05-audio/audio-asset-index.json",
+      "links": "05-audio/visual-audio-link-index.json"
+    },
+    "cues": [],
+    "missing_assets": [],
+    "protected_pauses": [],
+    "timeline_seconds": null,
+    "actual_outputs": [],
+    "mix": {
+      "narration_gain_db": 0,
+      "music_gain_db": -20,
+      "sfx_gain_db": -12,
+      "ambience_gain_db": -24,
+      "additional_duck_db": -6,
+      "attack_seconds": 0.2,
+      "release_seconds": 0.5,
+      "measured_lufs": null,
+      "measured_true_peak_dbtp": null
+    },
+    "qc": {
+      "visual_checks": [
+        {
+          "id": "QC-01",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-02",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-03",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-04",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-05",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-06",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-07",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-08",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-09",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-10",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-11",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-12",
+          "result": "NOT_RUN",
+          "evidence": null
+        },
+        {
+          "id": "QC-13",
+          "result": "NOT_RUN",
+          "evidence": null
+        }
+      ],
+      "asset_qc_template": {
+        "audio_id": null,
+        "version": null,
+        "variant": null,
+        "aqc": [
+          {
+            "check_id": "AQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-07",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-08",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-09",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-10",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-11",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "AQC-12",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ],
+        "vqc": [
+          {
+            "check_id": "VQC-01",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "VQC-02",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "VQC-03",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "VQC-04",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "VQC-05",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          },
+          {
+            "check_id": "VQC-06",
+            "status": "NOT_RUN",
+            "evidence_reference": null,
+            "notes": null
+          }
+        ]
+      },
+      "project_checks": [
+        {
+          "check_id": "APQC-01",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "APQC-02",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "APQC-03",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "APQC-04",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "APQC-05",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "APQC-06",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "APQC-07",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "APQC-08",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "APQC-09",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        },
+        {
+          "check_id": "APQC-10",
+          "status": "NOT_RUN",
+          "evidence_reference": null,
+          "notes": null
+        }
+      ],
+      "reviewer_role": null,
+      "owner_approval": "Pending",
+      "approval_date": null,
+      "release_decision": "BLOCKED"
+    },
+    "release_gate": "BLOCKED"
+  },
+  "rules": [
+    "Template fields null are unknown; do not fabricate.",
+    "All example selections are planning only.",
+    "Required missing audio blocks affected output; optional silent fallback must be disclosed and accepted.",
+    "No release by template or preflight; all actual scope and evidence reviewed."
+  ]
+}
