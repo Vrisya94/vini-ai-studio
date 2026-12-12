@@ -1,0 +1,4905 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 3",
+  "path_base": "repository root",
+  "release_gate": "BLOCKED",
+  "document_id": "VINI-MOT-ELIG-001",
+  "counts": {
+    "BACKGROUND_ONLY": 9,
+    "REFERENCE_ONLY": 5,
+    "FOREGROUND_CANDIDATE": 268
+  },
+  "policy": "Eligibility is a candidate classification, not tested animation. No rigging, mirroring, deformation or automatic speech alignment. Keep text readable and preserve protected pause.",
+  "records": [
+    {
+      "asset_id": "BG-INDOOR-CLASSROOM",
+      "motion_class": "background",
+      "eligibility": "BACKGROUND_ONLY",
+      "candidate_operations": [
+        "camera_pan",
+        "camera_zoom",
+        "scene_fade"
+      ],
+      "requires_visual_review": [
+        "cover_crop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "BG-INDOOR-EDUCATIONAL-STUDIO",
+      "motion_class": "background",
+      "eligibility": "BACKGROUND_ONLY",
+      "candidate_operations": [
+        "camera_pan",
+        "camera_zoom",
+        "scene_fade"
+      ],
+      "requires_visual_review": [
+        "cover_crop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "BG-INDOOR-PLAYROOM",
+      "motion_class": "background",
+      "eligibility": "BACKGROUND_ONLY",
+      "candidate_operations": [
+        "camera_pan",
+        "camera_zoom",
+        "scene_fade"
+      ],
+      "requires_visual_review": [
+        "cover_crop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "BG-MARINE-UNDERWATER",
+      "motion_class": "background",
+      "eligibility": "BACKGROUND_ONLY",
+      "candidate_operations": [
+        "camera_pan",
+        "camera_zoom",
+        "scene_fade"
+      ],
+      "requires_visual_review": [
+        "cover_crop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "BG-NATURE-BEACH",
+      "motion_class": "background",
+      "eligibility": "BACKGROUND_ONLY",
+      "candidate_operations": [
+        "camera_pan",
+        "camera_zoom",
+        "scene_fade"
+      ],
+      "requires_visual_review": [
+        "cover_crop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "BG-NATURE-FARM",
+      "motion_class": "background",
+      "eligibility": "BACKGROUND_ONLY",
+      "candidate_operations": [
+        "camera_pan",
+        "camera_zoom",
+        "scene_fade"
+      ],
+      "requires_visual_review": [
+        "cover_crop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "BG-NATURE-FOREST",
+      "motion_class": "background",
+      "eligibility": "BACKGROUND_ONLY",
+      "candidate_operations": [
+        "camera_pan",
+        "camera_zoom",
+        "scene_fade"
+      ],
+      "requires_visual_review": [
+        "cover_crop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "BG-NATURE-GARDEN",
+      "motion_class": "background",
+      "eligibility": "BACKGROUND_ONLY",
+      "candidate_operations": [
+        "camera_pan",
+        "camera_zoom",
+        "scene_fade"
+      ],
+      "requires_visual_review": [
+        "cover_crop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "BG-NATURE-RICE-FIELD",
+      "motion_class": "background",
+      "eligibility": "BACKGROUND_ONLY",
+      "candidate_operations": [
+        "camera_pan",
+        "camera_zoom",
+        "scene_fade"
+      ],
+      "requires_visual_review": [
+        "cover_crop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-COLOR",
+      "motion_class": "reference_only",
+      "eligibility": "REFERENCE_ONLY",
+      "candidate_operations": [],
+      "requires_visual_review": [],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Not applicable"
+    },
+    {
+      "asset_id": "CHAR-001-EXP-001",
+      "motion_class": "expression_standalone",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "expression_swap_standalone"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-EXP-002",
+      "motion_class": "expression_standalone",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "expression_swap_standalone"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-EXP-003",
+      "motion_class": "expression_standalone",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "expression_swap_standalone"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-EXP-004",
+      "motion_class": "expression_standalone",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "expression_swap_standalone"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-EXP-005",
+      "motion_class": "expression_standalone",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "expression_swap_standalone"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-EXPRESSIONS-2D",
+      "motion_class": "reference_only",
+      "eligibility": "REFERENCE_ONLY",
+      "candidate_operations": [],
+      "requires_visual_review": [],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Not applicable"
+    },
+    {
+      "asset_id": "CHAR-001-MASTER-2D",
+      "motion_class": "reference_only",
+      "eligibility": "REFERENCE_ONLY",
+      "candidate_operations": [],
+      "requires_visual_review": [],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Not applicable"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-001",
+      "motion_class": "character_full_body",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "pose_swap"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-002",
+      "motion_class": "character_full_body",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "pose_swap"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-003",
+      "motion_class": "character_full_body",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "pose_swap"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-004",
+      "motion_class": "character_full_body",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "pose_swap"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-005",
+      "motion_class": "character_full_body",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "pose_swap"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-006",
+      "motion_class": "character_full_body",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "pose_swap"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-007",
+      "motion_class": "character_full_body",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "pose_swap"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-008",
+      "motion_class": "character_full_body",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "pose_swap"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-009",
+      "motion_class": "character_full_body",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "pose_swap"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSES-2D",
+      "motion_class": "reference_only",
+      "eligibility": "REFERENCE_ONLY",
+      "candidate_operations": [],
+      "requires_visual_review": [],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Not applicable"
+    },
+    {
+      "asset_id": "CHAR-001-TRANSPARENT-2D",
+      "motion_class": "character_full_body",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop",
+        "pose_swap"
+      ],
+      "not_supported": [
+        "independent_limb_motion",
+        "skeletal_rig",
+        "lip_sync",
+        "face_overlay"
+      ],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-TURNAROUND-2D",
+      "motion_class": "reference_only",
+      "eligibility": "REFERENCE_ONLY",
+      "candidate_operations": [],
+      "requires_visual_review": [],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Not applicable"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-A",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-B",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-C",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-D",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-E",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-F",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-G",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-H",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-I",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-J",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-K",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-L",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-M",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-N",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-O",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-P",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-Q",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-R",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-S",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-T",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-U",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-V",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-W",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-X",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-Y",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-Z",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ANT",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ANT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEAR",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEAR-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEETLE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEETLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BUTTERFLY",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BUTTERFLY-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CAT",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CAT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CHAMELEON",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CHAMELEON-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CHICKEN",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CHICKEN-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CLOWNFISH",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CLOWNFISH-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-COW",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-COW-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CRAB",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CRAB-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CROCODILE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CROCODILE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DOG",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DOG-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DOLPHIN",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DOLPHIN-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DRAGONFLY",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DRAGONFLY-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DUCK",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DUCK-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-EAGLE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-EAGLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ELEPHANT",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ELEPHANT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FLAMINGO",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FLAMINGO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FLY",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FLY-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FROG",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FROG-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GECKO",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GECKO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GIRAFFE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GIRAFFE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GOAT",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GOAT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GRASSHOPPER",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GRASSHOPPER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-HIPPOPOTAMUS",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-HIPPOPOTAMUS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-JELLYFISH",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-JELLYFISH-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-KOMODO-DRAGON",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-KOMODO-DRAGON-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-LADYBUG",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-LADYBUG-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-LION",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-LION-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-MONKEY",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-MONKEY-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-MOSQUITO",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-MOSQUITO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-OCTOPUS",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-OCTOPUS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-OWL",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-OWL-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PARROT",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PARROT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PEACOCK",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PEACOCK-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PENGUIN",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PENGUIN-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PIGEON",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PIGEON-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-RABBIT",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-RABBIT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-RHINOCEROS",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-RHINOCEROS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SALAMANDER",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SALAMANDER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SEA-STAR",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SEA-STAR-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SEA-TURTLE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SEA-TURTLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SHARK",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SHARK-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SNAKE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SNAKE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SPARROW",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SPARROW-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TIGER",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TIGER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TOAD",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TOAD-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TORTOISE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TORTOISE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-WHALE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-WHALE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ZEBRA",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ZEBRA-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-BLACK",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-BLUE",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-BROWN",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-GRAY",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-GREEN",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-LIGHT-BLUE",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-ORANGE",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-PINK",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-PURPLE",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-RED",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-WHITE",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-COLOR-YELLOW",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-APPLE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-APPLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-BANANA",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-BANANA-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-GRAPES",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-GRAPES-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-MANGO",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-MANGO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-ORANGE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-ORANGE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-PAPAYA",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-PAPAYA-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-PEAR",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-PEAR-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-PINEAPPLE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-PINEAPPLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-STRAWBERRY",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-STRAWBERRY-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-WATERMELON",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-FRUIT-WATERMELON-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-00",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-01",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-02",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-03",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-04",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-05",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-06",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-07",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-08",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-09",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-10",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-11",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-12",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-13",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-14",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-15",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-16",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-17",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-18",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-19",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-NUMBER-20",
+      "motion_class": "educational_symbol",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-APPLE-TREE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-APPLE-TREE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-BAMBOO",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-BAMBOO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-BANANA-PLANT",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-BANANA-PLANT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-CACTUS",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-CACTUS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-COCONUT-TREE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-COCONUT-TREE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-FERN",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-FERN-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-RICE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-RICE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-ROSE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-ROSE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-SUNFLOWER",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-PLANT-SUNFLOWER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-CIRCLE",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-HEXAGON",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-OCTAGON",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-OVAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-PARALLELOGRAM",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-PENTAGON",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-RECTANGLE",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-RHOMBUS",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-SQUARE",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-STAR",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-TRAPEZOID",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-SHAPE-TRIANGLE",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-BROCCOLI",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-BROCCOLI-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CABBAGE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CABBAGE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CARROT",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CARROT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CORN",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CORN-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CUCUMBER",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CUCUMBER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-EGGPLANT",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-EGGPLANT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-ONION",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-ONION-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-POTATO",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-POTATO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-TOMATO",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-TOMATO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-BALL",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-BALL-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-BOOK",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-BOOK-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-CLOCK",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-CLOCK-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-CRAYONS",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-CRAYONS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-GLOBE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-GLOBE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-MAGNIFYING-GLASS",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-MAGNIFYING-GLASS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PAINT-PALETTE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PAINT-PALETTE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PENCIL",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PENCIL-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PUZZLE",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PUZZLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-RULER",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-RULER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-SCHOOL-BAG",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-SCHOOL-BAG-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-TEDDY-BEAR",
+      "motion_class": "object_illustration",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "rotation",
+        "bounce",
+        "float",
+        "pop"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-TEDDY-BEAR-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "eligibility": "FOREGROUND_CANDIDATE",
+      "candidate_operations": [
+        "translate",
+        "uniform_scale",
+        "opacity"
+      ],
+      "requires_visual_review": [
+        "gentle_emphasis"
+      ],
+      "not_supported": [],
+      "runtime_status": "NOT_RUN",
+      "approval_status": "Pending"
+    }
+  ]
+}

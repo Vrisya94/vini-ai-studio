@@ -1,0 +1,89 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 3",
+  "path_base": "repository root",
+  "release_gate": "BLOCKED",
+  "document_id": "VINI-MOT-VALID-003",
+  "status": "PASS",
+  "scope": "Development environment, source ZIP only; not live GitHub or owner runtime",
+  "counts": {
+    "total": 282,
+    "motion_class": {
+      "background": 9,
+      "reference_only": 5,
+      "expression_standalone": 5,
+      "character_full_body": 10,
+      "educational_symbol": 47,
+      "object_illustration": 91,
+      "bilingual_composite": 115
+    },
+    "eligibility": {
+      "BACKGROUND_ONLY": 9,
+      "REFERENCE_ONLY": 5,
+      "FOREGROUND_CANDIDATE": 268
+    },
+    "transparent": 268,
+    "opaque": 14,
+    "virtual_crop_available": 268,
+    "pivot_candidates": 277,
+    "visual_alignment_reviewed": 0,
+    "derivative_files": 0
+  },
+  "package_new_files": 9,
+  "previous_package_files": 22,
+  "overlap": [],
+  "checks": {
+    "source_zip_crc": "PASS",
+    "source_metadata_sha256": "PASS",
+    "all_png_decode_size_mode_bytes_sha256_transparency": "PASS",
+    "unique_visual_audio_ids_and_planned_audio": "PASS",
+    "four_metadata_tables_exact_coverage": "PASS",
+    "alpha_bounds_and_core_computed": "PASS",
+    "anchor_pivot_formula_and_eligibility": "PASS",
+    "six_pilot_scene_refs_and_pause": "PASS",
+    "old_path_collision": "PASS",
+    "verifier_positive": "PASS",
+    "verifier_tamper_negative": "PASS"
+  },
+  "verifier_output": {
+    "status": "PASS",
+    "visual_checked": 282,
+    "audio_planned": 404,
+    "class_counts": {
+      "background": 9,
+      "reference_only": 5,
+      "expression_standalone": 5,
+      "character_full_body": 10,
+      "educational_symbol": 47,
+      "object_illustration": 91,
+      "bilingual_composite": 115
+    },
+    "bounds_checked": 282,
+    "pivot_rows_checked": 282,
+    "eligibility_rows_checked": 282,
+    "pilot_references": "PASS",
+    "derivative_files": 0,
+    "runtime": "NOT_RUN",
+    "release_gate": "BLOCKED"
+  },
+  "negative_test_output": {
+    "status": "FAIL",
+    "error": "Bounds mismatch: BG-INDOOR-CLASSROOM",
+    "release_gate": "BLOCKED"
+  },
+  "not_run": [
+    "manual visual alignment",
+    "pose contact calibration",
+    "animation preview",
+    "MacBook benchmark",
+    "cloud execution",
+    "MP4 render",
+    "live GitHub repository verification"
+  ],
+  "derived_media_count": 0,
+  "notes": [
+    "Anchor and pivot values are geometric proposals. No physical crop, new image or audio produced.",
+    "Reference assets not runtime sprites. Eligibility is not release approval.",
+    "Archive CRC checked after creation; external ZIP checksum not self-referenced."
+  ]
+}

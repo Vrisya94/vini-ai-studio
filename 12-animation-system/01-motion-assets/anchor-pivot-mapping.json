@@ -1,0 +1,7289 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 3",
+  "path_base": "repository root",
+  "release_gate": "BLOCKED",
+  "document_id": "VINI-MOT-PIVOT-001",
+  "coordinate_space": "visible_alpha_bounds",
+  "source_xy_formula": "[left+u*(right-left), top+v*(bottom-top)]",
+  "counts": {
+    "total": 282,
+    "candidates": 277,
+    "reference_not_applicable": 5,
+    "visual_alignment_reviewed": 0
+  },
+  "records": [
+    {
+      "asset_id": "BG-INDOOR-CLASSROOM",
+      "motion_class": "background",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "pivot_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Full rectangular background; reviewed camera framing only."
+    },
+    {
+      "asset_id": "BG-INDOOR-EDUCATIONAL-STUDIO",
+      "motion_class": "background",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "pivot_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Full rectangular background; reviewed camera framing only."
+    },
+    {
+      "asset_id": "BG-INDOOR-PLAYROOM",
+      "motion_class": "background",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "pivot_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Full rectangular background; reviewed camera framing only."
+    },
+    {
+      "asset_id": "BG-MARINE-UNDERWATER",
+      "motion_class": "background",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "pivot_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Full rectangular background; reviewed camera framing only."
+    },
+    {
+      "asset_id": "BG-NATURE-BEACH",
+      "motion_class": "background",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "pivot_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Full rectangular background; reviewed camera framing only."
+    },
+    {
+      "asset_id": "BG-NATURE-FARM",
+      "motion_class": "background",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "pivot_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Full rectangular background; reviewed camera framing only."
+    },
+    {
+      "asset_id": "BG-NATURE-FOREST",
+      "motion_class": "background",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "pivot_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Full rectangular background; reviewed camera framing only."
+    },
+    {
+      "asset_id": "BG-NATURE-GARDEN",
+      "motion_class": "background",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "pivot_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Full rectangular background; reviewed camera framing only."
+    },
+    {
+      "asset_id": "BG-NATURE-RICE-FIELD",
+      "motion_class": "background",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "pivot_source_xy_px": [
+        960.0,
+        540.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Full rectangular background; reviewed camera framing only."
+    },
+    {
+      "asset_id": "CHAR-001-COLOR",
+      "motion_class": "reference_only",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": null,
+      "pivot_uv": null,
+      "anchor_source_xy_px": null,
+      "pivot_source_xy_px": null,
+      "placement_anchor_semantics": null,
+      "pivot_semantics": null,
+      "geometry_status": "NOT_APPLICABLE",
+      "alignment_review": "NOT_APPLICABLE",
+      "note": "Reference sheet or palette, not a runtime sprite."
+    },
+    {
+      "asset_id": "CHAR-001-EXP-001",
+      "motion_class": "expression_standalone",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        200.0,
+        261.5
+      ],
+      "pivot_source_xy_px": [
+        200.0,
+        261.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Independent expression sprite; no face overlay or mouth rig."
+    },
+    {
+      "asset_id": "CHAR-001-EXP-002",
+      "motion_class": "expression_standalone",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        200.5,
+        262.0
+      ],
+      "pivot_source_xy_px": [
+        200.5,
+        262.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Independent expression sprite; no face overlay or mouth rig."
+    },
+    {
+      "asset_id": "CHAR-001-EXP-003",
+      "motion_class": "expression_standalone",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        199.5,
+        262.0
+      ],
+      "pivot_source_xy_px": [
+        199.5,
+        262.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Independent expression sprite; no face overlay or mouth rig."
+    },
+    {
+      "asset_id": "CHAR-001-EXP-004",
+      "motion_class": "expression_standalone",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        206.0,
+        260.5
+      ],
+      "pivot_source_xy_px": [
+        206.0,
+        260.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Independent expression sprite; no face overlay or mouth rig."
+    },
+    {
+      "asset_id": "CHAR-001-EXP-005",
+      "motion_class": "expression_standalone",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        206.0,
+        260.0
+      ],
+      "pivot_source_xy_px": [
+        206.0,
+        260.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Independent expression sprite; no face overlay or mouth rig."
+    },
+    {
+      "asset_id": "CHAR-001-EXPRESSIONS-2D",
+      "motion_class": "reference_only",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": null,
+      "pivot_uv": null,
+      "anchor_source_xy_px": null,
+      "pivot_source_xy_px": null,
+      "placement_anchor_semantics": null,
+      "pivot_semantics": null,
+      "geometry_status": "NOT_APPLICABLE",
+      "alignment_review": "NOT_APPLICABLE",
+      "note": "Reference sheet or palette, not a runtime sprite."
+    },
+    {
+      "asset_id": "CHAR-001-MASTER-2D",
+      "motion_class": "reference_only",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": null,
+      "pivot_uv": null,
+      "anchor_source_xy_px": null,
+      "pivot_source_xy_px": null,
+      "placement_anchor_semantics": null,
+      "pivot_semantics": null,
+      "geometry_status": "NOT_APPLICABLE",
+      "alignment_review": "NOT_APPLICABLE",
+      "note": "Reference sheet or palette, not a runtime sprite."
+    },
+    {
+      "asset_id": "CHAR-001-POSE-001",
+      "motion_class": "character_full_body",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "anchor_source_xy_px": [
+        103.0,
+        348.0
+      ],
+      "pivot_source_xy_px": [
+        103.0,
+        348.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Geometric lower center only; inspect feet or seated contact and pose alignment."
+    },
+    {
+      "asset_id": "CHAR-001-POSE-002",
+      "motion_class": "character_full_body",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "anchor_source_xy_px": [
+        113.0,
+        348.0
+      ],
+      "pivot_source_xy_px": [
+        113.0,
+        348.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Geometric lower center only; inspect feet or seated contact and pose alignment."
+    },
+    {
+      "asset_id": "CHAR-001-POSE-003",
+      "motion_class": "character_full_body",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "anchor_source_xy_px": [
+        91.5,
+        348.0
+      ],
+      "pivot_source_xy_px": [
+        91.5,
+        348.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Geometric lower center only; inspect feet or seated contact and pose alignment."
+    },
+    {
+      "asset_id": "CHAR-001-POSE-004",
+      "motion_class": "character_full_body",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "anchor_source_xy_px": [
+        82.0,
+        341.0
+      ],
+      "pivot_source_xy_px": [
+        82.0,
+        341.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Geometric lower center only; inspect feet or seated contact and pose alignment."
+    },
+    {
+      "asset_id": "CHAR-001-POSE-005",
+      "motion_class": "character_full_body",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "anchor_source_xy_px": [
+        105.5,
+        299.0
+      ],
+      "pivot_source_xy_px": [
+        105.5,
+        299.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Geometric lower center only; inspect feet or seated contact and pose alignment."
+    },
+    {
+      "asset_id": "CHAR-001-POSE-006",
+      "motion_class": "character_full_body",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "anchor_source_xy_px": [
+        101.0,
+        341.0
+      ],
+      "pivot_source_xy_px": [
+        101.0,
+        341.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Geometric lower center only; inspect feet or seated contact and pose alignment."
+    },
+    {
+      "asset_id": "CHAR-001-POSE-007",
+      "motion_class": "character_full_body",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "anchor_source_xy_px": [
+        121.5,
+        306.0
+      ],
+      "pivot_source_xy_px": [
+        121.5,
+        306.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Geometric lower center only; inspect feet or seated contact and pose alignment."
+    },
+    {
+      "asset_id": "CHAR-001-POSE-008",
+      "motion_class": "character_full_body",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "anchor_source_xy_px": [
+        82.0,
+        349.0
+      ],
+      "pivot_source_xy_px": [
+        82.0,
+        349.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Geometric lower center only; inspect feet or seated contact and pose alignment."
+    },
+    {
+      "asset_id": "CHAR-001-POSE-009",
+      "motion_class": "character_full_body",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "anchor_source_xy_px": [
+        155.0,
+        352.0
+      ],
+      "pivot_source_xy_px": [
+        155.0,
+        352.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Geometric lower center only; inspect feet or seated contact and pose alignment."
+    },
+    {
+      "asset_id": "CHAR-001-POSES-2D",
+      "motion_class": "reference_only",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": null,
+      "pivot_uv": null,
+      "anchor_source_xy_px": null,
+      "pivot_source_xy_px": null,
+      "placement_anchor_semantics": null,
+      "pivot_semantics": null,
+      "geometry_status": "NOT_APPLICABLE",
+      "alignment_review": "NOT_APPLICABLE",
+      "note": "Reference sheet or palette, not a runtime sprite."
+    },
+    {
+      "asset_id": "CHAR-001-TRANSPARENT-2D",
+      "motion_class": "character_full_body",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "anchor_source_xy_px": [
+        530.5,
+        1418.0
+      ],
+      "pivot_source_xy_px": [
+        530.5,
+        1418.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Geometric lower center only; inspect feet or seated contact and pose alignment."
+    },
+    {
+      "asset_id": "CHAR-001-TURNAROUND-2D",
+      "motion_class": "reference_only",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": null,
+      "pivot_uv": null,
+      "anchor_source_xy_px": null,
+      "pivot_source_xy_px": null,
+      "placement_anchor_semantics": null,
+      "pivot_semantics": null,
+      "geometry_status": "NOT_APPLICABLE",
+      "alignment_review": "NOT_APPLICABLE",
+      "note": "Reference sheet or palette, not a runtime sprite."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-A",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        567.0,
+        367.0
+      ],
+      "pivot_source_xy_px": [
+        567.0,
+        367.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-B",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        607.5,
+        355.0
+      ],
+      "pivot_source_xy_px": [
+        607.5,
+        355.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-C",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        590.5,
+        364.5
+      ],
+      "pivot_source_xy_px": [
+        590.5,
+        364.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-D",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        588.0,
+        355.0
+      ],
+      "pivot_source_xy_px": [
+        588.0,
+        355.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-E",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        617.0,
+        367.5
+      ],
+      "pivot_source_xy_px": [
+        617.0,
+        367.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-F",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        351.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        351.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-G",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        590.5,
+        429.5
+      ],
+      "pivot_source_xy_px": [
+        590.5,
+        429.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-H",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        589.0,
+        352.5
+      ],
+      "pivot_source_xy_px": [
+        589.0,
+        352.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-I",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        601.5,
+        352.5
+      ],
+      "pivot_source_xy_px": [
+        601.5,
+        352.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-J",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        574.5,
+        420.0
+      ],
+      "pivot_source_xy_px": [
+        574.5,
+        420.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-K",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        619.0,
+        352.5
+      ],
+      "pivot_source_xy_px": [
+        619.0,
+        352.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-L",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        567.0,
+        352.5
+      ],
+      "pivot_source_xy_px": [
+        567.0,
+        352.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-M",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        610.0,
+        365.0
+      ],
+      "pivot_source_xy_px": [
+        610.0,
+        365.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-N",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        582.0,
+        365.0
+      ],
+      "pivot_source_xy_px": [
+        582.0,
+        365.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-O",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        578.5,
+        364.5
+      ],
+      "pivot_source_xy_px": [
+        578.5,
+        364.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-P",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        613.5,
+        432.5
+      ],
+      "pivot_source_xy_px": [
+        613.5,
+        432.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-Q",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        571.5,
+        429.5
+      ],
+      "pivot_source_xy_px": [
+        571.5,
+        429.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-R",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        590.5,
+        365.0
+      ],
+      "pivot_source_xy_px": [
+        590.5,
+        365.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-S",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        595.0,
+        364.5
+      ],
+      "pivot_source_xy_px": [
+        595.0,
+        364.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-T",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        576.5,
+        367.5
+      ],
+      "pivot_source_xy_px": [
+        576.5,
+        367.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-U",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        588.0,
+        367.5
+      ],
+      "pivot_source_xy_px": [
+        588.0,
+        367.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-V",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        588.5,
+        365.0
+      ],
+      "pivot_source_xy_px": [
+        588.5,
+        365.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-W",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        581.5,
+        365.0
+      ],
+      "pivot_source_xy_px": [
+        581.5,
+        365.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-X",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        586.0,
+        365.0
+      ],
+      "pivot_source_xy_px": [
+        586.0,
+        365.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-Y",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        592.0,
+        432.5
+      ],
+      "pivot_source_xy_px": [
+        592.0,
+        432.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ALPHABET-Z",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        586.0,
+        365.0
+      ],
+      "pivot_source_xy_px": [
+        586.0,
+        365.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ANT",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ANT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEAR",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEAR-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        370.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        370.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEETLE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BEETLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BUTTERFLY",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-BUTTERFLY-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CAT",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CAT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        373.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        373.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CHAMELEON",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CHAMELEON-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CHICKEN",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CHICKEN-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        374.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        374.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CLOWNFISH",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CLOWNFISH-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        375.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        375.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-COW",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-COW-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        373.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        373.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CRAB",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CRAB-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        383.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        383.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CROCODILE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-CROCODILE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        411.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        411.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DOG",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DOG-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        378.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        378.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DOLPHIN",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DOLPHIN-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DRAGONFLY",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DRAGONFLY-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DUCK",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-DUCK-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-EAGLE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-EAGLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ELEPHANT",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ELEPHANT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        376.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        376.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FLAMINGO",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FLAMINGO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FLY",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FLY-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FROG",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-FROG-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GECKO",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GECKO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        429.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        429.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GIRAFFE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GIRAFFE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        370.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        370.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GOAT",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GOAT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        373.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        373.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GRASSHOPPER",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-GRASSHOPPER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-HIPPOPOTAMUS",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-HIPPOPOTAMUS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        376.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        376.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-JELLYFISH",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-JELLYFISH-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        375.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        375.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-KOMODO-DRAGON",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-KOMODO-DRAGON-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        434.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        434.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-LADYBUG",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-LADYBUG-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-LION",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-LION-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        370.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        370.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-MONKEY",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-MONKEY-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        376.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        376.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-MOSQUITO",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-MOSQUITO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-OCTOPUS",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-OCTOPUS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        375.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        375.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-OWL",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-OWL-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PARROT",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PARROT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PEACOCK",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PEACOCK-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PENGUIN",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PENGUIN-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PIGEON",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-PIGEON-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-RABBIT",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-RABBIT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        374.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        374.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-RHINOCEROS",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-RHINOCEROS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        370.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        370.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SALAMANDER",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SALAMANDER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        430.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        430.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SEA-STAR",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SEA-STAR-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        370.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        370.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SEA-TURTLE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SEA-TURTLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        372.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        372.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SHARK",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SHARK-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        384.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        384.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SNAKE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SNAKE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SPARROW",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-SPARROW-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        384.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        384.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TIGER",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TIGER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        376.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        376.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TOAD",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TOAD-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TORTOISE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-TORTOISE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-WHALE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-WHALE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ZEBRA",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-ANIMAL-ZEBRA-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        370.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        370.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-BLACK",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-BLUE",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-BROWN",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-GRAY",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        397.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        397.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-GREEN",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-LIGHT-BLUE",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.5,
+        397.5
+      ],
+      "pivot_source_xy_px": [
+        600.5,
+        397.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-ORANGE",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        397.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        397.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-PINK",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        601.0,
+        390.5
+      ],
+      "pivot_source_xy_px": [
+        601.0,
+        390.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-PURPLE",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        397.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        397.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-RED",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-WHITE",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-COLOR-YELLOW",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-FRUIT-APPLE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        601.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        601.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-FRUIT-APPLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        385.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        385.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-FRUIT-BANANA",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        601.0,
+        400.5
+      ],
+      "pivot_source_xy_px": [
+        601.0,
+        400.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-FRUIT-BANANA-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        379.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        379.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-FRUIT-GRAPES",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        402.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        402.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-FRUIT-GRAPES-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        385.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        385.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-FRUIT-MANGO",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-FRUIT-MANGO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        383.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        383.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-FRUIT-ORANGE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.5,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.5,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-FRUIT-ORANGE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.5,
+        385.5
+      ],
+      "pivot_source_xy_px": [
+        600.5,
+        385.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-FRUIT-PAPAYA",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-FRUIT-PAPAYA-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        383.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        383.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-FRUIT-PEAR",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-FRUIT-PEAR-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        376.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        376.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-FRUIT-PINEAPPLE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-FRUIT-PINEAPPLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        384.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        384.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-FRUIT-STRAWBERRY",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-FRUIT-STRAWBERRY-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        384.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        384.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-FRUIT-WATERMELON",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        601.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        601.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-FRUIT-WATERMELON-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.5,
+        379.0
+      ],
+      "pivot_source_xy_px": [
+        600.5,
+        379.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-00",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        654.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        654.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-01",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        658.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        658.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-02",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        655.0,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        655.0,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-03",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        655.0,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        655.0,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-04",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        651.0,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        651.0,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-05",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        656.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        656.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-06",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        654.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        654.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-07",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        653.0,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        653.0,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-08",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        654.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        654.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-09",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        654.0,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        654.0,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-10",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-11",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-12",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-13",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-14",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-15",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-16",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-17",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-18",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-19",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        608.5,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-NUMBER-20",
+      "motion_class": "educational_symbol",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        605.0,
+        401.0
+      ],
+      "pivot_source_xy_px": [
+        605.0,
+        401.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole symbol; preserve orientation and legibility."
+    },
+    {
+      "asset_id": "GFX-PLANT-APPLE-TREE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-PLANT-APPLE-TREE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        385.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        385.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-PLANT-BAMBOO",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-PLANT-BAMBOO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        380.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        380.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-PLANT-BANANA-PLANT",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-PLANT-BANANA-PLANT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        380.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        380.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-PLANT-CACTUS",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-PLANT-CACTUS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        380.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        380.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-PLANT-COCONUT-TREE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-PLANT-COCONUT-TREE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        380.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        380.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-PLANT-FERN",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-PLANT-FERN-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        380.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        380.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-PLANT-RICE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-PLANT-RICE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        380.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        380.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-PLANT-ROSE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-PLANT-ROSE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        380.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        380.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-PLANT-SUNFLOWER",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-PLANT-SUNFLOWER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        380.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        380.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-CIRCLE",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        390.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-HEXAGON",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        598.5,
+        397.0
+      ],
+      "pivot_source_xy_px": [
+        598.5,
+        397.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-OCTAGON",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        598.5,
+        397.0
+      ],
+      "pivot_source_xy_px": [
+        598.5,
+        397.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-OVAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        414.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        414.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-PARALLELOGRAM",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        596.0,
+        418.0
+      ],
+      "pivot_source_xy_px": [
+        596.0,
+        418.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-PENTAGON",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        395.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        395.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-RECTANGLE",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        603.0,
+        425.5
+      ],
+      "pivot_source_xy_px": [
+        603.0,
+        425.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-RHOMBUS",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        603.0,
+        389.0
+      ],
+      "pivot_source_xy_px": [
+        603.0,
+        389.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-SQUARE",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        403.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        403.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-STAR",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        387.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        387.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-TRAPEZOID",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        421.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        421.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-SHAPE-TRIANGLE",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        398.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        398.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-BROCCOLI",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-BROCCOLI-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        379.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        379.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CABBAGE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CABBAGE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        385.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        385.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CARROT",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CARROT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        377.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        377.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CORN",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CORN-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        377.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        377.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CUCUMBER",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-CUCUMBER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        379.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        379.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-EGGPLANT",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-EGGPLANT-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        385.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        385.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-ONION",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-ONION-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        604.0,
+        378.0
+      ],
+      "pivot_source_xy_px": [
+        604.0,
+        378.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-POTATO",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-POTATO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        377.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        377.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-TOMATO",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "GFX-VEGETABLE-TOMATO-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        377.5
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        377.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-BALL",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-BALL-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        388.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        388.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-BOOK",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-BOOK-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        388.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        388.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-CLOCK",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-CLOCK-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        388.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        388.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-CRAYONS",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-CRAYONS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        393.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        393.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-GLOBE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-GLOBE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        388.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        388.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-MAGNIFYING-GLASS",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-MAGNIFYING-GLASS-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        601.5,
+        393.0
+      ],
+      "pivot_source_xy_px": [
+        601.5,
+        393.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PAINT-PALETTE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PAINT-PALETTE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        388.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        388.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PENCIL",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        399.5
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PENCIL-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        388.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        388.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PUZZLE",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-PUZZLE-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        388.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        388.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-RULER",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-RULER-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        391.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        391.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-SCHOOL-BAG",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        599.5,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-SCHOOL-BAG-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        393.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        393.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-TEDDY-BEAR",
+      "motion_class": "object_illustration",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "pivot_source_xy_px": [
+        600.0,
+        400.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Whole illustration; no articulated parts."
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-TEDDY-BEAR-BILINGUAL",
+      "motion_class": "bilingual_composite",
+      "coordinate_space": "visible_alpha_bounds",
+      "anchor_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "anchor_source_xy_px": [
+        602.5,
+        393.0
+      ],
+      "pivot_source_xy_px": [
+        602.5,
+        393.0
+      ],
+      "placement_anchor_semantics": "target position in fitted slot",
+      "pivot_semantics": "transform origin within fitted sprite",
+      "geometry_status": "COMPUTED",
+      "alignment_review": "NOT_RUN",
+      "note": "Image and embedded labels move together; preserve legibility."
+    }
+  ]
+}
