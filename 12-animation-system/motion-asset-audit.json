@@ -1,0 +1,5221 @@
+{
+  "document_id": "VINI-MOT-AUDIT-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 STEP 1",
+  "source_archive": "vini-ai-studio-education-v3.zip",
+  "archive_sha256": "675b98906a02bff17e26bb5a57bc7116c3d8bcb88430166d885ebd2d45ae8823",
+  "visual_index_sha256": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+  "audio_index_sha256": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+  "pilot_plan_sha256": "5176d140754cfae5ba204ef1d98ee1f6990dd8b738fbe750bbba75065a340c24",
+  "checks": {
+    "zip_crc": "PASS",
+    "png_hash_dimensions_decode": "PASS",
+    "unique_audio_ids": "PASS",
+    "pilot_visual_ids": "PASS",
+    "macbook_runtime": "NOT_RUN",
+    "live_repository": "NOT_RUN",
+    "audio_production": "NOT_RUN"
+  },
+  "counts": {
+    "visual": 282,
+    "audio_planned": 404,
+    "audio_actual": 0,
+    "poses": 9,
+    "expressions": 5,
+    "backgrounds": 9,
+    "graphics": 229,
+    "props": 24
+  },
+  "limitations": [
+    "Full-body PNG poses are not skeletal rigs. Expression images are standalone; do not assume face-only overlays or mouth shapes. Reference sheets and palette are not runtime sprites. Pose scaling must be visually reviewed. Alpha bounds are not approved pivots."
+  ],
+  "pilot": {
+    "test_id": "TEST-006",
+    "duration_seconds": 45,
+    "scenes": [
+      {
+        "scene_id": "SCENE-001",
+        "title": "Pembukaan",
+        "scene_start_seconds": 0,
+        "scene_end_seconds": 5,
+        "audio_id": "AUD-NAR-002-SC01-ID",
+        "voice_id": "VOICE-001",
+        "language": "id-ID",
+        "transcript": "Halo, teman-teman! Ayo membaca bersama Kaysan.",
+        "related_visual_assets": [
+          "BG-INDOOR-CLASSROOM",
+          "CHAR-001-POSE-001",
+          "PROP-EDUCATIONAL-BOOK"
+        ],
+        "audio_cue": "Narasi 0.4–4.6 dtk; nada pembuka pendek 0–0.4.",
+        "narration_start_seconds": 0.4,
+        "narration_end_seconds": 4.6,
+        "planned_max_duration_seconds": 4.2,
+        "response_pause": null,
+        "planned_master_filename": "nar-002-sc01-id-v1.wav",
+        "actual_duration_seconds": null,
+        "actual_end_seconds": null,
+        "rights_reference": null,
+        "license_status": "Pending",
+        "status": "Planned",
+        "files": []
+      },
+      {
+        "scene_id": "SCENE-002",
+        "title": "Mengenal Buku",
+        "scene_start_seconds": 5,
+        "scene_end_seconds": 12,
+        "audio_id": "AUD-NAR-002-SC02-ID",
+        "voice_id": "VOICE-001",
+        "language": "id-ID",
+        "transcript": "Ini buku. Di dalam buku ada gambar, huruf, dan cerita.",
+        "related_visual_assets": [
+          "BG-INDOOR-CLASSROOM",
+          "CHAR-001-POSE-009",
+          "PROP-EDUCATIONAL-BOOK"
+        ],
+        "audio_cue": "Narasi 5.4–11.5 dtk; bunyi halaman ringan di awal.",
+        "narration_start_seconds": 5.4,
+        "narration_end_seconds": 11.5,
+        "planned_max_duration_seconds": 6.1,
+        "response_pause": null,
+        "planned_master_filename": "nar-002-sc02-id-v1.wav",
+        "actual_duration_seconds": null,
+        "actual_end_seconds": null,
+        "rights_reference": null,
+        "license_status": "Pending",
+        "status": "Planned",
+        "files": []
+      },
+      {
+        "scene_id": "SCENE-003",
+        "title": "Ayo Membaca",
+        "scene_start_seconds": 12,
+        "scene_end_seconds": 22,
+        "audio_id": "AUD-NAR-002-SC03-ID",
+        "voice_id": "VOICE-001",
+        "language": "id-ID",
+        "transcript": "Kita buka buku pelan-pelan. Lihat gambarnya, dengarkan ceritanya, lalu sebutkan kata bersama.",
+        "related_visual_assets": [
+          "BG-INDOOR-PLAYROOM",
+          "CHAR-001-POSE-003",
+          "PROP-EDUCATIONAL-BOOK"
+        ],
+        "audio_cue": "Narasi 12.5–20.5 dtk; jeda 1.5 dtk untuk melihat gambar.",
+        "narration_start_seconds": 12.5,
+        "narration_end_seconds": 20.5,
+        "planned_max_duration_seconds": 8.0,
+        "response_pause": null,
+        "planned_master_filename": "nar-002-sc03-id-v1.wav",
+        "actual_duration_seconds": null,
+        "actual_end_seconds": null,
+        "rights_reference": null,
+        "license_status": "Pending",
+        "status": "Planned",
+        "files": []
+      },
+      {
+        "scene_id": "SCENE-004",
+        "title": "Mengenal Huruf A",
+        "scene_start_seconds": 22,
+        "scene_end_seconds": 32,
+        "audio_id": "AUD-NAR-002-SC04-ID",
+        "voice_id": "VOICE-001",
+        "language": "id-ID",
+        "transcript": "Ini huruf A besar dan a kecil. Apel dimulai dengan huruf A. Ayo ucapkan, A, apel!",
+        "related_visual_assets": [
+          "BG-INDOOR-EDUCATIONAL-STUDIO",
+          "CHAR-001-POSE-002",
+          "GFX-ALPHABET-A",
+          "GFX-FRUIT-APPLE"
+        ],
+        "audio_cue": "Narasi 22.4–30.5 dtk; jeda pengulangan hingga 32.",
+        "narration_start_seconds": 22.4,
+        "narration_end_seconds": 30.5,
+        "planned_max_duration_seconds": 8.1,
+        "response_pause": null,
+        "planned_master_filename": "nar-002-sc04-id-v1.wav",
+        "actual_duration_seconds": null,
+        "actual_end_seconds": null,
+        "rights_reference": null,
+        "license_status": "Pending",
+        "status": "Planned",
+        "files": []
+      },
+      {
+        "scene_id": "SCENE-005",
+        "title": "Pertanyaan Interaktif",
+        "scene_start_seconds": 32,
+        "scene_end_seconds": 40,
+        "audio_id": "AUD-NAR-002-SC05-ID",
+        "voice_id": "VOICE-001",
+        "language": "id-ID",
+        "transcript": "Apel dimulai dengan huruf apa?",
+        "related_visual_assets": [
+          "BG-INDOOR-EDUCATIONAL-STUDIO",
+          "CHAR-001-POSE-008",
+          "GFX-FRUIT-APPLE"
+        ],
+        "audio_cue": "Narasi 32.3–35 dtk; jeda menjawab 35–40 dtk.",
+        "narration_start_seconds": 32.3,
+        "narration_end_seconds": 35,
+        "planned_max_duration_seconds": 2.7,
+        "response_pause": {
+          "start_seconds": 35,
+          "end_seconds": 40
+        },
+        "planned_master_filename": "nar-002-sc05-id-v1.wav",
+        "actual_duration_seconds": null,
+        "actual_end_seconds": null,
+        "rights_reference": null,
+        "license_status": "Pending",
+        "status": "Planned",
+        "files": []
+      },
+      {
+        "scene_id": "SCENE-006",
+        "title": "Penutup",
+        "scene_start_seconds": 40,
+        "scene_end_seconds": 45,
+        "audio_id": "AUD-NAR-002-SC06-ID",
+        "voice_id": "VOICE-001",
+        "language": "id-ID",
+        "transcript": "Huruf A! Hebat! Ayo membaca lagi besok.",
+        "related_visual_assets": [
+          "BG-INDOOR-EDUCATIONAL-STUDIO",
+          "CHAR-001-POSE-007",
+          "GFX-ALPHABET-A"
+        ],
+        "audio_cue": "Narasi 40.2–44.5 dtk; nada penutup lembut.",
+        "narration_start_seconds": 40.2,
+        "narration_end_seconds": 44.5,
+        "planned_max_duration_seconds": 4.3,
+        "response_pause": null,
+        "planned_master_filename": "nar-002-sc06-id-v1.wav",
+        "actual_duration_seconds": null,
+        "actual_end_seconds": null,
+        "rights_reference": null,
+        "license_status": "Pending",
+        "status": "Planned",
+        "files": []
+      }
+    ],
+    "protected_pauses": [
+      {
+        "start_seconds": 35,
+        "end_seconds": 40,
+        "policy": "No speech, cues, music or ambience in pilot; preserve full five seconds."
+      }
+    ],
+    "audio_mode": "plan_only",
+    "release_gate": "BLOCKED"
+  },
+  "assets": [
+    {
+      "id": "BG-INDOOR-CLASSROOM",
+      "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+      "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+      "hash_matches": true,
+      "width": 1920,
+      "height": 1080,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "background",
+      "category": "background",
+      "alpha_bounds": null
+    },
+    {
+      "id": "BG-INDOOR-EDUCATIONAL-STUDIO",
+      "repository_path": "03-backgrounds/environments/bg-indoor-educational-studio-v1.png",
+      "sha256": "bcbd6860361de2a58f6d5608cadce129eabee71aca3642d61aad283534035005",
+      "hash_matches": true,
+      "width": 1920,
+      "height": 1080,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "background",
+      "category": "background",
+      "alpha_bounds": null
+    },
+    {
+      "id": "BG-INDOOR-PLAYROOM",
+      "repository_path": "03-backgrounds/environments/bg-indoor-playroom-v1.png",
+      "sha256": "05b28298e8452edb9cabf856bc43c12dc77428eaa38b6549f2f4a241a05b536d",
+      "hash_matches": true,
+      "width": 1920,
+      "height": 1080,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "background",
+      "category": "background",
+      "alpha_bounds": null
+    },
+    {
+      "id": "BG-MARINE-UNDERWATER",
+      "repository_path": "03-backgrounds/environments/bg-marine-underwater-v1.png",
+      "sha256": "a56fe10869be4dc37a49f850f3b36b3df5022250579d3e1c66fd23e3d6ca4b23",
+      "hash_matches": true,
+      "width": 1920,
+      "height": 1080,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "background",
+      "category": "background",
+      "alpha_bounds": null
+    },
+    {
+      "id": "BG-NATURE-BEACH",
+      "repository_path": "03-backgrounds/environments/bg-nature-beach-v1.png",
+      "sha256": "927de950e574a004655da580c05b69712bf9fddec2b939bf0da5bebe5b0f9370",
+      "hash_matches": true,
+      "width": 1920,
+      "height": 1080,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "background",
+      "category": "background",
+      "alpha_bounds": null
+    },
+    {
+      "id": "BG-NATURE-FARM",
+      "repository_path": "03-backgrounds/environments/bg-nature-farm-v1.png",
+      "sha256": "ed1045c8588217c9ba34b58ec76beb127f4ab87320544494675958431edb6635",
+      "hash_matches": true,
+      "width": 1920,
+      "height": 1080,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "background",
+      "category": "background",
+      "alpha_bounds": null
+    },
+    {
+      "id": "BG-NATURE-FOREST",
+      "repository_path": "03-backgrounds/environments/bg-nature-forest-v1.png",
+      "sha256": "c2a370c31c9904173f9c5fba86f67f4e363bf9bd0971d9acfd75f9389e4b8253",
+      "hash_matches": true,
+      "width": 1920,
+      "height": 1080,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "background",
+      "category": "background",
+      "alpha_bounds": null
+    },
+    {
+      "id": "BG-NATURE-GARDEN",
+      "repository_path": "03-backgrounds/environments/bg-nature-garden-v1.png",
+      "sha256": "b53ce142b26f08e71c47c2de60a5c3ba89b6b67e6d583e721aeb002c8d3d55a1",
+      "hash_matches": true,
+      "width": 1920,
+      "height": 1080,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "background",
+      "category": "background",
+      "alpha_bounds": null
+    },
+    {
+      "id": "BG-NATURE-RICE-FIELD",
+      "repository_path": "03-backgrounds/environments/bg-nature-rice-field-v1.png",
+      "sha256": "ee669fb63247a0d59f21113cefa5c0a169264f845b4f04dfea3f8bd74b229eed",
+      "hash_matches": true,
+      "width": 1920,
+      "height": 1080,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "background",
+      "category": "background",
+      "alpha_bounds": null
+    },
+    {
+      "id": "CHAR-001-COLOR",
+      "repository_path": "01-characters/CHAR-001/2D/color-palette.png",
+      "sha256": "f8d7402dc3d44b0a6ba64c4be5cf92ed7ce3e92b099311e94001ca100911b15d",
+      "hash_matches": true,
+      "width": 1800,
+      "height": 1170,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "palette",
+      "category": "character",
+      "alpha_bounds": null
+    },
+    {
+      "id": "CHAR-001-EXP-001",
+      "repository_path": "01-characters/CHAR-001/2D/expressions/expression-happy.png",
+      "sha256": "3b986b14902e6c7085873ef140d68a6f82e80009c8d4caba81332e84758c1500",
+      "hash_matches": true,
+      "width": 400,
+      "height": 522,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "expression",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        8,
+        392,
+        515
+      ]
+    },
+    {
+      "id": "CHAR-001-EXP-002",
+      "repository_path": "01-characters/CHAR-001/2D/expressions/expression-surprised.png",
+      "sha256": "c50fbccd0af9577e48d7048eb3e45c8874e1d0c1bdae51f60ba6596f1e622b3e",
+      "hash_matches": true,
+      "width": 401,
+      "height": 523,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "expression",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        8,
+        393,
+        516
+      ]
+    },
+    {
+      "id": "CHAR-001-EXP-003",
+      "repository_path": "01-characters/CHAR-001/2D/expressions/expression-sad.png",
+      "sha256": "fc67f0379ba89479e4d42640a803f6c6c2a456b5f4873433d5ea69dd53f256e5",
+      "hash_matches": true,
+      "width": 399,
+      "height": 523,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "expression",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        8,
+        391,
+        516
+      ]
+    },
+    {
+      "id": "CHAR-001-EXP-004",
+      "repository_path": "01-characters/CHAR-001/2D/expressions/expression-laughing.png",
+      "sha256": "4787095eba6b0cd4859268c529392098e43bde468b24ae74b38e0906563cd159",
+      "hash_matches": true,
+      "width": 412,
+      "height": 521,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "expression",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        8,
+        404,
+        513
+      ]
+    },
+    {
+      "id": "CHAR-001-EXP-005",
+      "repository_path": "01-characters/CHAR-001/2D/expressions/expression-confused.png",
+      "sha256": "f75fb1cf4a1beae95f561e0a031d0948f6caf22fab3915d148e1ed1710281bfe",
+      "hash_matches": true,
+      "width": 412,
+      "height": 520,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "expression",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        8,
+        404,
+        512
+      ]
+    },
+    {
+      "id": "CHAR-001-EXPRESSIONS-2D",
+      "repository_path": "01-characters/CHAR-001/2D/expressions.png",
+      "sha256": "ad4684f5cd6caa6afb0e1696de8e9d450a01719a0ceff7876ab3753d625eba7e",
+      "hash_matches": true,
+      "width": 1448,
+      "height": 1086,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "reference",
+      "category": "character",
+      "alpha_bounds": null
+    },
+    {
+      "id": "CHAR-001-MASTER-2D",
+      "repository_path": "01-characters/CHAR-001/2D/master-2d.png",
+      "sha256": "fb698e37ba40e32a2538ea3597ba7dd85e29c9aadacd2b9a338c1b6a2752d5ac",
+      "hash_matches": true,
+      "width": 1086,
+      "height": 1448,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "reference",
+      "category": "character",
+      "alpha_bounds": null
+    },
+    {
+      "id": "CHAR-001-POSE-001",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-waving.png",
+      "sha256": "8e7fed4ec32d01efad41fd5a46575971fb36437eac2449291492164173c556a0",
+      "hash_matches": true,
+      "width": 206,
+      "height": 354,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "pose",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        8,
+        198,
+        348
+      ]
+    },
+    {
+      "id": "CHAR-001-POSE-002",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-pointing.png",
+      "sha256": "d8ef9259e89d2514eb9345657d0390b35500cad94ee5417bb52689f7cc7c4b92",
+      "hash_matches": true,
+      "width": 226,
+      "height": 354,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "pose",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        8,
+        218,
+        348
+      ]
+    },
+    {
+      "id": "CHAR-001-POSE-003",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-reading.png",
+      "sha256": "c207723db27e6b0f1230a03dc185e295cdd1dd36094abdc467b1f7b31770bcd0",
+      "hash_matches": true,
+      "width": 183,
+      "height": 354,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "pose",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        8,
+        175,
+        348
+      ]
+    },
+    {
+      "id": "CHAR-001-POSE-004",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-writing.png",
+      "sha256": "8505ac961678fd877d30f32cfe444329bf8d39585fb3f38d0cd0f6c955fccb6c",
+      "hash_matches": true,
+      "width": 164,
+      "height": 346,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "pose",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        5,
+        156,
+        341
+      ]
+    },
+    {
+      "id": "CHAR-001-POSE-005",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-sitting.png",
+      "sha256": "eecd2899dd7ca69adefd3b077191e9bdaf09d207e5fae2376a46cfba0d6f5c61",
+      "hash_matches": true,
+      "width": 211,
+      "height": 307,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "pose",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        8,
+        203,
+        299
+      ]
+    },
+    {
+      "id": "CHAR-001-POSE-006",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-walking.png",
+      "sha256": "366e399440a04f00f9f4ccc61fbc77a16cd7c9bf2dae5723aa8b7ca7e5c65314",
+      "hash_matches": true,
+      "width": 202,
+      "height": 349,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "pose",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        6,
+        194,
+        341
+      ]
+    },
+    {
+      "id": "CHAR-001-POSE-007",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-celebrating.png",
+      "sha256": "daf36420fc00fae89192862c7a23db1b26aa0e625202bbe0b5d9150e7a4b04d2",
+      "hash_matches": true,
+      "width": 243,
+      "height": 314,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "pose",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        4,
+        235,
+        306
+      ]
+    },
+    {
+      "id": "CHAR-001-POSE-008",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-thinking.png",
+      "sha256": "cd1346b3437013e57377c7c0b84c0352085985184a4fc31d11329fd0d13a2638",
+      "hash_matches": true,
+      "width": 164,
+      "height": 357,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "pose",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        8,
+        156,
+        349
+      ]
+    },
+    {
+      "id": "CHAR-001-POSE-009",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+      "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+      "hash_matches": true,
+      "width": 310,
+      "height": 360,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "pose",
+      "category": "character",
+      "alpha_bounds": [
+        8,
+        7,
+        302,
+        352
+      ]
+    },
+    {
+      "id": "CHAR-001-POSES-2D",
+      "repository_path": "01-characters/CHAR-001/2D/poses.png",
+      "sha256": "5a7799af5006b1c6f791509d9f0c464503be4223adff838afd8c8cd77a204e50",
+      "hash_matches": true,
+      "width": 1448,
+      "height": 1086,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "reference",
+      "category": "character",
+      "alpha_bounds": null
+    },
+    {
+      "id": "CHAR-001-TRANSPARENT-2D",
+      "repository_path": "01-characters/CHAR-001/2D/master-2d-transparent.png",
+      "sha256": "2f4b474f3a07a387326a675be3c797fc376350b48b7907f48c04e17e888e28e8",
+      "hash_matches": true,
+      "width": 1086,
+      "height": 1448,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "character",
+      "alpha_bounds": [
+        235,
+        15,
+        826,
+        1418
+      ]
+    },
+    {
+      "id": "CHAR-001-TURNAROUND-2D",
+      "repository_path": "01-characters/CHAR-001/2D/turnaround-front-side-back.png",
+      "sha256": "1db8e83d9b35d105b8289cc75ec0530c784d08a30228a70b28e1d73d79dc50e8",
+      "hash_matches": true,
+      "width": 1448,
+      "height": 1086,
+      "dimensions_match": true,
+      "mode": "RGB",
+      "variant": "reference",
+      "category": "character",
+      "alpha_bounds": null
+    },
+    {
+      "id": "GFX-ALPHABET-A",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-a-v1.png",
+      "sha256": "a5e70df51172c76c8c7a96d131ff0132d74e6e26cd3a565fdee69715d65c84a3",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        116,
+        164,
+        1018,
+        570
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-B",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-b-v1.png",
+      "sha256": "cc7b586a44b9a0c20146aab81360c4da85b0f8e84bf73778ea6d26170cd79deb",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        172,
+        140,
+        1043,
+        570
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-C",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-c-v1.png",
+      "sha256": "9ff7e61910ac05928fa3f2baa69eb691f56b594d245c6d56e08c9c0fc35287c7",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        164,
+        159,
+        1017,
+        570
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-D",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-d-v1.png",
+      "sha256": "a6f26151de367ba5b1d5883f67798c11e9aa7b396657e89b633a6533fdd30154",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        152,
+        140,
+        1024,
+        570
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-E",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-e-v1.png",
+      "sha256": "a0aa384df7abcb538878020757eb55280a92e9aa46f904b89aebaf4e98b134d1",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        203,
+        165,
+        1031,
+        570
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-F",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-f-v1.png",
+      "sha256": "a6aa263d9ea509dfc359b9682b7eb53927744fe403079b9541882b9839a3c344",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        206,
+        137,
+        1011,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-G",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-g-v1.png",
+      "sha256": "734ca4ffa9356f5270859de52a5ee0befb5b93cdfa7f7f334b56c9c454cdf72f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        139,
+        159,
+        1042,
+        700
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-H",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-h-v1.png",
+      "sha256": "5760f92da17bb587bbe2397d6fa7a3321fd475d2c0eac208dd400a47f64c590e",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        146,
+        140,
+        1032,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-I",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-i-v1.png",
+      "sha256": "270d14a65c1530552c450ff589018a9f8f7afc90fcb2684aa4514328bf901694",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        268,
+        140,
+        935,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-J",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-j-v1.png",
+      "sha256": "2ca0c0fe7afdddab1105076f6ff02377786ad3a195c35de5957b194f11a4ecf3",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        196,
+        140,
+        953,
+        700
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-K",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-k-v1.png",
+      "sha256": "b22356889cc98deade77cdcbbdcd45274f487de06bf36a80f109c02c6acad98d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        174,
+        140,
+        1064,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-L",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-l-v1.png",
+      "sha256": "69f65d09377892d739c2f1ce583bfb85db9e546df814af7d8379d44040e649a0",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        202,
+        140,
+        932,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-M",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-m-v1.png",
+      "sha256": "e2ae196eac0a788ec9d40c54b70ebaa47382a17fffc642d9a5e2839749ed2e97",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        96,
+        165,
+        1124,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-N",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-n-v1.png",
+      "sha256": "091f963cfe353f445011718771cfcb00f893a40b2f3551a0b723bd322d6d83ff",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        132,
+        165,
+        1032,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-O",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-o-v1.png",
+      "sha256": "f227092ee257d0789f575574e9e9a28c4d6f746f73585ec15c81b818ce0f1e0c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        119,
+        159,
+        1038,
+        570
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-P",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-p-v1.png",
+      "sha256": "0eb7d9f62a918921ff8544ee7aca326f227192c7e7f4a1a98502788b5f9ab52f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        184,
+        165,
+        1043,
+        700
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-Q",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-q-v1.png",
+      "sha256": "ae5649a01936b13fe6bc1f1d350c85fa343626d4eab641bfdab77b87d5ff348d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        119,
+        159,
+        1024,
+        700
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-R",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-r-v1.png",
+      "sha256": "c78cd5789f637c594dc84028d742bb78747acc71131c4431f7ca14a4b8da1a38",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        175,
+        165,
+        1006,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-S",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-s-v1.png",
+      "sha256": "2514d9e3fea73907d254df7c27495661fab209666c317222be4f04d01e620c4f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        181,
+        159,
+        1009,
+        570
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-T",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-t-v1.png",
+      "sha256": "73d8203ae591fef85d7bc41540af0a5d5ea2afe8a5a6c1e3602d153de3f32ee2",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        159,
+        165,
+        994,
+        570
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-U",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-u-v1.png",
+      "sha256": "a37b1c9741d95f284b5a0cec3b66271b2f381d80999f0c49d0a1f1062615fe31",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        145,
+        165,
+        1031,
+        570
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-V",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-v-v1.png",
+      "sha256": "2c55a01e69d9f900ea6d5cf08281cb35e074bd92028d5dc9f4694d663323b050",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        128,
+        165,
+        1049,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-W",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-w-v1.png",
+      "sha256": "8390ff1fe450fc40656e566af15602e91e2f4be0c5154c17e259faf9adfcdcd4",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        39,
+        165,
+        1124,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-X",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-x-v1.png",
+      "sha256": "d5802c048e0c666a9b80e44a8667ebd518fd749c53c293dc41b424b3c8ace778",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        123,
+        165,
+        1049,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-Y",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-y-v1.png",
+      "sha256": "36b13ce0a943c5e8f3ce6fddb131682e3a64f440e1b77651ea4fe4d4f60b2c29",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        135,
+        165,
+        1049,
+        700
+      ]
+    },
+    {
+      "id": "GFX-ALPHABET-Z",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-z-v1.png",
+      "sha256": "08400060a3fbed060af4786adfd5d6169568666bdb37164f6e78ebcf8195e463",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        161,
+        165,
+        1011,
+        565
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-ANT",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-ant-v1.png",
+      "sha256": "4182dd322b10683a2401269bea52a8eb6315ea785410f1161fa0f1e98f2e396c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        311,
+        50,
+        888,
+        750
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-ANT-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-ant-bilingual-v1.png",
+      "sha256": "96885fb1970c60ee7694de62dd10715c880aa0a79464c813f1f010a7a64f4ca2",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        371,
+        27,
+        829,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-BEAR",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-bear-v1.png",
+      "sha256": "02d01503fcbf15505cb2e1ace41ea552816a6bd3b01d39de0a4e915ab20a556d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        214,
+        65,
+        985,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-BEAR-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-bear-bilingual-v1.png",
+      "sha256": "59339e346ecbe7b8d29aef04190c42db04e4af689afeb72c6873d7a0cb3d4287",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        292,
+        31,
+        908,
+        709
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-BEE",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-bee-v1.png",
+      "sha256": "3c37f15039df2737de8ed2dda026f699b7bd118b26b21bd13974010bc4d521e3",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        217,
+        95,
+        983,
+        704
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-BEE-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-bee-bilingual-v1.png",
+      "sha256": "f2331d7686163234cc4c6afadae950e90d1739cf2f14480f4c667dfb63cf67d7",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        251,
+        27,
+        949,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-BEETLE",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-beetle-v1.png",
+      "sha256": "d4627370133b3efb648152899f6cf88119a3be277b0f95d395e95692f91c3c2b",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        283,
+        55,
+        917,
+        744
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-BEETLE-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-beetle-bilingual-v1.png",
+      "sha256": "5f55400c6fc67124d53a0f4d2d10f3ec6397d4ef32ed058ba889fba7e015b79d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        344,
+        27,
+        855,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-BUTTERFLY",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-butterfly-v1.png",
+      "sha256": "c04a95758c75948b2ea4fed965950aa2403385339e0813249b504d7c8df79bb5",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        112,
+        82,
+        1088,
+        717
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-BUTTERFLY-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-butterfly-bilingual-v1.png",
+      "sha256": "5f802e7373a83c8c841af1225a1ff3239f7ccef0ee5980df3adcb5b587d3a1e6",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        173,
+        27,
+        1026,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CAT",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-cat-v1.png",
+      "sha256": "92faf57d1590693a9ccce34d6cf77755c1e1c66c25d7dc8b83586c11cf9ea690",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        328,
+        65,
+        871,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CAT-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-cat-bilingual-v1.png",
+      "sha256": "d46baeb3d26f7720c67cb9a17e1ce1c23bd37a69ac1d746975acc736181744cb",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        383,
+        31,
+        817,
+        716
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CHAMELEON",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-chameleon-v1.png",
+      "sha256": "651990bd6a315bcad34528f1c1039fe30a12277c25740d353e2477bef8abed96",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        161,
+        120,
+        1039,
+        679
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CHAMELEON-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-chameleon-bilingual-v1.png",
+      "sha256": "4f0cdd6f767a09f8accebe791ab4b10a1450f4139e840d4d1ae8a9fc7698dc5b",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        164,
+        27,
+        1036,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CHICKEN",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-chicken-v1.png",
+      "sha256": "765bed0e178126da5521fb7fa777132f3133ae2198ca06c5ad69ba9749290381",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        325,
+        65,
+        875,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CHICKEN-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-chicken-bilingual-v1.png",
+      "sha256": "1b6de8d31e81d334000932e8d0f950ad80ca361f78d04ba338dcd2d5c40a7119",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        380,
+        31,
+        819,
+        718
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CLOWNFISH",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-clownfish-v1.png",
+      "sha256": "e521e7c2ae4af3cecab341c161a514bd42b82952aa9433e837158d45d8e80751",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        100,
+        130,
+        1100,
+        669
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CLOWNFISH-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-clownfish-bilingual-v1.png",
+      "sha256": "621ea4e4c671a461af409f7f0011fa2c39d8f0f149e3abed26e3dbe268a7e6ae",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        130,
+        41,
+        1070,
+        710
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-COW",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-cow-v1.png",
+      "sha256": "aa9a24d84e3f1c6a90ff746a3b3fcef28471c9ed74981ee9ee85aca86df6badf",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        242,
+        65,
+        957,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-COW-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-cow-bilingual-v1.png",
+      "sha256": "3a80e946af8e898cb84c7071a4383a2ae530e27161a3440bede2bd00ac5c353a",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        314,
+        31,
+        885,
+        716
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CRAB",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-crab-v1.png",
+      "sha256": "7f2d8351120f4bf0af565d9b0bfdfba872fe962244d75b5df43d8e5140f3c101",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        100,
+        146,
+        1100,
+        654
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CRAB-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-crab-bilingual-v1.png",
+      "sha256": "3449217470da43b85432d4019e3b4d9c60d081669d267a22c4351c7ebd408ef6",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        130,
+        56,
+        1070,
+        710
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CROCODILE",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-crocodile-v1.png",
+      "sha256": "b6137bb92063cbb5d89ed7018242286ebf9d04740a72e3d475b0bce29f926df0",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        111,
+        186,
+        1088,
+        613
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-CROCODILE-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-crocodile-bilingual-v1.png",
+      "sha256": "171ba3e4840a3696da4e91b35b52bc514104bf7e9a0a633bce769e3ad8383889",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        111,
+        91,
+        1088,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-DOG",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-dog-v1.png",
+      "sha256": "f501d0e0e838dc771161fc5437f97787c912c7670af43085160d75d30ccaec88",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        262,
+        65,
+        938,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-DOG-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-dog-bilingual-v1.png",
+      "sha256": "10ecce07c26aad01686c4ba240da0f954bbaadef8cae7e27360df8eeaf885062",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        330,
+        31,
+        870,
+        726
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-DOLPHIN",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-dolphin-v1.png",
+      "sha256": "95483f202272b8d076b889368ccc06e8968e0bc4844c999804491652fb1ccbc7",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        100,
+        172,
+        1100,
+        628
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-DOLPHIN-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-dolphin-bilingual-v1.png",
+      "sha256": "fed20f2002d0ac9fb3f387548ea6444b7f7ed038cd5d239bba3603dfb4d8eeb0",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        130,
+        80,
+        1070,
+        721
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-DRAGONFLY",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-dragonfly-v1.png",
+      "sha256": "b604552eb39525a18bea639b4a474c6872198d960753c125807479d670958ca9",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        119,
+        84,
+        1081,
+        716
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-DRAGONFLY-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-dragonfly-bilingual-v1.png",
+      "sha256": "86232425d09fd10c8477884cde4e5546d04c5edd70bb335a43e58e19d92f0b80",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        177,
+        27,
+        1022,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-DUCK",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-duck-v1.png",
+      "sha256": "968a7923e534e7561813cdfdcf6b467c96b27066a778c87cb9e155b508f01765",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        217,
+        80,
+        983,
+        720
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-DUCK-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-duck-bilingual-v1.png",
+      "sha256": "d3bc5be08e20a54c8276a11d04e199e9653e62f4b0ce1613ccdf8b16eb649587",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        268,
+        27,
+        932,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-EAGLE",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-eagle-v1.png",
+      "sha256": "fecc895fa84274b10f2a990de94f613a3ce53087fdedd8086398b5d8d26ba08c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        232,
+        50,
+        967,
+        750
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-EAGLE-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-eagle-bilingual-v1.png",
+      "sha256": "cc7d4d9fa2bc63624621fff96b9570c6b4fddb1f905864ae66cae42bd3b59b8f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        308,
+        27,
+        891,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-ELEPHANT",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-elephant-v1.png",
+      "sha256": "ac6e2b927d824cfe5491c61bb437a6483e5ec43d8cc2a0166638e03266f595cd",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        261,
+        65,
+        938,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-ELEPHANT-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-elephant-bilingual-v1.png",
+      "sha256": "5852c01a63d223e4897f6867fb93879af945420fce07bae54d3cd0c0fad6ce9b",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        329,
+        31,
+        870,
+        721
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-FLAMINGO",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-flamingo-v1.png",
+      "sha256": "393e8936facb5ff7b4783b53a62d8d4ac4fecfb5f91f5695399cc9dc2e976ba2",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        300,
+        50,
+        899,
+        750
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-FLAMINGO-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-flamingo-bilingual-v1.png",
+      "sha256": "b68bffde72612590668ea94ae3968cb127d415c8d70a950b88d73d51432d1210",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        362,
+        27,
+        837,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-FLY",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-fly-v1.png",
+      "sha256": "a39db03a6bd1d4449cd3b5ad8e7e945494fc6e6d8ba7bbf8ce070f53fa276e3b",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        176,
+        111,
+        1024,
+        688
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-FLY-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-fly-bilingual-v1.png",
+      "sha256": "1400a189cc7b87a93c1fc2ccc7d8954f562fdc5a34b3e9c80f7879c81a5b944c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        192,
+        27,
+        1008,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-FROG",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-frog-v1.png",
+      "sha256": "ea61d11cd5ec2c0d9e9a6e43b6ad6abe9a123053322f7117116c97535f1c792e",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        227,
+        116,
+        973,
+        684
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-FROG-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-frog-bilingual-v1.png",
+      "sha256": "381bfa2f42b161d7ed29359984f54844e996a495cccd694654d8a618a92c1a54",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        235,
+        27,
+        964,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-GECKO",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-gecko-v1.png",
+      "sha256": "15753ac623a701b40eaea291f9ccc993bb9d54bb4c7122c98cb803bddd847d2f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        106,
+        221,
+        1094,
+        579
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-GECKO-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-gecko-bilingual-v1.png",
+      "sha256": "5c53e289e869b12f704dcb18169029a63e735373262c95f3f62fecc12d440116",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        106,
+        126,
+        1094,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-GIRAFFE",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-giraffe-v1.png",
+      "sha256": "d89e04cbd397e856c6075a7f56fd85a44b10d2949f14e3da21add00071afd087",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        374,
+        65,
+        826,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-GIRAFFE-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-giraffe-bilingual-v1.png",
+      "sha256": "059cb82e3e0f0d787229fafe7e5b7461b68912c941a6676db1bb848ce950e070",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        419,
+        31,
+        780,
+        709
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-GOAT",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-goat-v1.png",
+      "sha256": "eb39ca9988042276379a2ccd537c7ce4275d91376cac95b708d4465b9b786023",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        290,
+        65,
+        910,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-GOAT-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-goat-bilingual-v1.png",
+      "sha256": "0ca976224ecbeeec3c5b37948130b6ea8a1451d7cd3e55a2e103f996d0fd805f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        352,
+        31,
+        847,
+        716
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-GRASSHOPPER",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-grasshopper-v1.png",
+      "sha256": "d02b88c998e4952166a0c74eb2f8f532ea762b995ba2f6691c03a3281bbc32d3",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        209,
+        90,
+        991,
+        709
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-GRASSHOPPER-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-grasshopper-bilingual-v1.png",
+      "sha256": "117f74dd4ce3d69ba8475e5cfc59b161e625da1015611adb9134236bb55741d0",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        249,
+        27,
+        950,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-HIPPOPOTAMUS",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-hippopotamus-v1.png",
+      "sha256": "fa4de736bb11d122ca6c72f045de27e99013c5b343de072b0714363797d41bf8",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        250,
+        65,
+        949,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-HIPPOPOTAMUS-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-hippopotamus-bilingual-v1.png",
+      "sha256": "9ab8f83556ca4fa893bfc086cb17206c1d5719cc66f2d61130cefb3a04342148",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        321,
+        31,
+        879,
+        721
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-JELLYFISH",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-jellyfish-v1.png",
+      "sha256": "6686868297ad9da91298ef82b9d44084fdd542dc3add2fec15d175365e31d439",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        252,
+        60,
+        948,
+        740
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-JELLYFISH-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-jellyfish-bilingual-v1.png",
+      "sha256": "14db6abee9fa82120ef124396bd6ef2bf327056d74409bed88da5ad5e5ed006d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        329,
+        30,
+        871,
+        721
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-KOMODO-DRAGON",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-komodo-dragon-v1.png",
+      "sha256": "e624ec3c7e445720abac9c5d2ec28b4c0fba698830a78f03a6de306f70929354",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        106,
+        222,
+        1094,
+        577
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-KOMODO-DRAGON-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-komodo-dragon-bilingual-v1.png",
+      "sha256": "2e177ed81f2f4c856b3df02c72bd9e02fbe516ffb8f7ec1fd5540c4c9ce5409b",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        106,
+        127,
+        1094,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-LADYBUG",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-ladybug-v1.png",
+      "sha256": "9d82232268653c6bd4c5f70299af9f3ad43a6d687a352f205622cc4bf1595e05",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        283,
+        55,
+        917,
+        744
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-LADYBUG-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-ladybug-bilingual-v1.png",
+      "sha256": "04f2ba589d967bbdc3cc99450686f67e22a933ada320e1e69ce83ccdd6575d89",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        344,
+        27,
+        855,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-LION",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-lion-v1.png",
+      "sha256": "1ea35aac363d17d520b3ed255b431191ba927460d9425131e318fab86488d28e",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        307,
+        65,
+        893,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-LION-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-lion-bilingual-v1.png",
+      "sha256": "36b96e1f10260b47ce365f947affed818f6994d1312abfaab28c06a0aa22e693",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        366,
+        31,
+        834,
+        709
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-MONKEY",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-monkey-v1.png",
+      "sha256": "ccab5eba77149ce9949b48b44ce008000714416a5aaa58854ed45b0a50fe051d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        285,
+        65,
+        915,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-MONKEY-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-monkey-bilingual-v1.png",
+      "sha256": "0959ff76e9341bdf7529b2e02bf30262032d9e723886b4e0e3e3d6ca95e199b4",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        348,
+        31,
+        851,
+        721
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-MOSQUITO",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-mosquito-v1.png",
+      "sha256": "24f9ee85bfe70c977081b22f6dbacf579af1b1f7d5c8c31bbf715ea805531d12",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        211,
+        51,
+        989,
+        749
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-MOSQUITO-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-mosquito-bilingual-v1.png",
+      "sha256": "8e2b59a374233454076937cc742cf7a48c38b2fc3f7b2609c84e3b194754d70f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        290,
+        27,
+        909,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-OCTOPUS",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-octopus-v1.png",
+      "sha256": "d71b7a551b23541651be3074a615dd98904dfa02af585b5a118338a415b589da",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        100,
+        90,
+        1100,
+        709
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-OCTOPUS-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-octopus-bilingual-v1.png",
+      "sha256": "b5cffac2007ddc2f8957892994691f3db608292afc8d4042dd8f0531bf19fd34",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        172,
+        30,
+        1028,
+        721
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-OWL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-owl-v1.png",
+      "sha256": "a439233261b584914a4cf8e9f8ff8e9ab94e7d10313e529f5f0493d207608837",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        296,
+        62,
+        904,
+        738
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-OWL-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-owl-bilingual-v1.png",
+      "sha256": "dd2624757a95b38b761c8629ada729cc400460efc6467e63684f3969da4e4509",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        350,
+        27,
+        849,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-PARROT",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-parrot-v1.png",
+      "sha256": "7d5f91ef14daf23c5c3ee8e4d161c63a239883a90b02ba4f5e91f21c9f6e9bc4",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        285,
+        50,
+        915,
+        750
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-PARROT-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-parrot-bilingual-v1.png",
+      "sha256": "5829570a8a2312f1da9963abba7a74c4c79ef541ab0332a9de8df98d87b56555",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        350,
+        27,
+        849,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-PEACOCK",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-peacock-v1.png",
+      "sha256": "e1bba936631a229d41d65b8b4e3b9765f2ddccb665cc13e55d01517096c23a8e",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        166,
+        50,
+        1033,
+        750
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-PEACOCK-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-peacock-bilingual-v1.png",
+      "sha256": "4fb0351edba8b1e5d21e8a12989b637fd0a12fb4a873b368a499bce286ea580a",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        256,
+        27,
+        943,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-PENGUIN",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-penguin-v1.png",
+      "sha256": "afeccc90783afcb08afb93778e20862716bb08181631ad4b1b97785d4f21d515",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        300,
+        50,
+        899,
+        750
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-PENGUIN-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-penguin-bilingual-v1.png",
+      "sha256": "cbd7652c354e3509f76528cb97d231844c7a2bb2b663935cd3ab2933975aafb6",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        362,
+        27,
+        837,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-PIGEON",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-pigeon-v1.png",
+      "sha256": "c747bfdd2365dd8edd6f39ae3a5d90950ad21d4e7c6539cfc495a9262d51f5eb",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        226,
+        81,
+        974,
+        719
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-PIGEON-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-pigeon-bilingual-v1.png",
+      "sha256": "b401fc6b36b3a12da8a0ce525fc390395c9f3e9c63ff9a8cc9dc17e9cd2e208f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        274,
+        27,
+        925,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-RABBIT",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-rabbit-v1.png",
+      "sha256": "6484d9bd5fa7343ef799f611ea3bced7dd76bb8f51ab5cd1a0ee4d3e9bbdd137",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        356,
+        65,
+        844,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-RABBIT-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-rabbit-bilingual-v1.png",
+      "sha256": "fdca9045b14a994dc48cbe78195579350c6479c44cbc4241febab71a54b79e50",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        405,
+        31,
+        794,
+        718
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-RHINOCEROS",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-rhinoceros-v1.png",
+      "sha256": "a87d41d38452742dca4cce6b87d9857986c77c6eeeae0f95531996d388508c5f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        224,
+        65,
+        976,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-RHINOCEROS-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-rhinoceros-bilingual-v1.png",
+      "sha256": "1a2306699452bd1d6a87497c689e50cb14bc38bbaaa075ad5bd7b1f5b299cdd2",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        300,
+        31,
+        900,
+        709
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SALAMANDER",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-salamander-v1.png",
+      "sha256": "5559dd328b5cf2d46a4c568dc2f790cc2cda579ee9a8aa6cde54588ad8dfc489",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        106,
+        224,
+        1094,
+        575
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SALAMANDER-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-salamander-bilingual-v1.png",
+      "sha256": "9b9b61cf322215a6f2a433a8b66647465b9cb53c685d9e2a990d71e0203bcc42",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        106,
+        129,
+        1094,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SEA-STAR",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-sea-star-v1.png",
+      "sha256": "d37346d7f56e2e66b98e92a1b184cb4c681c105a95c6318101f9ee1d43653316",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        211,
+        60,
+        989,
+        740
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SEA-STAR-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-sea-star-bilingual-v1.png",
+      "sha256": "ba6a193f55329593c7b1fa61ff86dca56e867cdaf2f0807899acfba4ad83fada",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        297,
+        30,
+        903,
+        710
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SEA-TURTLE",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-sea-turtle-v1.png",
+      "sha256": "70b689904a8fbfaf65eb074e7a53d998d02acdb8c4f95c50ee866f917a3cf37e",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        100,
+        122,
+        1100,
+        677
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SEA-TURTLE-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-sea-turtle-bilingual-v1.png",
+      "sha256": "096e1a39079e631381881950f20196eae970f1c03caafca6ecbacde0496649da",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        130,
+        34,
+        1070,
+        710
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SHARK",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-shark-v1.png",
+      "sha256": "580ff89f6299362e2c0676a42940351d9506d923b396417ec79cc9f8ece8c16d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        100,
+        148,
+        1100,
+        652
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SHARK-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-shark-bilingual-v1.png",
+      "sha256": "92d076ab77950b33e3409b490de796ec0f01805398f1ce469b344185b52ff2f0",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        130,
+        58,
+        1070,
+        710
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SNAKE",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-snake-v1.png",
+      "sha256": "d8d8241d86c201d9516256c702aa038138da7f0452278ee707170c85745f50ab",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        139,
+        65,
+        1061,
+        734
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SNAKE-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-snake-bilingual-v1.png",
+      "sha256": "30ffcfa060b3476375dae6007237d20c4ae84873ad88fbc0ee199048e67170b8",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        217,
+        27,
+        982,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SPARROW",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-sparrow-v1.png",
+      "sha256": "239e999164363a3de9ec1e3a79f331fa5fa094aa30a1367805155e7a7d378898",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        231,
+        87,
+        969,
+        713
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-SPARROW-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-sparrow-bilingual-v1.png",
+      "sha256": "c5c2a3123342d827761adac338566b21b170f11ff64af85fad39e35b6fec2b8c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        273,
+        27,
+        927,
+        742
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-TIGER",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-tiger-v1.png",
+      "sha256": "aef25b894cc818e62c3fad572f9000db7f7cdd4d61ef6214d9992fdcd61a0d73",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        279,
+        65,
+        920,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-TIGER-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-tiger-bilingual-v1.png",
+      "sha256": "5d881ef56e5bb3f43bb13cf2c16fdc6a5c972f250dfe5080d276e25ef99c5d26",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        344,
+        31,
+        856,
+        721
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-TOAD",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-toad-v1.png",
+      "sha256": "1d9fb105f6deb19d1b6fc68531d425949598c697d00eca928907c1a0d15282e9",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        227,
+        116,
+        973,
+        684
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-TOAD-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-toad-bilingual-v1.png",
+      "sha256": "3aff7afe02a22576852e73c51b3f46a7d36ac137fbf9f95690b72ec41ebd636b",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        235,
+        27,
+        964,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-TORTOISE",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-tortoise-v1.png",
+      "sha256": "929fbaecbe43dfac9f9fd56330f2b828c26f45d1f408e930121d8ac1bc514906",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        179,
+        114,
+        1020,
+        685
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-TORTOISE-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-tortoise-bilingual-v1.png",
+      "sha256": "632e7b61900ed68716246c730fc5045600bdcced18d021f815eb0f24dc4c85ff",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        191,
+        27,
+        1008,
+        732
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-WHALE",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-whale-v1.png",
+      "sha256": "07a6c5e55043de97a0356e6f9ee52d17f5bc8b679d8abed707207f95884b052d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        100,
+        183,
+        1100,
+        616
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-WHALE-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-whale-bilingual-v1.png",
+      "sha256": "6ebcd3cc9b930cb0f3c8a6e644946fe305ff0518e4d19320d7a26be461946b77",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        130,
+        91,
+        1070,
+        710
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-ZEBRA",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-zebra-v1.png",
+      "sha256": "c5d8ec325f35b6e19690c9518a4e3bab2cdd4240a58cda091937fa8af6105272",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        293,
+        65,
+        907,
+        735
+      ]
+    },
+    {
+      "id": "GFX-ANIMAL-ZEBRA-BILINGUAL",
+      "repository_path": "02-educational-graphics/animals/gfx-animal-zebra-bilingual-v1.png",
+      "sha256": "c8972eda5b5ecbdd61e73b23ccccd1a0de26d924961b461093068d1bdb243527",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        355,
+        31,
+        845,
+        709
+      ]
+    },
+    {
+      "id": "GFX-COLOR-BLACK",
+      "repository_path": "02-educational-graphics/colors/gfx-color-black-v1.png",
+      "sha256": "e8c757627975ac9777ab7690326d630c031ef97f4fdff2999e5c4eb8b305df98",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        55,
+        828,
+        726
+      ]
+    },
+    {
+      "id": "GFX-COLOR-BLUE",
+      "repository_path": "02-educational-graphics/colors/gfx-color-blue-v1.png",
+      "sha256": "1a2f414769c06acab6aeec26013f35ca80a29c0fe7641c6964ed866e6b02aff8",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        55,
+        828,
+        726
+      ]
+    },
+    {
+      "id": "GFX-COLOR-BROWN",
+      "repository_path": "02-educational-graphics/colors/gfx-color-brown-v1.png",
+      "sha256": "7111b0880475264490e5802e99329fd1a9e3e1805954d16a9214d2f34c32f871",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        55,
+        828,
+        726
+      ]
+    },
+    {
+      "id": "GFX-COLOR-GRAY",
+      "repository_path": "02-educational-graphics/colors/gfx-color-gray-v1.png",
+      "sha256": "7ea639d4afa1e97fcb2a08ed09929871ee1c5b28f5061f425dece5e10b594afd",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        55,
+        828,
+        740
+      ]
+    },
+    {
+      "id": "GFX-COLOR-GREEN",
+      "repository_path": "02-educational-graphics/colors/gfx-color-green-v1.png",
+      "sha256": "369c839d062b609d7cd161c21c64dad55e366411db64aff46363a2a1e85e5f75",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        55,
+        828,
+        726
+      ]
+    },
+    {
+      "id": "GFX-COLOR-LIGHT-BLUE",
+      "repository_path": "02-educational-graphics/colors/gfx-color-light-blue-v1.png",
+      "sha256": "81253b5af07eda51ec40191143e84009b66b53db36b62f4684ac76beeafc7bb0",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        367,
+        55,
+        834,
+        740
+      ]
+    },
+    {
+      "id": "GFX-COLOR-ORANGE",
+      "repository_path": "02-educational-graphics/colors/gfx-color-orange-v1.png",
+      "sha256": "d372241f7ab5cf3fc8567fc06ec9e5dc43f2e615b2864d04325680df972d9898",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        55,
+        828,
+        740
+      ]
+    },
+    {
+      "id": "GFX-COLOR-PINK",
+      "repository_path": "02-educational-graphics/colors/gfx-color-pink-v1.png",
+      "sha256": "e20d96f2401d24d148f745f81387da0e25525a3fb5faa8549912731da6159830",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        315,
+        55,
+        887,
+        726
+      ]
+    },
+    {
+      "id": "GFX-COLOR-PURPLE",
+      "repository_path": "02-educational-graphics/colors/gfx-color-purple-v1.png",
+      "sha256": "e34cada40b645da2487d90e77dc12b8ca253a598fcc6a3dca211140599e33af1",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        55,
+        828,
+        740
+      ]
+    },
+    {
+      "id": "GFX-COLOR-RED",
+      "repository_path": "02-educational-graphics/colors/gfx-color-red-v1.png",
+      "sha256": "4a363fe6bac13f989ba7a530fef9c89f72a83ce91a1cfe640f5598357c30f2bc",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        55,
+        828,
+        726
+      ]
+    },
+    {
+      "id": "GFX-COLOR-WHITE",
+      "repository_path": "02-educational-graphics/colors/gfx-color-white-v1.png",
+      "sha256": "32613057016a0fe3997559694d926bce7756f76af89e224fe0aed14310b46c08",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        55,
+        828,
+        726
+      ]
+    },
+    {
+      "id": "GFX-COLOR-YELLOW",
+      "repository_path": "02-educational-graphics/colors/gfx-color-yellow-v1.png",
+      "sha256": "f065049d178df3bc417805d89f7ca0104e6b3f99a45fedd9fef9e6318f920093",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        55,
+        828,
+        726
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-APPLE",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-v1.png",
+      "sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        321,
+        66,
+        882,
+        736
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-APPLE-BILINGUAL",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-bilingual-v1.png",
+      "sha256": "706f785266d78675d78931ae550ab93a7dbd8dd332c4bd4779e96cfa78569753",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        399,
+        37,
+        800,
+        734
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-BANANA",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-banana-v1.png",
+      "sha256": "d2f3371ce6601700ccef673f71ae51c6d4df827af053cb4da8b511276e4835a6",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        254,
+        67,
+        948,
+        734
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-BANANA-BILINGUAL",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-banana-bilingual-v1.png",
+      "sha256": "d7efb48b979e7ad479075a6c3621eb7b52d0a747d95193c1dbefe346a1ae9bb5",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        351,
+        38,
+        849,
+        721
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-GRAPES",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-grapes-v1.png",
+      "sha256": "260f4526f10b03dd2e4668856418d6bc963ced80aa9afe2f6f594996f4e1d45f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        337,
+        66,
+        862,
+        738
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-GRAPES-BILINGUAL",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-grapes-bilingual-v1.png",
+      "sha256": "e5a399b908f167e2c9371f2f8c2aaf944963684fa9b23fae7022068d4613be3c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        411,
+        37,
+        789,
+        734
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-MANGO",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-mango-v1.png",
+      "sha256": "289b1a0f430848f1f833d1ab3f69080f3494f16b2af25babf6d39f0c4b124fca",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        282,
+        65,
+        918,
+        735
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-MANGO-BILINGUAL",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-mango-bilingual-v1.png",
+      "sha256": "2d9f864c4de1e3f9ea9d9350d1c97bed0059a22874812b3eda28afd007a9d8a4",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        36,
+        827,
+        730
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-ORANGE",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-orange-v1.png",
+      "sha256": "10bb303db3bf25746e1a43daa478a8a72cfee186c355dd69146d15d932c4029c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        320,
+        65,
+        881,
+        734
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-ORANGE-BILINGUAL",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-orange-bilingual-v1.png",
+      "sha256": "f75e8362aaef12169129b5118c65175c98aa86a268509de9369fb2677bb06b85",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        399,
+        37,
+        802,
+        734
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-PAPAYA",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-papaya-v1.png",
+      "sha256": "a7d4f13931febada153a65b0b3dfe8ff04cef316c0eed1344ea597488c000953",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        272,
+        65,
+        927,
+        735
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-PAPAYA-BILINGUAL",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-papaya-bilingual-v1.png",
+      "sha256": "c074b90bfab75e765ec3449f909b6350bac561b4d0a2970cf11bcaa8dcae4976",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        365,
+        36,
+        834,
+        730
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-PEAR",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-pear-v1.png",
+      "sha256": "67508e7fff66cd66d536f5eddf886ab0a3882dd6dd169b921f6565298cd94f79",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        340,
+        65,
+        859,
+        735
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-PEAR-BILINGUAL",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-pear-bilingual-v1.png",
+      "sha256": "10a6d0331f279d337bbf956cb0eeb763d6e6313272487c9f2bd8eda232ad23e7",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        414,
+        36,
+        786,
+        717
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-PINEAPPLE",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-pineapple-v1.png",
+      "sha256": "f0a001ce1beaa71db65ee803f5aed21c3232d3eb69892a516abdfa0269a4907d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        374,
+        65,
+        825,
+        735
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-PINEAPPLE-BILINGUAL",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-pineapple-bilingual-v1.png",
+      "sha256": "97b434e557988399a0a684bc8bda3040154c7c27f5c0bdf5907a67691caac08c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        438,
+        36,
+        761,
+        732
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-STRAWBERRY",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-strawberry-v1.png",
+      "sha256": "9d23c1f590c51b74382f1b9201fd9aeb7de7a070cf6a2303a90c9185275acab4",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        315,
+        65,
+        884,
+        735
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-STRAWBERRY-BILINGUAL",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-strawberry-bilingual-v1.png",
+      "sha256": "5a4e57940375e0273f87ba8584cb08066241a85a84bb8b65c992702855bce023",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        396,
+        36,
+        804,
+        732
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-WATERMELON",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-watermelon-v1.png",
+      "sha256": "99ef3e673870ff4de73e2d60803b49143ce6288082d14936eec1a03f89061c4b",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        259,
+        62,
+        944,
+        738
+      ]
+    },
+    {
+      "id": "GFX-FRUIT-WATERMELON-BILINGUAL",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-watermelon-bilingual-v1.png",
+      "sha256": "3c42f46a53045d9df239acd24d673282461f17b31f78a938f81ffc20d394b7f9",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        355,
+        37,
+        846,
+        721
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-00",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-00-v1.png",
+      "sha256": "b291b3ae7f83f65aaf861d4ad160b80652f93b99d1bffc2b1b6a847e919b44e7",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        200,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-01",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-01-v1.png",
+      "sha256": "7906a9c5768e7d19cc8bb72883091434185b915a557e24810c5e8bcb76a58303",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        208,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-02",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-02-v1.png",
+      "sha256": "5df844bfaeb5e1875175f217e5685af0812d95220bc24d4b62032befa308d8d0",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        201,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-03",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-03-v1.png",
+      "sha256": "09324e37713c65ad08f2492dc5c1ad6ff60a32d88825ea60d33d4bc58c080659",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        201,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-04",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-04-v1.png",
+      "sha256": "354d3ff4e010031b68ee6d1eef1d8f2150b7332e3e1de8ba7f5383a57ed25a43",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        193,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-05",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-05-v1.png",
+      "sha256": "126e981c2c222a5380ca95bc58dbc1cfc843d9600cb506339fb894b445e877ba",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        204,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-06",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-06-v1.png",
+      "sha256": "b6391db2b82018f52724984d68bb4d543b56223f220a5a1e8ecf4776c5fb6d6a",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        200,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-07",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-07-v1.png",
+      "sha256": "f833b684a9c88b0996965422eafa57a4681c765d89c8b5b38acb073b7e37ac60",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        197,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-08",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-08-v1.png",
+      "sha256": "df73f8b3aeb6f9afe0297d6b94c041d7ba6ca6d9674a2a4df493113fee96097d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        200,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-09",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-09-v1.png",
+      "sha256": "bfb6f7ecc378e4de333ac2baaf2a45b2352454b90cc8bf147156466904d390a3",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        199,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-10",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-10-v1.png",
+      "sha256": "751a805b71c5cd28c23b8aac3ab344a49cd9d46f39b793c37fcec043b47ef904",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        108,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-11",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-11-v1.png",
+      "sha256": "491b22c5feb02b8a84e8af7cfede9d324b5870526dde06f55cec842183bdf013",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        108,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-12",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-12-v1.png",
+      "sha256": "1f0ad432574eb7f0fde319a84826842659e1310f0177a4536f44515435716d31",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        108,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-13",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-13-v1.png",
+      "sha256": "c86710ad7cf654f30fd0d7cc5544d589ddbda407a145bca984ab4e7b7ebe50bd",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        108,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-14",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-14-v1.png",
+      "sha256": "24be08abc31dad3a46aa66e8476b87fe97639b7c36be1d265089ee7b04bbca07",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        108,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-15",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-15-v1.png",
+      "sha256": "8caecafe55eb4bb94281fd85a6070e95e3f048565d1630d7645a1e86aac4e496",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        108,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-16",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-16-v1.png",
+      "sha256": "dd71c88ac8fac59b25dfa7dd56100c863d54a5acf2223ec824d47b32f9a52e88",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        108,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-17",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-17-v1.png",
+      "sha256": "fe9b44237d90f1268a570cddc9a7193aea9c775e0200be70a58fda443281da7d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        108,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-18",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-18-v1.png",
+      "sha256": "9b7b516f4ca30865325c25a84805048598cd5173c9766168e57337879912f98f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        108,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-19",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-19-v1.png",
+      "sha256": "0699d87631d6af481f9707d4ee0d45895f889c80c17b621f39addedc5ade52c4",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        108,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-NUMBER-20",
+      "repository_path": "02-educational-graphics/numbers/gfx-number-20-v1.png",
+      "sha256": "9982ebcf9bc11bd6d7d5d7e4fd7e144f6d41e47793e55e6a091b870054f5222d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "symbol",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        101,
+        192,
+        1109,
+        610
+      ]
+    },
+    {
+      "id": "GFX-PLANT-APPLE-TREE",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-apple-tree-v1.png",
+      "sha256": "1569125ad959805c79b31ad41b7513987baede4064a8c0f44f9cff38d265bc33",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        271,
+        55,
+        928,
+        745
+      ]
+    },
+    {
+      "id": "GFX-PLANT-APPLE-TREE-BILINGUAL",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-apple-tree-bilingual-v1.png",
+      "sha256": "2de75e452ed816e99f8cc56262b10a0ab5421b95077461f433fd2eae4e088b3f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        352,
+        35,
+        847,
+        736
+      ]
+    },
+    {
+      "id": "GFX-PLANT-BAMBOO",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-bamboo-v1.png",
+      "sha256": "8db1b6b59970c2efd9f3fed7e2d319ce2c1ab5de1dabe5feb38b0b67a70c4433",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        360,
+        55,
+        839,
+        745
+      ]
+    },
+    {
+      "id": "GFX-PLANT-BAMBOO-BILINGUAL",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-bamboo-bilingual-v1.png",
+      "sha256": "3d0ee90a9fc2339424cd60fde9ffe7736e0528727dce495b664d5d44ddf50a7a",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        419,
+        35,
+        780,
+        726
+      ]
+    },
+    {
+      "id": "GFX-PLANT-BANANA-PLANT",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-banana-plant-v1.png",
+      "sha256": "da8747fa29eb8f3d9e9521f7d10372bb3e41a1763a6af3d756107d4027326c63",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        240,
+        55,
+        960,
+        745
+      ]
+    },
+    {
+      "id": "GFX-PLANT-BANANA-PLANT-BILINGUAL",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-banana-plant-bilingual-v1.png",
+      "sha256": "fef6fea6a98fe82f8836cb1cf4c8a6318f7747c19e4c17653208d63f47e38ddb",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        329,
+        35,
+        871,
+        726
+      ]
+    },
+    {
+      "id": "GFX-PLANT-CACTUS",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-cactus-v1.png",
+      "sha256": "2bec1061f89e206dd7943c65b032c9d197fb380fc73c7b1b5890bb96e74f4802",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        319,
+        55,
+        881,
+        745
+      ]
+    },
+    {
+      "id": "GFX-PLANT-CACTUS-BILINGUAL",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-cactus-bilingual-v1.png",
+      "sha256": "934aedcf6ef37c203544e82c49f927a394178924fab994ed2880ae738e504e4c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        388,
+        35,
+        811,
+        726
+      ]
+    },
+    {
+      "id": "GFX-PLANT-COCONUT-TREE",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-coconut-tree-v1.png",
+      "sha256": "8ea83963f71524100416f8be536965d1b7e160a3d8fa67886d68ae4fe8100a14",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        314,
+        55,
+        886,
+        745
+      ]
+    },
+    {
+      "id": "GFX-PLANT-COCONUT-TREE-BILINGUAL",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-coconut-tree-bilingual-v1.png",
+      "sha256": "f02b6ce9c5acb7705ad3080ff4d5db652dc6522ff780003e7a9c488e30b55f93",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        384,
+        35,
+        815,
+        726
+      ]
+    },
+    {
+      "id": "GFX-PLANT-FERN",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-fern-v1.png",
+      "sha256": "154d7042836966043728aa6e5022e576aba3606de94ea97b8094be1444fd2f21",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        182,
+        55,
+        1018,
+        745
+      ]
+    },
+    {
+      "id": "GFX-PLANT-FERN-BILINGUAL",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-fern-bilingual-v1.png",
+      "sha256": "604de3d7d445b6ec54e5539d5c24ef2a7b45fbc22971d934e8b6eb71b3180a51",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        285,
+        35,
+        915,
+        726
+      ]
+    },
+    {
+      "id": "GFX-PLANT-RICE",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-rice-v1.png",
+      "sha256": "c9e1931062c11002d32ccf6f5afc17a20920d215e9e620e8bcfdc544a5230f52",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        291,
+        55,
+        909,
+        745
+      ]
+    },
+    {
+      "id": "GFX-PLANT-RICE-BILINGUAL",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-rice-bilingual-v1.png",
+      "sha256": "94c81ae384678a250513afb249669962c56e246d99f025227fda0bc9e391e4bf",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        367,
+        35,
+        833,
+        726
+      ]
+    },
+    {
+      "id": "GFX-PLANT-ROSE",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-rose-v1.png",
+      "sha256": "8a464adef3bad6506167197163597721c99238006e5c2fd5ecdbc80dfa187b56",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        378,
+        55,
+        821,
+        745
+      ]
+    },
+    {
+      "id": "GFX-PLANT-ROSE-BILINGUAL",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-rose-bilingual-v1.png",
+      "sha256": "b9711a76951f22bb44e92402d8696fa2491372e21f62411e3828da278261d88f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        433,
+        35,
+        767,
+        726
+      ]
+    },
+    {
+      "id": "GFX-PLANT-SUNFLOWER",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-sunflower-v1.png",
+      "sha256": "ff858a74988dc2be7eca1eea0c05dbcccee17fa5e792bcfcaef32b40b28b2cef",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        393,
+        55,
+        806,
+        745
+      ]
+    },
+    {
+      "id": "GFX-PLANT-SUNFLOWER-BILINGUAL",
+      "repository_path": "02-educational-graphics/plants/gfx-plant-sunflower-bilingual-v1.png",
+      "sha256": "2d29a6b8c6fb4dbe091af41ab84ce9e39579a9e2815f7cedd42740e43ee07f19",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        348,
+        35,
+        852,
+        726
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-CIRCLE",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-circle-v1.png",
+      "sha256": "49639e44598937ded6e5a924838970d0860c6cc7417ade3184254cb815ec6d1f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        372,
+        54,
+        828,
+        727
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-HEXAGON",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-hexagon-v1.png",
+      "sha256": "b1590fa9299b4c20a147b48d672db131e659b71b547b34d6a732039359e30ec3",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        373,
+        54,
+        824,
+        740
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-OCTAGON",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-octagon-v1.png",
+      "sha256": "f9f2b878c8ccc8867b7fcafed8ff55553990a379af28568b6315128065082ecd",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        313,
+        54,
+        884,
+        740
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-OVAL",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-oval-v1.png",
+      "sha256": "b29bcb32df56f19f3060cdae349ff7f382d85bf34c105b3a048e66bd01ecb9fa",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        293,
+        101,
+        907,
+        727
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-PARALLELOGRAM",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-parallelogram-v1.png",
+      "sha256": "27a67d640a6b3f1ffa18c661abb5fad7e38c1d3f2929b6f1fcf8abafd0429e22",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        291,
+        96,
+        901,
+        740
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-PENTAGON",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-pentagon-v1.png",
+      "sha256": "d2bdeacf1583e9084ec848b11025c8683c96ef0421cf3018c7dcbb5f36eae728",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        378,
+        50,
+        822,
+        740
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-RECTANGLE",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-rectangle-v1.png",
+      "sha256": "fc20851bc94026c01d2f05f0f7203ae3eabee3db040711d0bba7286922e502c3",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        249,
+        111,
+        957,
+        740
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-RHOMBUS",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-rhombus-v1.png",
+      "sha256": "d2fdb70020564c1552af2e188bc324fdcfc76d9c8b205649c638fedf4beeeaa6",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        286,
+        51,
+        920,
+        727
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-SQUARE",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-square-v1.png",
+      "sha256": "b6e20e3493d3d68d6021a5705ea16f94f50102b9154fe70188a6f783083b8df4",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        385,
+        67,
+        815,
+        740
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-STAR",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-star-v1.png",
+      "sha256": "0e650228bc05474ceeb7ddb6676688282873d475821b12150382da3dd3667408",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        374,
+        47,
+        826,
+        727
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-TRAPEZOID",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-trapezoid-v1.png",
+      "sha256": "11704ce8e6e52472a326a8efa9c48552f8f19f40fbff4f24ab3eac5fc7c99232",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        295,
+        103,
+        905,
+        740
+      ]
+    },
+    {
+      "id": "GFX-SHAPE-TRIANGLE",
+      "repository_path": "02-educational-graphics/shapes/gfx-shape-triangle-v1.png",
+      "sha256": "0acbfd9717e3ea4ac0bff6c1e32be7bffbe242a2d1611e4e0ea33688e70ba81f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        341,
+        57,
+        859,
+        740
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-BROCCOLI",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-broccoli-v1.png",
+      "sha256": "6d5d6514688c4f5286df6d46cee3d35740bc1bd86814a3573542cbdf49ebf625",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        261,
+        65,
+        938,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-BROCCOLI-BILINGUAL",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-broccoli-bilingual-v1.png",
+      "sha256": "fef4d30350919d630330813efd5cee3af5b4ea4bde67912293fbe86f3fd9a100",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        357,
+        36,
+        842,
+        722
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-CABBAGE",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-cabbage-v1.png",
+      "sha256": "d6e78a3bddd73f844d985d5a61c3745073d77be21309e43563a4c60d0086caf8",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        238,
+        65,
+        961,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-CABBAGE-BILINGUAL",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-cabbage-bilingual-v1.png",
+      "sha256": "2802640c11b1e64ace698f6d0496fcaec95be4b2a9986d52554bb19cdd9c2895",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        341,
+        36,
+        859,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-CARROT",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-carrot-v1.png",
+      "sha256": "7e7c89788be91145bdec7155f1c763cf01188ae37622508e1b222c5563150c8a",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        314,
+        65,
+        886,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-CARROT-BILINGUAL",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-carrot-bilingual-v1.png",
+      "sha256": "5cd1574d47c579d198a376abb7f37487ee67f5e61e4e3fef8628b25344f50569",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        395,
+        36,
+        805,
+        719
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-CORN",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-corn-v1.png",
+      "sha256": "06815a75a208f9352107ca8a849e0cda16cbab427d17e25f3d9876491b82769f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        292,
+        65,
+        908,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-CORN-BILINGUAL",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-corn-bilingual-v1.png",
+      "sha256": "5c1f300e7a03a843331c05c7a6c413c1adaa4f5a5dc4df3b6da55271bda997c7",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        379,
+        36,
+        820,
+        719
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-CUCUMBER",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-cucumber-v1.png",
+      "sha256": "5d68715f56968ab3dc7160864fd5c24f9f76f2425f6e7e91a7690b9b7916ec44",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        267,
+        65,
+        933,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-CUCUMBER-BILINGUAL",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-cucumber-bilingual-v1.png",
+      "sha256": "001849ccb8397391403d0bd7fe1ba1b4aca091fc95f163084a56b518cf754d70",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        361,
+        36,
+        838,
+        722
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-EGGPLANT",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-eggplant-v1.png",
+      "sha256": "1b52cd83cc3c98f3e232a001796e166d93d1855fc5a1eb1cafa095be607760ab",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        329,
+        65,
+        870,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-EGGPLANT-BILINGUAL",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-eggplant-bilingual-v1.png",
+      "sha256": "ac804527b37636aa84f64f847546448cc48d597e1be5c555b0827b5aa520e324",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        406,
+        36,
+        793,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-ONION",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-onion-v1.png",
+      "sha256": "70b4591924aa9ee3924fdae330ea2588620ec572689b535b10725de10a96dea8",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        322,
+        65,
+        878,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-ONION-BILINGUAL",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-onion-bilingual-v1.png",
+      "sha256": "2436fdaa7808093e1a32a469cb72cbc3caf7cbda8ac12111131cf65254a37eb5",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        259,
+        36,
+        949,
+        720
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-POTATO",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-potato-v1.png",
+      "sha256": "867d1a9da10b6054e544116d11b6e7d1f118979d4f5c61780167d2e58e64d03c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        230,
+        65,
+        969,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-POTATO-BILINGUAL",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-potato-bilingual-v1.png",
+      "sha256": "62055fe219a48795cde864741dfeb4e0964af19c46bb20915b06cdeda6f37827",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        335,
+        36,
+        864,
+        719
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-TOMATO",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-tomato-v1.png",
+      "sha256": "e37ca1c2777ac3423134b8e42197916dcab62cca04f167d9b743b82b6c8f1970",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        268,
+        65,
+        931,
+        735
+      ]
+    },
+    {
+      "id": "GFX-VEGETABLE-TOMATO-BILINGUAL",
+      "repository_path": "02-educational-graphics/vegetables/gfx-vegetable-tomato-bilingual-v1.png",
+      "sha256": "5fc46f21f4f939c1d546f4d8034cd3f9c41fa5206c0d91864fd76ab06f084258",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "educational_graphics",
+      "alpha_bounds": [
+        362,
+        36,
+        837,
+        719
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-BALL",
+      "repository_path": "04-props/educational/prop-educational-ball-v1.png",
+      "sha256": "159ad19c191cefc2f3f094dc811e4677014f57b85aad47e8c265bfc9a0893d5f",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        260,
+        60,
+        940,
+        740
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-BALL-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-ball-bilingual-v1.png",
+      "sha256": "2591400e5187455696635a7e3dcf4c80a2da069f4da95074e954d427190b1208",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        332,
+        34,
+        867,
+        742
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-BOOK",
+      "repository_path": "04-props/educational/prop-educational-book-v1.png",
+      "sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        100,
+        78,
+        1100,
+        722
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-BOOK-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-book-bilingual-v1.png",
+      "sha256": "12c2e8e8c5ddfc475fed3d3ed52a7d1a9f56a132e822a8ab2aa0f9b26a9de4a4",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        184,
+        34,
+        1015,
+        742
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-CLOCK",
+      "repository_path": "04-props/educational/prop-educational-clock-v1.png",
+      "sha256": "0d69b43759fa00358262906392efdef874d71d6fcaecab87f314406bc38d6931",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        268,
+        60,
+        932,
+        740
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-CLOCK-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-clock-bilingual-v1.png",
+      "sha256": "3e1ff170ff6d994fc33f55815fe5443b56d5ff454139f737b2a1f888c73ec329",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        339,
+        34,
+        861,
+        742
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-CRAYONS",
+      "repository_path": "04-props/educational/prop-educational-crayons-v1.png",
+      "sha256": "fabf84a86b55cc471181e5eec8ddd86ef789254f8e0b42e4e69e95e49d6d6fd2",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        190,
+        60,
+        1009,
+        740
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-CRAYONS-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-crayons-bilingual-v1.png",
+      "sha256": "062c34524439814467f9748dc439e8ba3a729b7668db75c6ce3ef09ab5da5e57",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        278,
+        34,
+        922,
+        752
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-GLOBE",
+      "repository_path": "04-props/educational/prop-educational-globe-v1.png",
+      "sha256": "4103589481fdeac5604e01e22ae3dde196b79ba24158270b778ea4e8405e98d2",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        335,
+        60,
+        864,
+        740
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-GLOBE-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-globe-bilingual-v1.png",
+      "sha256": "4e07b210c395f386871febf6486e23e7143470f21bbc7950be154c0ed15b740b",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        392,
+        34,
+        808,
+        742
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-MAGNIFYING-GLASS",
+      "repository_path": "04-props/educational/prop-educational-magnifying-glass-v1.png",
+      "sha256": "fde2bbbf840ec30a74b71b47252474b1e2f0717c786d8e5593ff5281308e322c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        306,
+        60,
+        893,
+        740
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-MAGNIFYING-GLASS-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-magnifying-glass-bilingual-v1.png",
+      "sha256": "3b05f597e851fb79a3dcbcb365e09fdf78572fc5a4250a5288d94f6d1effe292",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        353,
+        34,
+        850,
+        752
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-PAINT-PALETTE",
+      "repository_path": "04-props/educational/prop-educational-paint-palette-v1.png",
+      "sha256": "a3510021b27cda51b65771c6c29f2728d71a9c5627fd46075e0054cbeac5d102",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        132,
+        60,
+        1067,
+        740
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-PAINT-PALETTE-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-paint-palette-bilingual-v1.png",
+      "sha256": "e65d3c955de440b0598d2dab13b14a0b244a3dd14865799de041e3b5da69a315",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        232,
+        34,
+        968,
+        742
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-PENCIL",
+      "repository_path": "04-props/educational/prop-educational-pencil-v1.png",
+      "sha256": "20c14e48203ba5ddbae43c8aee715d519f4fcdf9bb6b60d1bfb1f87e0298d07b",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        100,
+        107,
+        1100,
+        692
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-PENCIL-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-pencil-bilingual-v1.png",
+      "sha256": "731c534724f7ea270fb03ec65e061886fb9a5b197310643dd2fd6508379a3585",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        143,
+        34,
+        1057,
+        742
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-PUZZLE",
+      "repository_path": "04-props/educational/prop-educational-puzzle-v1.png",
+      "sha256": "67c41b3e9f34caa3a6e48d41dcb081d677b305ca95dba9abae54172ef2157f8d",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        117,
+        60,
+        1082,
+        740
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-PUZZLE-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-puzzle-bilingual-v1.png",
+      "sha256": "3b572beae2aa71d6814e03427021ae6200dd72f978ffc74252c3abb8fa3421cb",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        220,
+        34,
+        980,
+        742
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-RULER",
+      "repository_path": "04-props/educational/prop-educational-ruler-v1.png",
+      "sha256": "288a496f4b6207fb4af75d3a97f521f5a4c3a5933635ea6b65293574e3043f7c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        100,
+        127,
+        1100,
+        673
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-RULER-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-ruler-bilingual-v1.png",
+      "sha256": "68b70c9f4314a6f124af120708986284ea4a190185f1e4d3c4d669601e0f0ffb",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        120,
+        40,
+        1080,
+        742
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-SCHOOL-BAG",
+      "repository_path": "04-props/educational/prop-educational-school-bag-v1.png",
+      "sha256": "9add1d888ea338bdd3c3154dad855fa7610427f72010f59e599fbc861205f21c",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        284,
+        60,
+        915,
+        740
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-SCHOOL-BAG-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-school-bag-bilingual-v1.png",
+      "sha256": "7a1f8e57d9aa9ba3694adff4d1563034e58411af68c8ff8ad55f34a0de896cac",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        352,
+        34,
+        848,
+        752
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-TEDDY-BEAR",
+      "repository_path": "04-props/educational/prop-educational-teddy-bear-v1.png",
+      "sha256": "b35c7e9894ab3f6edf976a5ec307b46d8577ed37218d251dd4748fc34597358a",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "illustration",
+      "category": "props",
+      "alpha_bounds": [
+        296,
+        60,
+        904,
+        740
+      ]
+    },
+    {
+      "id": "PROP-EDUCATIONAL-TEDDY-BEAR-BILINGUAL",
+      "repository_path": "04-props/educational/prop-educational-teddy-bear-bilingual-v1.png",
+      "sha256": "66c53bc12a233e10a80094698ffe751ffac55e4e18f88ef03c417c083e6fd106",
+      "hash_matches": true,
+      "width": 1200,
+      "height": 800,
+      "dimensions_match": true,
+      "mode": "RGBA",
+      "variant": "bilingual",
+      "category": "props",
+      "alpha_bounds": [
+        334,
+        34,
+        871,
+        752
+      ]
+    }
+  ]
+}
