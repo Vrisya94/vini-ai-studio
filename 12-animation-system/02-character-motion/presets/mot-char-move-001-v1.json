@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 4",
+  "release_gate": "BLOCKED",
+  "document_id": "MOT-CHAR-MOVE-001",
+  "motion_id": "MOT-CHAR-MOVE-001",
+  "title": "Move Horizontal",
+  "description": "Pindah kanan 8% lebar canvas; bukan walking cycle.",
+  "fps": 30,
+  "duration_frames": 45,
+  "duration_seconds": 1.5,
+  "playback": "once",
+  "end_behavior": "hold_terminal",
+  "keyframes": [
+    {
+      "frame": 0,
+      "translate_xy": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "rotation_deg": 0,
+      "opacity": 1,
+      "easing_to_next": "smoothstep"
+    },
+    {
+      "frame": 45,
+      "translate_xy": [
+        0.08,
+        0
+      ],
+      "scale": 1,
+      "rotation_deg": 0,
+      "opacity": 1,
+      "easing_to_next": null
+    }
+  ],
+  "eligible_asset_ids": [
+    "CHAR-001-POSE-001",
+    "CHAR-001-POSE-002",
+    "CHAR-001-POSE-004",
+    "CHAR-001-POSE-006",
+    "CHAR-001-POSE-007",
+    "CHAR-001-POSE-008",
+    "CHAR-001-POSE-009"
+  ],
+  "recommended_asset_ids": [
+    "CHAR-001-POSE-006",
+    "CHAR-001-POSE-009"
+  ],
+  "required_operations": [
+    "translate"
+  ],
+  "allow_offscreen_during_motion": false,
+  "requires_visual_review": true,
+  "approval_status": "Pending",
+  "runtime_status": "NOT_RUN",
+  "audio_trigger": null,
+  "source_geometry": "STEP 3 visible_alpha_bounds; use per-asset pivot",
+  "transform_space": "normalized_canvas_translation",
+  "scope": "whole_sprite"
+}

@@ -1,0 +1,90 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 4",
+  "release_gate": "BLOCKED",
+  "document_id": "MOT-CHAR-CELEBRATE-001",
+  "motion_id": "MOT-CHAR-CELEBRATE-001",
+  "title": "Celebrate",
+  "description": "Dua pantulan kecil dari pose apresiasi.",
+  "fps": 30,
+  "duration_frames": 60,
+  "duration_seconds": 2.0,
+  "playback": "once",
+  "end_behavior": "hold_terminal",
+  "keyframes": [
+    {
+      "frame": 0,
+      "translate_xy": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "rotation_deg": 0,
+      "opacity": 1,
+      "easing_to_next": "smoothstep"
+    },
+    {
+      "frame": 12,
+      "translate_xy": [
+        0,
+        -0.03
+      ],
+      "scale": 1.025,
+      "rotation_deg": 0,
+      "opacity": 1,
+      "easing_to_next": "smoothstep"
+    },
+    {
+      "frame": 30,
+      "translate_xy": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "rotation_deg": 0,
+      "opacity": 1,
+      "easing_to_next": "smoothstep"
+    },
+    {
+      "frame": 42,
+      "translate_xy": [
+        0,
+        -0.02
+      ],
+      "scale": 1.015,
+      "rotation_deg": 0,
+      "opacity": 1,
+      "easing_to_next": "smoothstep"
+    },
+    {
+      "frame": 60,
+      "translate_xy": [
+        0,
+        0
+      ],
+      "scale": 1,
+      "rotation_deg": 0,
+      "opacity": 1,
+      "easing_to_next": null
+    }
+  ],
+  "eligible_asset_ids": [
+    "CHAR-001-POSE-007"
+  ],
+  "recommended_asset_ids": [
+    "CHAR-001-POSE-007"
+  ],
+  "required_operations": [
+    "translate",
+    "uniform_scale",
+    "bounce"
+  ],
+  "allow_offscreen_during_motion": false,
+  "requires_visual_review": true,
+  "approval_status": "Pending",
+  "runtime_status": "NOT_RUN",
+  "audio_trigger": null,
+  "source_geometry": "STEP 3 visible_alpha_bounds; use per-asset pivot",
+  "transform_space": "normalized_canvas_translation",
+  "scope": "whole_sprite"
+}

@@ -1,0 +1,370 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 4",
+  "release_gate": "BLOCKED",
+  "document_id": "VINI-MOT-CHAR-MAP-001",
+  "counts": {
+    "full_body_assets": 10,
+    "pose_assets": 9,
+    "transparent_master": 1,
+    "alignment_reviewed": 0
+  },
+  "records": [
+    {
+      "asset_id": "CHAR-001-POSE-001",
+      "name_en": "Waving",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-waving.png",
+      "source_sha256": "8e7fed4ec32d01efad41fd5a46575971fb36437eac2449291492164173c556a0",
+      "source_size_px": [
+        206,
+        354
+      ],
+      "visible_size_px": [
+        190,
+        340
+      ],
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "eligible_preset_ids": [
+        "MOT-CHAR-IDLE-001",
+        "MOT-CHAR-BOUNCE-001",
+        "MOT-CHAR-ENTER-001",
+        "MOT-CHAR-ENTER-002",
+        "MOT-CHAR-EXIT-001",
+        "MOT-CHAR-EXIT-002",
+        "MOT-CHAR-MOVE-001",
+        "MOT-CHAR-SWAY-001",
+        "MOT-CHAR-POP-001"
+      ],
+      "recommended_preset_ids": [
+        "MOT-CHAR-IDLE-001",
+        "MOT-CHAR-ENTER-001",
+        "MOT-CHAR-ENTER-002",
+        "MOT-CHAR-EXIT-001",
+        "MOT-CHAR-EXIT-002",
+        "MOT-CHAR-SWAY-001",
+        "MOT-CHAR-POP-001"
+      ],
+      "fallback": "static_identity",
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-002",
+      "name_en": "Pointing",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-pointing.png",
+      "source_sha256": "d8ef9259e89d2514eb9345657d0390b35500cad94ee5417bb52689f7cc7c4b92",
+      "source_size_px": [
+        226,
+        354
+      ],
+      "visible_size_px": [
+        210,
+        340
+      ],
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "eligible_preset_ids": [
+        "MOT-CHAR-IDLE-001",
+        "MOT-CHAR-ENTER-001",
+        "MOT-CHAR-ENTER-002",
+        "MOT-CHAR-EXIT-001",
+        "MOT-CHAR-EXIT-002",
+        "MOT-CHAR-MOVE-001",
+        "MOT-CHAR-POP-001"
+      ],
+      "recommended_preset_ids": [],
+      "fallback": "static_identity",
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-003",
+      "name_en": "Reading",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-reading.png",
+      "source_sha256": "c207723db27e6b0f1230a03dc185e295cdd1dd36094abdc467b1f7b31770bcd0",
+      "source_size_px": [
+        183,
+        354
+      ],
+      "visible_size_px": [
+        167,
+        340
+      ],
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "eligible_preset_ids": [],
+      "recommended_preset_ids": [],
+      "fallback": "static_identity",
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-004",
+      "name_en": "Writing",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-writing.png",
+      "source_sha256": "8505ac961678fd877d30f32cfe444329bf8d39585fb3f38d0cd0f6c955fccb6c",
+      "source_size_px": [
+        164,
+        346
+      ],
+      "visible_size_px": [
+        148,
+        336
+      ],
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "eligible_preset_ids": [
+        "MOT-CHAR-IDLE-001",
+        "MOT-CHAR-ENTER-001",
+        "MOT-CHAR-ENTER-002",
+        "MOT-CHAR-EXIT-001",
+        "MOT-CHAR-EXIT-002",
+        "MOT-CHAR-MOVE-001",
+        "MOT-CHAR-POP-001"
+      ],
+      "recommended_preset_ids": [],
+      "fallback": "static_identity",
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-005",
+      "name_en": "Sitting",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-sitting.png",
+      "source_sha256": "eecd2899dd7ca69adefd3b077191e9bdaf09d207e5fae2376a46cfba0d6f5c61",
+      "source_size_px": [
+        211,
+        307
+      ],
+      "visible_size_px": [
+        195,
+        291
+      ],
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "eligible_preset_ids": [],
+      "recommended_preset_ids": [],
+      "fallback": "static_identity",
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-006",
+      "name_en": "Walking",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-walking.png",
+      "source_sha256": "366e399440a04f00f9f4ccc61fbc77a16cd7c9bf2dae5723aa8b7ca7e5c65314",
+      "source_size_px": [
+        202,
+        349
+      ],
+      "visible_size_px": [
+        186,
+        335
+      ],
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "eligible_preset_ids": [
+        "MOT-CHAR-IDLE-001",
+        "MOT-CHAR-ENTER-001",
+        "MOT-CHAR-ENTER-002",
+        "MOT-CHAR-EXIT-001",
+        "MOT-CHAR-EXIT-002",
+        "MOT-CHAR-MOVE-001",
+        "MOT-CHAR-POP-001"
+      ],
+      "recommended_preset_ids": [
+        "MOT-CHAR-MOVE-001"
+      ],
+      "fallback": "static_identity",
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-007",
+      "name_en": "Celebrating",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-celebrating.png",
+      "source_sha256": "daf36420fc00fae89192862c7a23db1b26aa0e625202bbe0b5d9150e7a4b04d2",
+      "source_size_px": [
+        243,
+        314
+      ],
+      "visible_size_px": [
+        227,
+        302
+      ],
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "eligible_preset_ids": [
+        "MOT-CHAR-IDLE-001",
+        "MOT-CHAR-BOUNCE-001",
+        "MOT-CHAR-ENTER-001",
+        "MOT-CHAR-ENTER-002",
+        "MOT-CHAR-EXIT-001",
+        "MOT-CHAR-EXIT-002",
+        "MOT-CHAR-MOVE-001",
+        "MOT-CHAR-SWAY-001",
+        "MOT-CHAR-POP-001",
+        "MOT-CHAR-CELEBRATE-001"
+      ],
+      "recommended_preset_ids": [
+        "MOT-CHAR-BOUNCE-001",
+        "MOT-CHAR-CELEBRATE-001"
+      ],
+      "fallback": "static_identity",
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-008",
+      "name_en": "Thinking",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-thinking.png",
+      "source_sha256": "cd1346b3437013e57377c7c0b84c0352085985184a4fc31d11329fd0d13a2638",
+      "source_size_px": [
+        164,
+        357
+      ],
+      "visible_size_px": [
+        148,
+        341
+      ],
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "eligible_preset_ids": [
+        "MOT-CHAR-IDLE-001",
+        "MOT-CHAR-ENTER-001",
+        "MOT-CHAR-ENTER-002",
+        "MOT-CHAR-EXIT-001",
+        "MOT-CHAR-EXIT-002",
+        "MOT-CHAR-MOVE-001",
+        "MOT-CHAR-POP-001"
+      ],
+      "recommended_preset_ids": [],
+      "fallback": "static_identity",
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-009",
+      "name_en": "Presenting",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+      "source_sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+      "source_size_px": [
+        310,
+        360
+      ],
+      "visible_size_px": [
+        294,
+        345
+      ],
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "eligible_preset_ids": [
+        "MOT-CHAR-IDLE-001",
+        "MOT-CHAR-BOUNCE-001",
+        "MOT-CHAR-ENTER-001",
+        "MOT-CHAR-ENTER-002",
+        "MOT-CHAR-EXIT-001",
+        "MOT-CHAR-EXIT-002",
+        "MOT-CHAR-MOVE-001",
+        "MOT-CHAR-SWAY-001",
+        "MOT-CHAR-POP-001"
+      ],
+      "recommended_preset_ids": [
+        "MOT-CHAR-IDLE-001",
+        "MOT-CHAR-ENTER-001",
+        "MOT-CHAR-ENTER-002",
+        "MOT-CHAR-EXIT-001",
+        "MOT-CHAR-EXIT-002",
+        "MOT-CHAR-MOVE-001",
+        "MOT-CHAR-SWAY-001",
+        "MOT-CHAR-POP-001"
+      ],
+      "fallback": "static_identity",
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "asset_id": "CHAR-001-TRANSPARENT-2D",
+      "name_en": "Transparent Master",
+      "repository_path": "01-characters/CHAR-001/2D/master-2d-transparent.png",
+      "source_sha256": "2f4b474f3a07a387326a675be3c797fc376350b48b7907f48c04e17e888e28e8",
+      "source_size_px": [
+        1086,
+        1448
+      ],
+      "visible_size_px": [
+        591,
+        1403
+      ],
+      "anchor_uv": [
+        0.5,
+        1.0
+      ],
+      "pivot_uv": [
+        0.5,
+        1.0
+      ],
+      "eligible_preset_ids": [],
+      "recommended_preset_ids": [],
+      "fallback": "static_identity",
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    }
+  ],
+  "note": "Conservative proposed subset of STEP 3 eligibility. Reading, Sitting and transparent master stay static in this preset revision. No pose replacement, expression overlay, or rig."
+}

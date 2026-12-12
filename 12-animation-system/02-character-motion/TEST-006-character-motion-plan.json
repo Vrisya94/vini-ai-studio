@@ -1,0 +1,131 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 4",
+  "release_gate": "BLOCKED",
+  "document_id": "VINI-MOT-CHAR-PILOT-001",
+  "status": "Plan Only",
+  "test_id": "TEST-006",
+  "fps": 30,
+  "total_frames": 1350,
+  "protected_pause_frames": [
+    1050,
+    1200
+  ],
+  "scenes": [
+    {
+      "scene_id": "SCENE-001",
+      "start_frame": 0,
+      "end_frame_exclusive": 150,
+      "asset_id": "CHAR-001-POSE-001",
+      "motion_clips": [
+        {
+          "start_frame": 0,
+          "end_frame_exclusive": 120,
+          "motion_id": "MOT-CHAR-IDLE-001",
+          "version": "1.0"
+        }
+      ],
+      "otherwise": "static_identity",
+      "narration_audio_id": "AUD-NAR-002-SC01-ID",
+      "narration_window_frames": [
+        12,
+        138
+      ],
+      "audio_enabled": false,
+      "actual_audio": null
+    },
+    {
+      "scene_id": "SCENE-002",
+      "start_frame": 150,
+      "end_frame_exclusive": 360,
+      "asset_id": "CHAR-001-POSE-009",
+      "motion_clips": [
+        {
+          "start_frame": 150,
+          "end_frame_exclusive": 330,
+          "motion_id": "MOT-CHAR-IDLE-001",
+          "version": "1.0"
+        }
+      ],
+      "otherwise": "static_identity",
+      "narration_audio_id": "AUD-NAR-002-SC02-ID",
+      "narration_window_frames": [
+        162,
+        345
+      ],
+      "audio_enabled": false,
+      "actual_audio": null
+    },
+    {
+      "scene_id": "SCENE-003",
+      "start_frame": 360,
+      "end_frame_exclusive": 660,
+      "asset_id": "CHAR-001-POSE-003",
+      "motion_clips": [],
+      "otherwise": "static_identity",
+      "narration_audio_id": "AUD-NAR-002-SC03-ID",
+      "narration_window_frames": [
+        375,
+        615
+      ],
+      "audio_enabled": false,
+      "actual_audio": null
+    },
+    {
+      "scene_id": "SCENE-004",
+      "start_frame": 660,
+      "end_frame_exclusive": 960,
+      "asset_id": "CHAR-001-POSE-002",
+      "motion_clips": [],
+      "otherwise": "static_identity",
+      "narration_audio_id": "AUD-NAR-002-SC04-ID",
+      "narration_window_frames": [
+        672,
+        915
+      ],
+      "audio_enabled": false,
+      "actual_audio": null
+    },
+    {
+      "scene_id": "SCENE-005",
+      "start_frame": 960,
+      "end_frame_exclusive": 1200,
+      "asset_id": "CHAR-001-POSE-008",
+      "motion_clips": [],
+      "otherwise": "static_identity",
+      "narration_audio_id": "AUD-NAR-002-SC05-ID",
+      "narration_window_frames": [
+        969,
+        1050
+      ],
+      "audio_enabled": false,
+      "actual_audio": null
+    },
+    {
+      "scene_id": "SCENE-006",
+      "start_frame": 1200,
+      "end_frame_exclusive": 1350,
+      "asset_id": "CHAR-001-POSE-007",
+      "motion_clips": [
+        {
+          "start_frame": 1200,
+          "end_frame_exclusive": 1260,
+          "motion_id": "MOT-CHAR-CELEBRATE-001",
+          "version": "1.0"
+        }
+      ],
+      "otherwise": "static_identity",
+      "narration_audio_id": "AUD-NAR-002-SC06-ID",
+      "narration_window_frames": [
+        1206,
+        1335
+      ],
+      "audio_enabled": false,
+      "actual_audio": null
+    }
+  ],
+  "optional_sfx_enabled": false,
+  "music_enabled": false,
+  "actual_outputs": [],
+  "note": "Proposed overlay only; no original scene, audio, or visual manifest changes. No lip sync. Static on SCENE-003, 004, 005 to preserve reading, pointing and answering."
+}
