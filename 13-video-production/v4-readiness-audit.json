@@ -1,0 +1,351 @@
+{
+  "document_id": "VINI-VID-AUDIT-001",
+  "version": "1.0",
+  "status": "PASS",
+  "scope": "Fresh archive audit, PNG decode, historical frame manifest and WebM decode; no new render or audio production",
+  "packages": {
+    "full-master": {
+      "filename": "vini-ai-studio-motion-v4-full.zip",
+      "bytes": 60861817,
+      "sha256": "c369c92b160704ae342325bd869b2abb06b2162a7dd5625020ed493c71bb4065",
+      "files": 680,
+      "manifest_records_verified": 679,
+      "verifier": {
+        "status": "PASS",
+        "edition": "full-master",
+        "total_files": 680,
+        "manifest_sha256": "65610d21b75a70e533549d14fbd7c3e4fa9675fb1fb69a014a50f7c8e32dc2db",
+        "source_files_preserved_verified": 664,
+        "original_png_verified": 282,
+        "external_png_required": 0,
+        "audio_ids": 404,
+        "motion_ids": 36,
+        "templates": 8,
+        "previous_animation_files": 222,
+        "render_ready_asset_bytes": true,
+        "release_gate": "BLOCKED"
+      }
+    },
+    "cloud-lite": {
+      "filename": "vini-ai-studio-motion-v4-lite.zip",
+      "bytes": 1203292,
+      "sha256": "1f0c86e632fa6ff8cdc98219b2e725f91a077b39cf150a6f55c3fb1958ab051f",
+      "files": 398,
+      "manifest_records_verified": 397,
+      "verifier": {
+        "status": "PASS",
+        "edition": "cloud-lite",
+        "total_files": 398,
+        "manifest_sha256": "9c338906584e9ad5b31ddb255a58109ee6207f80a7e1cb727b69e86603913159",
+        "source_files_preserved_verified": 382,
+        "original_png_verified": 0,
+        "external_png_required": 282,
+        "audio_ids": 404,
+        "motion_ids": 36,
+        "templates": 8,
+        "previous_animation_files": 222,
+        "render_ready_asset_bytes": false,
+        "release_gate": "BLOCKED"
+      }
+    }
+  },
+  "reconstructed_archive_files": 679,
+  "animation_files": 237,
+  "animation_direct_items": 33,
+  "visual": {
+    "decoded": 282,
+    "collections": 11,
+    "category_counts": {
+      "background": 9,
+      "character": 20,
+      "educational_graphics": 229,
+      "props": 24
+    }
+  },
+  "audio": {
+    "count": 404,
+    "categories": {
+      "voice": 24,
+      "narration": 34,
+      "pronunciation": 324,
+      "sfx": 16,
+      "music": 6
+    },
+    "actual_files": 0,
+    "approved": 0,
+    "rights_records": 0
+  },
+  "motion": {
+    "count": 36,
+    "categories": {
+      "character": 10,
+      "object": 10,
+      "camera": 8,
+      "transition": 8
+    },
+    "templates": 8
+  },
+  "pilot": {
+    "frames": 1350,
+    "fps": 30,
+    "duration_seconds": 45,
+    "batches": 12,
+    "historical_pause_manifest_unique_hashes": 1,
+    "protected_frames": 150,
+    "protected_samples": 240000,
+    "narration_budget_samples": 1603200,
+    "narration_cues": [
+      {
+        "audio_id": "AUD-NAR-002-SC01-ID",
+        "frame_window": [
+          12,
+          138
+        ],
+        "sample_window": [
+          19200,
+          220800
+        ],
+        "budget_seconds": 4.2
+      },
+      {
+        "audio_id": "AUD-NAR-002-SC02-ID",
+        "frame_window": [
+          162,
+          345
+        ],
+        "sample_window": [
+          259200,
+          552000
+        ],
+        "budget_seconds": 6.1
+      },
+      {
+        "audio_id": "AUD-NAR-002-SC03-ID",
+        "frame_window": [
+          375,
+          615
+        ],
+        "sample_window": [
+          600000,
+          984000
+        ],
+        "budget_seconds": 8.0
+      },
+      {
+        "audio_id": "AUD-NAR-002-SC04-ID",
+        "frame_window": [
+          672,
+          915
+        ],
+        "sample_window": [
+          1075200,
+          1464000
+        ],
+        "budget_seconds": 8.1
+      },
+      {
+        "audio_id": "AUD-NAR-002-SC05-ID",
+        "frame_window": [
+          969,
+          1050
+        ],
+        "sample_window": [
+          1550400,
+          1680000
+        ],
+        "budget_seconds": 2.7
+      },
+      {
+        "audio_id": "AUD-NAR-002-SC06-ID",
+        "frame_window": [
+          1206,
+          1335
+        ],
+        "sample_window": [
+          1929600,
+          2136000
+        ],
+        "budget_seconds": 4.3
+      }
+    ],
+    "optional_sfx": 3,
+    "preview_probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 960,
+          "height": 540,
+          "avg_frame_rate": "30/1",
+          "nb_read_frames": "1350"
+        }
+      ],
+      "format": {
+        "duration": "45.000000"
+      }
+    },
+    "source_png_sequence_redecoded": "NOT_RUN"
+  },
+  "runtime": {
+    "os": "Linux",
+    "python": "3.13.5",
+    "pillow": "12.3.0",
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe_available": true,
+    "libx264_listed": true,
+    "aac_listed": true,
+    "encoding_test": "NOT_RUN",
+    "cloud_deployment": "NOT_RUN",
+    "macbook_runtime": "NOT_RUN"
+  },
+  "negative_tests": [
+    "changed manifest member",
+    "missing member",
+    "extra member",
+    "wrong fps",
+    "wrong sample rate",
+    "batch gap",
+    "cue crosses pause",
+    "one sample mismatch",
+    "audio activation"
+  ],
+  "baseline_compatibility": {
+    "version": "4.0",
+    "design": "Hybrid Cloud-Based Production",
+    "full": {
+      "bundled_png": 282,
+      "requires_external_asset_root": false
+    },
+    "lite": {
+      "bundled_png": 0,
+      "asset_catalog": 282,
+      "requires_hydration_for_generator_renderer": true
+    },
+    "runtime": {
+      "python_tested": "3.13.5",
+      "pillow_tested": "12.3.0",
+      "os_tested": "Linux",
+      "font": "explicit authorized file; not bundled",
+      "network_required": false,
+      "cloud_enabled": false,
+      "max_frames_per_job": 120,
+      "decoded_asset_cache_bytes": 67108864,
+      "fps": 30,
+      "profiles": {
+        "lite": [
+          960,
+          540
+        ],
+        "standard": [
+          1280,
+          720
+        ],
+        "full_hd": [
+          1920,
+          1080
+        ]
+      }
+    },
+    "supported": [
+      "STEP10 pilot schema",
+      "STEP11 deterministic brief/plan schema",
+      "QCSession silent RGB PNG",
+      "Number Learning panel",
+      "existing 8 template profiles"
+    ],
+    "not_supported": [
+      "arbitrary 36-preset production scheduling",
+      "scheduled two-scene transitions",
+      "independent limb animation",
+      "3D rig",
+      "lip sync",
+      "actual audio mixing",
+      "final subtitles",
+      "final MP4 export",
+      "automatic private repository retrieval"
+    ],
+    "external_platform_upload": "NOT_RUN",
+    "cloud_deployment": "NOT_RUN",
+    "macbook_runtime": "NOT_RUN",
+    "release_gate": "BLOCKED"
+  },
+  "baseline_release": {
+    "version": "4.0",
+    "release_gate": "BLOCKED",
+    "scope": "technical draft packaging, not publication",
+    "step14_evidence": {
+      "document_id": "VINI-MOT-PILOT-ACCEPT-001",
+      "version": "1.0",
+      "technical_status": "PASS",
+      "owner_visual_review": "REVIEW",
+      "release_gate": "BLOCKED",
+      "checks": {
+        "source_integrity": "PASS",
+        "frame_sequence": "PASS",
+        "numeric_motion_continuity": "PASS",
+        "pixel_difference_inventory": "PASS",
+        "protected_pause_png": "PASS",
+        "preview_decode": "PASS",
+        "contact_sheet_sample_review": "REVIEW",
+        "full_motion_human_review": "REVIEW",
+        "font_license_review": "REVIEW",
+        "actual_audio_rights_and_qc": "BLOCKED",
+        "final_subtitles": "NOT_RUN",
+        "mixed_audio_silence": "NOT_RUN",
+        "external_cloud_deployment": "NOT_RUN",
+        "macbook_benchmark": "NOT_RUN",
+        "final_mp4_export": "NOT_RUN"
+      },
+      "observations": [
+        "Contact sheet shows Kaysan in all six scenes except final intentional cream frame.",
+        "Scene 004 places lowercase a near apple; review on intended device.",
+        "Scene 003 and 005 are intentionally static; no lip sync or independent limb motion.",
+        "Draft silent preview cannot establish narration alignment or final educational pacing."
+      ],
+      "owner_approval": null,
+      "runtime": {
+        "python": "3.13.5",
+        "pillow": "12.3.0",
+        "os": "linux",
+        "completed_batch_wall_seconds": 45.794,
+        "validation_wall_seconds": 22.803,
+        "resumed_runtime": {
+          "font_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+          "cache_peak_bytes": 23121936,
+          "loaded_assets": [
+            "BG-INDOOR-EDUCATIONAL-STUDIO",
+            "BG-INDOOR-PLAYROOM",
+            "CHAR-001-POSE-002",
+            "CHAR-001-POSE-003",
+            "CHAR-001-POSE-007",
+            "CHAR-001-POSE-008",
+            "GFX-ALPHABET-A",
+            "GFX-FRUIT-APPLE",
+            "PROP-EDUCATIONAL-BOOK"
+          ],
+          "wall_seconds": 13.644,
+          "peak_rss_platform_units": 161596,
+          "platform": "linux",
+          "scope": "batches 6–12 only"
+        },
+        "full_run_peak_rss": "NOT_MEASURED because initial run was interrupted",
+        "initial_execution": "Timed out after batches 1–5 and partial batch 6; incomplete batch 6 regenerated. All completed outputs validated."
+      }
+    },
+    "audio_actual": 0,
+    "audio_approved": 0,
+    "remaining": [
+      "human visual/educational review including scene 004 lowercase a",
+      "font license and scope review",
+      "authorized actual audio and rights/QC",
+      "word alignment, final subtitles, mixing and silence checks",
+      "external execution environment authorization, eligibility and deployment tests",
+      "final output QC and approval"
+    ],
+    "next_stage": "TAHAP 27 — final audio/video production development; not started"
+  },
+  "release_gate": "BLOCKED",
+  "live_github": "NOT_RUN"
+}

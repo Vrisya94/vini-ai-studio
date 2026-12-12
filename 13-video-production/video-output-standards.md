@@ -1,0 +1,9 @@
+# Video Output Standards v1.0 — planned implementation
+
+- Landscape 16:9, design 1920×1080; Lite 960×540 default, Standard 1280×720, Full HD 1920×1080. CFR 30 FPS, frame indices [0,1350) for TEST-006. 45 seconds. Original scene boundaries 0,150,360,660,960,1200,1350.
+- Audio master WAV linear PCM signed 24-bit, 48,000 Hz; speech mono, final mix stereo. Speech master peak <= -3 dBFS. Source retained; no fake upmix of speech assets. Final mix house target -16 LUFS integrated ±2 LU, true peak <= -1 dBTP, no clipping. Measure, do not substitute RMS/sample peak for LUFS/true peak. Listening review required.
+- 1,600 audio sample frames per video frame; 2,160,000 sample frames/channel for 45 s. Pause [1050,1200) frames = [1,680,000,1,920,000) samples. No narration, music, effects, ambience, new subtitle or motion during pause. PCM exact silence; decoded AAC must be checked for encoder artifacts separately, tolerance not yet approved.
+- Pilot six original narration windows remain unchanged: 0.4–4.6, 5.4–11.5, 12.5–20.5, 22.4–30.5, 32.3–35, 40.2–44.5 s; total 33.4 s. SFX/music optional, disabled for first pilot. If speech exceeds budget, request revised recording/script or versioned timeline review; no automatic speed-up/truncation.
+- Planned MP4 H.264 + AAC, yuv420p, 48 kHz, 192 kbps AAC initial target. Encoding capability and playback must be tested in future steps. Video bitrate/quality chosen after tests, not guaranteed file size. WAV master at 45 s stereo 24-bit = 12,960,000 payload bytes (header excluded).
+- SRT and VTT separate, UTF-8, ordered nonoverlapping cues, measured timing; burn-in optional after safe-area/font review. Never label draft timing as measured alignment.
+- Draft deliverables: MP4, WAV, SRT, VTT, production manifest and QC reports. No claim of final publishing compatibility or rights until evidence reviewed.

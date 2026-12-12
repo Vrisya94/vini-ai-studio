@@ -1,0 +1,164 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 27 — STEP 1",
+  "release_gate": "BLOCKED",
+  "document_id": "VINI-VID-CFG-001",
+  "owner_roadmap_approved": true,
+  "development_mode": "Hybrid Cloud-Based Production",
+  "local_installation_required": false,
+  "external_cloud_enabled": false,
+  "provider": null,
+  "network_access": false,
+  "source_edition": "v4.0",
+  "source_commit": null,
+  "live_repository_verified": false,
+  "profiles": {
+    "lite": [
+      960,
+      540
+    ],
+    "standard": [
+      1280,
+      720
+    ],
+    "full_hd": [
+      1920,
+      1080
+    ]
+  },
+  "design_canvas": [
+    1920,
+    1080
+  ],
+  "default_profile": "lite",
+  "fps": 30,
+  "sample_rate": 48000,
+  "samples_per_video_frame": 1600,
+  "pilot": {
+    "test_id": "TEST-006",
+    "duration_seconds": 45,
+    "total_frames": 1350,
+    "total_audio_sample_frames": 2160000,
+    "scene_boundaries_frames": [
+      0,
+      150,
+      360,
+      660,
+      960,
+      1200,
+      1350
+    ],
+    "protected_pause_frames": [
+      1050,
+      1200
+    ],
+    "protected_silence_samples": [
+      1680000,
+      1920000
+    ],
+    "narration_cues": [
+      {
+        "audio_id": "AUD-NAR-002-SC01-ID",
+        "frame_window": [
+          12,
+          138
+        ],
+        "sample_window": [
+          19200,
+          220800
+        ],
+        "budget_seconds": 4.2
+      },
+      {
+        "audio_id": "AUD-NAR-002-SC02-ID",
+        "frame_window": [
+          162,
+          345
+        ],
+        "sample_window": [
+          259200,
+          552000
+        ],
+        "budget_seconds": 6.1
+      },
+      {
+        "audio_id": "AUD-NAR-002-SC03-ID",
+        "frame_window": [
+          375,
+          615
+        ],
+        "sample_window": [
+          600000,
+          984000
+        ],
+        "budget_seconds": 8.0
+      },
+      {
+        "audio_id": "AUD-NAR-002-SC04-ID",
+        "frame_window": [
+          672,
+          915
+        ],
+        "sample_window": [
+          1075200,
+          1464000
+        ],
+        "budget_seconds": 8.1
+      },
+      {
+        "audio_id": "AUD-NAR-002-SC05-ID",
+        "frame_window": [
+          969,
+          1050
+        ],
+        "sample_window": [
+          1550400,
+          1680000
+        ],
+        "budget_seconds": 2.7
+      },
+      {
+        "audio_id": "AUD-NAR-002-SC06-ID",
+        "frame_window": [
+          1206,
+          1335
+        ],
+        "sample_window": [
+          1929600,
+          2136000
+        ],
+        "budget_seconds": 4.3
+      }
+    ],
+    "audio_enabled": false,
+    "sfx_enabled": false,
+    "music_enabled": false,
+    "subtitle_enabled": false,
+    "actual_outputs": []
+  },
+  "planned_runtime": {
+    "max_frames_per_batch": 120,
+    "decoded_cache_bytes": 67108864,
+    "max_world_buffers": 2,
+    "resource_preflight_required": true,
+    "job_disk_limit_bytes": null,
+    "job_time_limit_seconds": null,
+    "limits_status": "STEP 2 pending",
+    "font_file": "explicit authorized file"
+  },
+  "planned_export": {
+    "container": "mp4",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "pixel_format": "yuv420p",
+    "audio_bitrate_kbps": 192,
+    "master_audio_format": "WAV PCM signed 24-bit",
+    "speech_channels": 1,
+    "mix_channels": 2,
+    "loudness_target_lufs": -16,
+    "loudness_tolerance_lu": 2,
+    "true_peak_max_dbtp": -1,
+    "encoding_status": "NOT_RUN"
+  },
+  "publication_enabled": false
+}

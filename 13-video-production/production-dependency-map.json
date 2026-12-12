@@ -1,0 +1,149 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 27 — STEP 1",
+  "release_gate": "BLOCKED",
+  "document_id": "VINI-VID-DEP-001",
+  "nodes": [
+    {
+      "step": 1,
+      "name": "Production Audit & Video Architecture",
+      "depends_on": [],
+      "deliverables": "Audit ZIP, source snapshot, baseline, gap, dependency map, standar video",
+      "acceptance": "Checksum dan inventaris cocok; seluruh blocker dicatat; tanpa perubahan v4.",
+      "status": "TECHNICAL_PASS"
+    },
+    {
+      "step": 2,
+      "name": "Authorized Execution & Runtime System",
+      "depends_on": [
+        1
+      ],
+      "deliverables": "Capability probe, job manifest, verified staging, batas sumber daya, cleanup",
+      "acceptance": "Fixture encode/decode kecil di runtime berizin; batas disk dan kegagalan teruji. Provider eksternal opsional.",
+      "status": "PLANNED"
+    },
+    {
+      "step": 3,
+      "name": "Audio Import, Rights & Asset Management",
+      "depends_on": [
+        2
+      ],
+      "deliverables": "Import register, rights preflight, validator, derivative lineage",
+      "acceptance": "Fixture valid/invalid teruji; file produksi ditolak tanpa hak dan review; bukti privat tetap di luar GitHub.",
+      "status": "PLANNED"
+    },
+    {
+      "step": 4,
+      "name": "Audio Processing Engine",
+      "depends_on": [
+        3
+      ],
+      "deliverables": "WAV read, conversion, trim, level, report",
+      "acceptance": "Fixture sintetis teruji; original dipertahankan; tidak memotong suku kata secara otomatis.",
+      "status": "PLANNED"
+    },
+    {
+      "step": 5,
+      "name": "Actual Kaysan Narration Production",
+      "depends_on": [
+        3,
+        4
+      ],
+      "deliverables": "Enam narasi TEST-006, QC pengucapan dan rights",
+      "acceptance": "Enam audio aktual berizin, format, durasi, listening review; jika belum ada, BLOCKED. Fixture bukan narasi.",
+      "status": "PLANNED"
+    },
+    {
+      "step": 6,
+      "name": "Narration Timing & Audio–Motion Alignment",
+      "depends_on": [
+        5
+      ],
+      "deliverables": "Measured narration timing, word anchors, conflict checks",
+      "acceptance": "Semua cue masuk budget atau revisi versi yang disetujui; pause 35–40 terlindungi.",
+      "status": "PLANNED"
+    },
+    {
+      "step": 7,
+      "name": "Final Subtitle Production System",
+      "depends_on": [
+        6
+      ],
+      "deliverables": "SRT, VTT, segmentation, font/slot review",
+      "acceptance": "Teks dan waktu sesuai ucapan, readable di resolusi target; tanpa bocor jawaban.",
+      "status": "PLANNED"
+    },
+    {
+      "step": 8,
+      "name": "Audio Mixing & Mastering Engine",
+      "depends_on": [
+        4,
+        6
+      ],
+      "deliverables": "Mix WAV stereo, loudness/true peak, silence check",
+      "acceptance": "Master 2.160.000 sample frame/channel untuk pilot 45 s; target house LUFS/true peak dan silence lolos; listening review.",
+      "status": "PLANNED"
+    },
+    {
+      "step": 9,
+      "name": "Video Encoding & MP4 Export Engine",
+      "depends_on": [
+        2,
+        7,
+        8
+      ],
+      "deliverables": "H.264/AAC MP4, mux, SRT/VTT terpisah, opsi burn-in",
+      "acceptance": "Decode hasil aktual; 1.350 frame 30 FPS, A/V timing dan audio decode diperiksa.",
+      "status": "PLANNED"
+    },
+    {
+      "step": 10,
+      "name": "Final Video Quality Control",
+      "depends_on": [
+        9
+      ],
+      "deliverables": "Register VIDQC, integritas, playback, A/V, subtitle, loudness, silence, rights",
+      "acceptance": "Automated checks, human review dan rights dipisahkan; release fail-closed.",
+      "status": "PLANNED"
+    },
+    {
+      "step": 11,
+      "name": "TEST-006 Final Video Production Pilot",
+      "depends_on": [
+        10
+      ],
+      "deliverables": "Video draft 45 s, WAV, SRT, VTT, report",
+      "acceptance": "Semua input aktual sah; decode video/audio, alignment, pause, educational review. Jika audio belum tersedia, pilot final BLOCKED.",
+      "status": "PLANNED"
+    },
+    {
+      "step": 12,
+      "name": "Custom Skill v5.0 Video Production Edition",
+      "depends_on": [
+        11
+      ],
+      "deliverables": "Full Master, Cloud Lite, SKILL, manifests, migration",
+      "acceptance": "Verifier, runtime regression, lisensi redistribusi; bila pilot belum selesai, hanya technical draft, bukan release final.",
+      "status": "PLANNED"
+    }
+  ],
+  "edge_semantics": "depends_on: production prerequisites; fixture work can proceed separately but never substitutes for actual input or review",
+  "baseline_inputs": [
+    "12-animation-system/07-motion-timeline/TEST-006-synchronized-production-plan.json",
+    "12-animation-system/09-animation-engine/qc_frame_renderer.py",
+    "12-animation-system/10-animation-testing/pilot/final-pilot-render-plan.json",
+    "05-audio/audio-asset-index.json",
+    "05-audio/audio-rights-register.json",
+    "10-asset-index/master-asset-index.json"
+  ],
+  "planned_data_flow": [
+    "verified source",
+    "production brief/plan",
+    "visual frame sequence + authorized audio import",
+    "measured alignment + subtitles",
+    "master WAV",
+    "MP4 mux",
+    "decoded QC + human review",
+    "separate release approval"
+  ]
+}

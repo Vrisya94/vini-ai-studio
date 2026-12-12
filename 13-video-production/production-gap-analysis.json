@@ -1,0 +1,99 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 27 — STEP 1",
+  "release_gate": "BLOCKED",
+  "document_id": "VINI-VID-GAP-001",
+  "gaps": [
+    {
+      "gap_id": "GAP-01",
+      "component": "External runtime/job contract",
+      "status": "NOT_RUN",
+      "target_step": 2,
+      "reason": "No provider selected; capability listing is not deployment."
+    },
+    {
+      "gap_id": "GAP-02",
+      "component": "Audio import and rights",
+      "status": "BLOCKED",
+      "target_step": 3,
+      "reason": "404 Planned, no files, rights records 0."
+    },
+    {
+      "gap_id": "GAP-03",
+      "component": "Audio processing",
+      "status": "PLANNED",
+      "target_step": 4,
+      "reason": "Fixture testing must precede real import."
+    },
+    {
+      "gap_id": "GAP-04",
+      "component": "Six actual pilot narrations",
+      "status": "BLOCKED",
+      "target_step": 5,
+      "reason": "Rights, actual WAV and listening approval required."
+    },
+    {
+      "gap_id": "GAP-05",
+      "component": "Word-level alignment",
+      "status": "NOT_RUN",
+      "target_step": 6,
+      "reason": "Apple appears at 23 s; spoken word timing unknown."
+    },
+    {
+      "gap_id": "GAP-06",
+      "component": "Final subtitle layout",
+      "status": "NOT_RUN",
+      "target_step": 7,
+      "reason": "Draft only; no final slot or burn-in."
+    },
+    {
+      "gap_id": "GAP-07",
+      "component": "Mix and mastering",
+      "status": "NOT_RUN",
+      "target_step": 8,
+      "reason": "No actual mix, loudness or true peak."
+    },
+    {
+      "gap_id": "GAP-08",
+      "component": "MP4 H.264/AAC encode",
+      "status": "NOT_RUN",
+      "target_step": 9,
+      "reason": "Encoder names listed; no encoding test in STEP 1."
+    },
+    {
+      "gap_id": "GAP-09",
+      "component": "Final video QC",
+      "status": "NOT_RUN",
+      "target_step": 10,
+      "reason": "Separate machine and human gates; VIDQC namespace."
+    },
+    {
+      "gap_id": "GAP-10",
+      "component": "Narrated video pilot",
+      "status": "BLOCKED",
+      "target_step": 11,
+      "reason": "45 s silent WebM is not narrated final."
+    },
+    {
+      "gap_id": "GAP-11",
+      "component": "v5 distribution",
+      "status": "PLANNED",
+      "target_step": 12,
+      "reason": "Rights to redistribute masters separate from video use."
+    },
+    {
+      "gap_id": "GAP-12",
+      "component": "Human educational and font review",
+      "status": "REVIEW",
+      "target_step": 10,
+      "reason": "Scene 004 lowercase a near apple; font license and pacing review."
+    },
+    {
+      "gap_id": "GAP-13",
+      "component": "Full arbitrary motion / two-scene schedule / lip sync / portrait",
+      "status": "OUT_OF_SCOPE",
+      "target_step": null,
+      "reason": "Retain v4 limitations; not required for baseline v5 pilot."
+    }
+  ]
+}
