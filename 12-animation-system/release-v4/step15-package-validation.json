@@ -1,0 +1,168 @@
+{
+  "document_id": "VINI-MOT-V4-PACKAGE-VALID-001",
+  "version": "4.0",
+  "status": "PASS",
+  "scope": "archive integration, extracted package verification and sampled runtime regression; not live GitHub or hosted skill platform",
+  "source_archive_count": 15,
+  "previous_animation_files": 222,
+  "new_repository_files": 15,
+  "expected_repository_animation_files": 237,
+  "expected_direct_items": 33,
+  "previous_paths_overwritten": 0,
+  "source_files": 664,
+  "original_png": 282,
+  "audio_ids": 404,
+  "motion_presets": 36,
+  "templates": 8,
+  "distribution": {
+    "full-master": {
+      "filename": "vini-ai-studio-motion-v4-full.zip",
+      "bytes": 60861817,
+      "sha256": "c369c92b160704ae342325bd869b2abb06b2162a7dd5625020ed493c71bb4065",
+      "files": 680,
+      "uncompressed_bytes": 69914339,
+      "manifest_sha256": "65610d21b75a70e533549d14fbd7c3e4fa9675fb1fb69a014a50f7c8e32dc2db",
+      "extracted_verification": "PASS"
+    },
+    "cloud-lite": {
+      "filename": "vini-ai-studio-motion-v4-lite.zip",
+      "bytes": 1203292,
+      "sha256": "1f0c86e632fa6ff8cdc98219b2e725f91a077b39cf150a6f55c3fb1958ab051f",
+      "files": 398,
+      "uncompressed_bytes": 8437894,
+      "manifest_sha256": "9c338906584e9ad5b31ddb255a58109ee6207f80a7e1cb727b69e86603913159",
+      "extracted_verification": "PASS"
+    }
+  },
+  "runtime_tests": {
+    "full": {
+      "status": "PASS",
+      "edition": "full-master",
+      "total_files": 680,
+      "manifest_sha256": "65610d21b75a70e533549d14fbd7c3e4fa9675fb1fb69a014a50f7c8e32dc2db",
+      "source_files_preserved_verified": 664,
+      "original_png_verified": 282,
+      "external_png_required": 0,
+      "audio_ids": 404,
+      "motion_ids": 36,
+      "templates": 8,
+      "previous_animation_files": 222,
+      "render_ready_asset_bytes": true,
+      "release_gate": "BLOCKED"
+    },
+    "lite": {
+      "status": "PASS",
+      "edition": "cloud-lite",
+      "total_files": 398,
+      "manifest_sha256": "9c338906584e9ad5b31ddb255a58109ee6207f80a7e1cb727b69e86603913159",
+      "source_files_preserved_verified": 382,
+      "original_png_verified": 0,
+      "external_png_required": 282,
+      "audio_ids": 404,
+      "motion_ids": 36,
+      "templates": 8,
+      "previous_animation_files": 222,
+      "render_ready_asset_bytes": false,
+      "release_gate": "BLOCKED"
+    },
+    "hydrated": {
+      "status": "PASS",
+      "edition": "hydrated-runtime",
+      "total_files": 680,
+      "manifest_sha256": "8a718a4c57cc7fe9b9d136a38aa1f334ad9898e4bcbc45d4eb1e5595d249332c",
+      "source_files_preserved_verified": 664,
+      "original_png_verified": 282,
+      "external_png_required": 0,
+      "audio_ids": 404,
+      "motion_ids": 36,
+      "templates": 8,
+      "previous_animation_files": 222,
+      "render_ready_asset_bytes": true,
+      "release_gate": "BLOCKED"
+    },
+    "full_runtime": {
+      "status": "PASS",
+      "plans_regenerated": 8,
+      "pilot_pixel_matches": 9,
+      "template_render_samples": 8,
+      "render_calls": 17,
+      "pixels": {
+        "pilot-0": "1ff1d91c1c050a59e41a15e052736c6ac1581eb812f85b6c1836f9ffb6a8d372",
+        "pilot-270": "0ddfe83daf9f172e502feda5a6961e987945d37214f2132a5ee9adf953841df8",
+        "pilot-450": "c6a632f948cbf615223015d0f00d4b86bc1905793a7969f3cd1a3bb82d3a7373",
+        "pilot-689": "bf097b7a2a584757728d9cc38695474df706bb2c09c1e04fa814d4c666005aaf",
+        "pilot-690": "9adc29f72ec9a3584f22683ec2a804ab3f199c1c01d84e50c185bcd3cc6c4260",
+        "pilot-1050": "18e357dccc979118689092e1b7e9eeca44f863cf4646548a616dc911693eeaff",
+        "pilot-1199": "18e357dccc979118689092e1b7e9eeca44f863cf4646548a616dc911693eeaff",
+        "pilot-1200": "f14f9667618ec113025e4da43c479283736f4529cb77ff20fbcae823720513c6",
+        "pilot-1349": "6b6ccf0af0f6f27c0d398e7cc82cc2add055d39aaa03a097429ce52c40cca1e7",
+        "TPL-ANIM-ALPHABET-001": "5f60998f737c22b1dbe2fe86b58f679a82f82b4bfd716a738e5ec152086aa0c6",
+        "TPL-ANIM-NUMBER-001": "c42c035c212b7396e17ab316e642bd462376ceae48131e7641aa66d39e16227e",
+        "TPL-ANIM-VOCABULARY-001": "f84fb8f3d3da1c866a9c9ba203e5a49746ab8f7c7b623ecb3473fd393947a131",
+        "TPL-ANIM-COLOR-SHAPE-001": "7a83905a6440ef3bb7b1af88466452fee6d10a5cff2ca2bf079af42c17bcdcbb",
+        "TPL-ANIM-STORYBOOK-001": "96adab2079a6950f128ff4555823b759f53e7c7c12cdc29aeb31035296768495",
+        "TPL-ANIM-QUIZ-001": "ac3b395af9c11dbe737605a19c79fc17ac6abb1d855ea9611609c23c5555bfbb",
+        "TPL-ANIM-PRESENTATION-001": "ceeff10137304482b298b743b730b36d27c9c0e41f3ee02afc81850b82a9fbc7",
+        "TPL-ANIM-SHORT-001": "57621b0265d134ab57d2b6adef77d57842b0646a38c3dbf70cdb6beebe8560e1"
+      },
+      "font_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+      "cache_peak_bytes": 37384060
+    },
+    "hydrated_runtime": {
+      "status": "PASS",
+      "plans_regenerated": 8,
+      "pilot_pixel_matches": 9,
+      "template_render_samples": 8,
+      "render_calls": 17,
+      "pixels": {
+        "pilot-0": "1ff1d91c1c050a59e41a15e052736c6ac1581eb812f85b6c1836f9ffb6a8d372",
+        "pilot-270": "0ddfe83daf9f172e502feda5a6961e987945d37214f2132a5ee9adf953841df8",
+        "pilot-450": "c6a632f948cbf615223015d0f00d4b86bc1905793a7969f3cd1a3bb82d3a7373",
+        "pilot-689": "bf097b7a2a584757728d9cc38695474df706bb2c09c1e04fa814d4c666005aaf",
+        "pilot-690": "9adc29f72ec9a3584f22683ec2a804ab3f199c1c01d84e50c185bcd3cc6c4260",
+        "pilot-1050": "18e357dccc979118689092e1b7e9eeca44f863cf4646548a616dc911693eeaff",
+        "pilot-1199": "18e357dccc979118689092e1b7e9eeca44f863cf4646548a616dc911693eeaff",
+        "pilot-1200": "f14f9667618ec113025e4da43c479283736f4529cb77ff20fbcae823720513c6",
+        "pilot-1349": "6b6ccf0af0f6f27c0d398e7cc82cc2add055d39aaa03a097429ce52c40cca1e7",
+        "TPL-ANIM-ALPHABET-001": "5f60998f737c22b1dbe2fe86b58f679a82f82b4bfd716a738e5ec152086aa0c6",
+        "TPL-ANIM-NUMBER-001": "c42c035c212b7396e17ab316e642bd462376ceae48131e7641aa66d39e16227e",
+        "TPL-ANIM-VOCABULARY-001": "f84fb8f3d3da1c866a9c9ba203e5a49746ab8f7c7b623ecb3473fd393947a131",
+        "TPL-ANIM-COLOR-SHAPE-001": "7a83905a6440ef3bb7b1af88466452fee6d10a5cff2ca2bf079af42c17bcdcbb",
+        "TPL-ANIM-STORYBOOK-001": "96adab2079a6950f128ff4555823b759f53e7c7c12cdc29aeb31035296768495",
+        "TPL-ANIM-QUIZ-001": "ac3b395af9c11dbe737605a19c79fc17ac6abb1d855ea9611609c23c5555bfbb",
+        "TPL-ANIM-PRESENTATION-001": "ceeff10137304482b298b743b730b36d27c9c0e41f3ee02afc81850b82a9fbc7",
+        "TPL-ANIM-SHORT-001": "57621b0265d134ab57d2b6adef77d57842b0646a38c3dbf70cdb6beebe8560e1"
+      },
+      "font_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+      "cache_peak_bytes": 37384060
+    },
+    "lite_runtime": {
+      "status": "EXPECTED_REJECTION",
+      "missing_asset": "[Errno 2] No such file or directory: '/tmp/vini15build/lite/03-backgrounds/environments/bg-indoor-classroom-v1.png'"
+    },
+    "negative_cases": {
+      "modified_skill": "size mismatch SKILL.md",
+      "unexpected_file": "file membership mismatch missing=[] extra=['unexpected.txt']",
+      "missing_file": "file membership mismatch missing=['README.md'] extra=[]",
+      "missing_external_png": "missing/unsafe file 03-backgrounds/environments/bg-indoor-classroom-v1.png",
+      "existing_destination": "destination must be new, parent must exist",
+      "modified_external_png": "hash mismatch 03-backgrounds/environments/bg-indoor-classroom-v1.png"
+    },
+    "full_lite_pixel_match": true
+  },
+  "prior_pilot": {
+    "frames": 1350,
+    "seconds": 45,
+    "preview_sha256": "2be6f588a13da8a2e625fae7a40a3d2139481f7989aa7b14aa922f6e4f81e4ee",
+    "preview_bytes_verified": true,
+    "contact_sheet_bytes_verified": true,
+    "full_sequence_rerendered_in_step15": false
+  },
+  "release_gate": "BLOCKED",
+  "notes": [
+    "Four historical v3 root documents copied byte-for-byte to references/v3-root-snapshot in standalone packages. All other original files kept at original paths; Lite intentionally omits 282 PNG bytes.",
+    "Distribution manifests and this report are delta-only. Package verifier checks immutable extracted packages, not the live repository.",
+    "Full and hydrated Lite each regenerated eight plans and rendered nine pilot and eight template samples. No new full 1350-frame render.",
+    "No actual audio, font files, video, cloud activation, platform upload or final MP4 included."
+  ]
+}

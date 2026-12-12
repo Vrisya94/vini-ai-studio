@@ -1,0 +1,18 @@
+{
+  "version": "4.0",
+  "asset_catalog_path": "10-asset-index/master-asset-index.json",
+  "catalog_sha256": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+  "asset_count": 282,
+  "bundled_lite_png": 0,
+  "mode": "authorized filesystem staging only",
+  "network_enabled": false,
+  "credentials_required_by_code": false,
+  "source_root": "authorized directory containing exact repository-relative PNG paths",
+  "validation": [
+    "regular non-symlink file under source root",
+    "match path, byte count, SHA-256, PNG signature and IHDR dimensions"
+  ],
+  "on_missing_or_mismatch": "abort; no fallback generation",
+  "destination": "new isolated hydrated-runtime directory, never write to source or Lite",
+  "release_gate": "BLOCKED"
+}

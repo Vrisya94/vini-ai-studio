@@ -1,0 +1,2733 @@
+{
+  "studio": "VINI AI STUDIO",
+  "version": "4.0",
+  "edition": "full-master",
+  "visual_catalog_count": 282,
+  "included_png_count": 282,
+  "omitted_png_count": 0,
+  "audio_ids": 404,
+  "motion_presets": 36,
+  "templates": 8,
+  "previous_animation_files": 222,
+  "release_gate": "BLOCKED",
+  "total_files": 680,
+  "files": {
+    "01-characters/CHAR-001/2D/README.md": {
+      "bytes": 13394,
+      "sha256": "7be849f116022d3054eaafd25c0f73db31f67b1c9850077d674d58910f372fa3"
+    },
+    "01-characters/CHAR-001/2D/color-palette.md": {
+      "bytes": 4908,
+      "sha256": "7d11ab90c767d9732b84bc556b4468b42752703a986cfc52cfb1885beabba894"
+    },
+    "01-characters/CHAR-001/2D/color-palette.png": {
+      "bytes": 316756,
+      "sha256": "f8d7402dc3d44b0a6ba64c4be5cf92ed7ce3e92b099311e94001ca100911b15d"
+    },
+    "01-characters/CHAR-001/2D/expressions.png": {
+      "bytes": 1761294,
+      "sha256": "ad4684f5cd6caa6afb0e1696de8e9d450a01719a0ceff7876ab3753d625eba7e"
+    },
+    "01-characters/CHAR-001/2D/expressions/README.md": {
+      "bytes": 1033,
+      "sha256": "22ec1a313488a4e8a294b3d3bf8ff1bb08cf9a62c5aafb868842b0d06eab5649"
+    },
+    "01-characters/CHAR-001/2D/expressions/expression-confused.png": {
+      "bytes": 312853,
+      "sha256": "f75fb1cf4a1beae95f561e0a031d0948f6caf22fab3915d148e1ed1710281bfe"
+    },
+    "01-characters/CHAR-001/2D/expressions/expression-happy.png": {
+      "bytes": 307853,
+      "sha256": "3b986b14902e6c7085873ef140d68a6f82e80009c8d4caba81332e84758c1500"
+    },
+    "01-characters/CHAR-001/2D/expressions/expression-laughing.png": {
+      "bytes": 311843,
+      "sha256": "4787095eba6b0cd4859268c529392098e43bde468b24ae74b38e0906563cd159"
+    },
+    "01-characters/CHAR-001/2D/expressions/expression-sad.png": {
+      "bytes": 302831,
+      "sha256": "fc67f0379ba89479e4d42640a803f6c6c2a456b5f4873433d5ea69dd53f256e5"
+    },
+    "01-characters/CHAR-001/2D/expressions/expression-surprised.png": {
+      "bytes": 309219,
+      "sha256": "c50fbccd0af9577e48d7048eb3e45c8874e1d0c1bdae51f60ba6596f1e622b3e"
+    },
+    "01-characters/CHAR-001/2D/master-2d-transparent.png": {
+      "bytes": 1396618,
+      "sha256": "2f4b474f3a07a387326a675be3c797fc376350b48b7907f48c04e17e888e28e8"
+    },
+    "01-characters/CHAR-001/2D/master-2d.png": {
+      "bytes": 1449339,
+      "sha256": "fb698e37ba40e32a2538ea3597ba7dd85e29c9aadacd2b9a338c1b6a2752d5ac"
+    },
+    "01-characters/CHAR-001/2D/poses.png": {
+      "bytes": 1538805,
+      "sha256": "5a7799af5006b1c6f791509d9f0c464503be4223adff838afd8c8cd77a204e50"
+    },
+    "01-characters/CHAR-001/2D/poses/README.md": {
+      "bytes": 3933,
+      "sha256": "de43b0aa195f9032fd71542a406550cf8155b7dd17043f5d64d116b024f92fdc"
+    },
+    "01-characters/CHAR-001/2D/poses/pose-celebrating.png": {
+      "bytes": 115930,
+      "sha256": "daf36420fc00fae89192862c7a23db1b26aa0e625202bbe0b5d9150e7a4b04d2"
+    },
+    "01-characters/CHAR-001/2D/poses/pose-pointing.png": {
+      "bytes": 118045,
+      "sha256": "d8ef9259e89d2514eb9345657d0390b35500cad94ee5417bb52689f7cc7c4b92"
+    },
+    "01-characters/CHAR-001/2D/poses/pose-presenting.png": {
+      "bytes": 141633,
+      "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f"
+    },
+    "01-characters/CHAR-001/2D/poses/pose-reading.png": {
+      "bytes": 105874,
+      "sha256": "c207723db27e6b0f1230a03dc185e295cdd1dd36094abdc467b1f7b31770bcd0"
+    },
+    "01-characters/CHAR-001/2D/poses/pose-sitting.png": {
+      "bytes": 113080,
+      "sha256": "eecd2899dd7ca69adefd3b077191e9bdaf09d207e5fae2376a46cfba0d6f5c61"
+    },
+    "01-characters/CHAR-001/2D/poses/pose-thinking.png": {
+      "bytes": 97670,
+      "sha256": "cd1346b3437013e57377c7c0b84c0352085985184a4fc31d11329fd0d13a2638"
+    },
+    "01-characters/CHAR-001/2D/poses/pose-walking.png": {
+      "bytes": 117155,
+      "sha256": "366e399440a04f00f9f4ccc61fbc77a16cd7c9bf2dae5723aa8b7ca7e5c65314"
+    },
+    "01-characters/CHAR-001/2D/poses/pose-waving.png": {
+      "bytes": 115648,
+      "sha256": "8e7fed4ec32d01efad41fd5a46575971fb36437eac2449291492164173c556a0"
+    },
+    "01-characters/CHAR-001/2D/poses/pose-writing.png": {
+      "bytes": 98377,
+      "sha256": "8505ac961678fd877d30f32cfe444329bf8d39585fb3f38d0cd0f6c955fccb6c"
+    },
+    "01-characters/CHAR-001/2D/turnaround-front-side-back.png": {
+      "bytes": 1762370,
+      "sha256": "1db8e83d9b35d105b8289cc75ec0530c784d08a30228a70b28e1d73d79dc50e8"
+    },
+    "01-characters/CHAR-001/README.md": {
+      "bytes": 1046,
+      "sha256": "415d2cf669889332b787b779ab5205451aaf2bf2531f306c68b23fb553dc32c0"
+    },
+    "01-characters/CHAR-001/identity.md": {
+      "bytes": 22125,
+      "sha256": "b3fb74ec0cf761f791551664583c60f603b751e1484190cf5423d22379652020"
+    },
+    "01-characters/CHAR-001/master-prompt.md": {
+      "bytes": 29463,
+      "sha256": "76cb192db0c5a98c4160d9c6a15686c8bc281aaa0aa8b81c1c394376f5ca4518"
+    },
+    "01-characters/CHAR-001/style-guide.md": {
+      "bytes": 35173,
+      "sha256": "c35745a39e77c61b11829be7f6e4007c8e0105fe60e62f4d172747e9dea1029b"
+    },
+    "02-educational-graphics/alphabet/README.md": {
+      "bytes": 5470,
+      "sha256": "f0d00f1421e20b09c1b01768aaa909654886fcec31aa1f591d31113248fb0371"
+    },
+    "02-educational-graphics/alphabet/asset-index.json": {
+      "bytes": 11929,
+      "sha256": "5fb905244cfca20a75e47573282081a640fd3e6aaacc6773fed7f72fdd29c555"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-a-v1.png": {
+      "bytes": 19428,
+      "sha256": "a5e70df51172c76c8c7a96d131ff0132d74e6e26cd3a565fdee69715d65c84a3"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-b-v1.png": {
+      "bytes": 16846,
+      "sha256": "cc7b586a44b9a0c20146aab81360c4da85b0f8e84bf73778ea6d26170cd79deb"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-c-v1.png": {
+      "bytes": 17862,
+      "sha256": "9ff7e61910ac05928fa3f2baa69eb691f56b594d245c6d56e08c9c0fc35287c7"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-d-v1.png": {
+      "bytes": 17182,
+      "sha256": "a6f26151de367ba5b1d5883f67798c11e9aa7b396657e89b633a6533fdd30154"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-e-v1.png": {
+      "bytes": 11456,
+      "sha256": "a0aa384df7abcb538878020757eb55280a92e9aa46f904b89aebaf4e98b134d1"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-f-v1.png": {
+      "bytes": 7303,
+      "sha256": "a6aa263d9ea509dfc359b9682b7eb53927744fe403079b9541882b9839a3c344"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-g-v1.png": {
+      "bytes": 23348,
+      "sha256": "734ca4ffa9356f5270859de52a5ee0befb5b93cdfa7f7f334b56c9c454cdf72f"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-h-v1.png": {
+      "bytes": 8072,
+      "sha256": "5760f92da17bb587bbe2397d6fa7a3321fd475d2c0eac208dd400a47f64c590e"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-i-v1.png": {
+      "bytes": 6433,
+      "sha256": "270d14a65c1530552c450ff589018a9f8f7afc90fcb2684aa4514328bf901694"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-j-v1.png": {
+      "bytes": 10160,
+      "sha256": "2ca0c0fe7afdddab1105076f6ff02377786ad3a195c35de5957b194f11a4ecf3"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-k-v1.png": {
+      "bytes": 17038,
+      "sha256": "b22356889cc98deade77cdcbbdcd45274f487de06bf36a80f109c02c6acad98d"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-l-v1.png": {
+      "bytes": 4906,
+      "sha256": "69f65d09377892d739c2f1ce583bfb85db9e546df814af7d8379d44040e649a0"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-m-v1.png": {
+      "bytes": 17694,
+      "sha256": "e2ae196eac0a788ec9d40c54b70ebaa47382a17fffc642d9a5e2839749ed2e97"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-n-v1.png": {
+      "bytes": 13425,
+      "sha256": "091f963cfe353f445011718771cfcb00f893a40b2f3551a0b723bd322d6d83ff"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-o-v1.png": {
+      "bytes": 21917,
+      "sha256": "f227092ee257d0789f575574e9e9a28c4d6f746f73585ec15c81b818ce0f1e0c"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-p-v1.png": {
+      "bytes": 15117,
+      "sha256": "0eb7d9f62a918921ff8544ee7aca326f227192c7e7f4a1a98502788b5f9ab52f"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-q-v1.png": {
+      "bytes": 22998,
+      "sha256": "ae5649a01936b13fe6bc1f1d350c85fa343626d4eab641bfdab77b87d5ff348d"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-r-v1.png": {
+      "bytes": 12626,
+      "sha256": "c78cd5789f637c594dc84028d742bb78747acc71131c4431f7ca14a4b8da1a38"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-s-v1.png": {
+      "bytes": 20907,
+      "sha256": "2514d9e3fea73907d254df7c27495661fab209666c317222be4f04d01e620c4f"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-t-v1.png": {
+      "bytes": 7465,
+      "sha256": "73d8203ae591fef85d7bc41540af0a5d5ea2afe8a5a6c1e3602d153de3f32ee2"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-u-v1.png": {
+      "bytes": 11645,
+      "sha256": "a37b1c9741d95f284b5a0cec3b66271b2f381d80999f0c49d0a1f1062615fe31"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-v-v1.png": {
+      "bytes": 18772,
+      "sha256": "2c55a01e69d9f900ea6d5cf08281cb35e074bd92028d5dc9f4694d663323b050"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-w-v1.png": {
+      "bytes": 26218,
+      "sha256": "8390ff1fe450fc40656e566af15602e91e2f4be0c5154c17e259faf9adfcdcd4"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-x-v1.png": {
+      "bytes": 22778,
+      "sha256": "d5802c048e0c666a9b80e44a8667ebd518fd749c53c293dc41b424b3c8ace778"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-y-v1.png": {
+      "bytes": 18722,
+      "sha256": "36b13ce0a943c5e8f3ce6fddb131682e3a64f440e1b77651ea4fe4d4f60b2c29"
+    },
+    "02-educational-graphics/alphabet/gfx-alphabet-z-v1.png": {
+      "bytes": 12591,
+      "sha256": "08400060a3fbed060af4786adfd5d6169568666bdb37164f6e78ebcf8195e463"
+    },
+    "02-educational-graphics/animals/README.md": {
+      "bytes": 16948,
+      "sha256": "2eb5ffb556e0a41160950eec2112ee3744114f314604a8b17a18e0083e656648"
+    },
+    "02-educational-graphics/animals/asset-index.json": {
+      "bytes": 80539,
+      "sha256": "99c76586a5c75c78e3185fdbee7b18bf10131d5fa8607f31782f6f1727d38999"
+    },
+    "02-educational-graphics/animals/gfx-animal-ant-bilingual-v1.png": {
+      "bytes": 119720,
+      "sha256": "96885fb1970c60ee7694de62dd10715c880aa0a79464c813f1f010a7a64f4ca2"
+    },
+    "02-educational-graphics/animals/gfx-animal-ant-v1.png": {
+      "bytes": 134027,
+      "sha256": "4182dd322b10683a2401269bea52a8eb6315ea785410f1161fa0f1e98f2e396c"
+    },
+    "02-educational-graphics/animals/gfx-animal-bear-bilingual-v1.png": {
+      "bytes": 448085,
+      "sha256": "59339e346ecbe7b8d29aef04190c42db04e4af689afeb72c6873d7a0cb3d4287"
+    },
+    "02-educational-graphics/animals/gfx-animal-bear-v1.png": {
+      "bytes": 611562,
+      "sha256": "02d01503fcbf15505cb2e1ace41ea552816a6bd3b01d39de0a4e915ab20a556d"
+    },
+    "02-educational-graphics/animals/gfx-animal-bee-bilingual-v1.png": {
+      "bytes": 187728,
+      "sha256": "f2331d7686163234cc4c6afadae950e90d1739cf2f14480f4c667dfb63cf67d7"
+    },
+    "02-educational-graphics/animals/gfx-animal-bee-v1.png": {
+      "bytes": 118226,
+      "sha256": "3c37f15039df2737de8ed2dda026f699b7bd118b26b21bd13974010bc4d521e3"
+    },
+    "02-educational-graphics/animals/gfx-animal-beetle-bilingual-v1.png": {
+      "bytes": 144826,
+      "sha256": "5f55400c6fc67124d53a0f4d2d10f3ec6397d4ef32ed058ba889fba7e015b79d"
+    },
+    "02-educational-graphics/animals/gfx-animal-beetle-v1.png": {
+      "bytes": 108920,
+      "sha256": "d4627370133b3efb648152899f6cf88119a3be277b0f95d395e95692f91c3c2b"
+    },
+    "02-educational-graphics/animals/gfx-animal-butterfly-bilingual-v1.png": {
+      "bytes": 256330,
+      "sha256": "5f802e7373a83c8c841af1225a1ff3239f7ccef0ee5980df3adcb5b587d3a1e6"
+    },
+    "02-educational-graphics/animals/gfx-animal-butterfly-v1.png": {
+      "bytes": 177860,
+      "sha256": "c04a95758c75948b2ea4fed965950aa2403385339e0813249b504d7c8df79bb5"
+    },
+    "02-educational-graphics/animals/gfx-animal-cat-bilingual-v1.png": {
+      "bytes": 350974,
+      "sha256": "d46baeb3d26f7720c67cb9a17e1ce1c23bd37a69ac1d746975acc736181744cb"
+    },
+    "02-educational-graphics/animals/gfx-animal-cat-v1.png": {
+      "bytes": 492871,
+      "sha256": "92faf57d1590693a9ccce34d6cf77755c1e1c66c25d7dc8b83586c11cf9ea690"
+    },
+    "02-educational-graphics/animals/gfx-animal-chameleon-bilingual-v1.png": {
+      "bytes": 206915,
+      "sha256": "4f0cdd6f767a09f8accebe791ab4b10a1450f4139e840d4d1ae8a9fc7698dc5b"
+    },
+    "02-educational-graphics/animals/gfx-animal-chameleon-v1.png": {
+      "bytes": 122848,
+      "sha256": "651990bd6a315bcad34528f1c1039fe30a12277c25740d353e2477bef8abed96"
+    },
+    "02-educational-graphics/animals/gfx-animal-chicken-bilingual-v1.png": {
+      "bytes": 320485,
+      "sha256": "1b6de8d31e81d334000932e8d0f950ad80ca361f78d04ba338dcd2d5c40a7119"
+    },
+    "02-educational-graphics/animals/gfx-animal-chicken-v1.png": {
+      "bytes": 447659,
+      "sha256": "765bed0e178126da5521fb7fa777132f3133ae2198ca06c5ad69ba9749290381"
+    },
+    "02-educational-graphics/animals/gfx-animal-clownfish-bilingual-v1.png": {
+      "bytes": 210865,
+      "sha256": "621ea4e4c671a461af409f7f0011fa2c39d8f0f149e3abed26e3dbe268a7e6ae"
+    },
+    "02-educational-graphics/animals/gfx-animal-clownfish-v1.png": {
+      "bytes": 205910,
+      "sha256": "e521e7c2ae4af3cecab341c161a514bd42b82952aa9433e837158d45d8e80751"
+    },
+    "02-educational-graphics/animals/gfx-animal-cow-bilingual-v1.png": {
+      "bytes": 376018,
+      "sha256": "3a80e946af8e898cb84c7071a4383a2ae530e27161a3440bede2bd00ac5c353a"
+    },
+    "02-educational-graphics/animals/gfx-animal-cow-v1.png": {
+      "bytes": 522796,
+      "sha256": "aa9a24d84e3f1c6a90ff746a3b3fcef28471c9ed74981ee9ee85aca86df6badf"
+    },
+    "02-educational-graphics/animals/gfx-animal-crab-bilingual-v1.png": {
+      "bytes": 228475,
+      "sha256": "3449217470da43b85432d4019e3b4d9c60d081669d267a22c4351c7ebd408ef6"
+    },
+    "02-educational-graphics/animals/gfx-animal-crab-v1.png": {
+      "bytes": 237605,
+      "sha256": "7f2d8351120f4bf0af565d9b0bfdfba872fe962244d75b5df43d8e5140f3c101"
+    },
+    "02-educational-graphics/animals/gfx-animal-crocodile-bilingual-v1.png": {
+      "bytes": 103627,
+      "sha256": "171ba3e4840a3696da4e91b35b52bc514104bf7e9a0a633bce769e3ad8383889"
+    },
+    "02-educational-graphics/animals/gfx-animal-crocodile-v1.png": {
+      "bytes": 97632,
+      "sha256": "b6137bb92063cbb5d89ed7018242286ebf9d04740a72e3d475b0bce29f926df0"
+    },
+    "02-educational-graphics/animals/gfx-animal-dog-bilingual-v1.png": {
+      "bytes": 407114,
+      "sha256": "10ecce07c26aad01686c4ba240da0f954bbaadef8cae7e27360df8eeaf885062"
+    },
+    "02-educational-graphics/animals/gfx-animal-dog-v1.png": {
+      "bytes": 565671,
+      "sha256": "f501d0e0e838dc771161fc5437f97787c912c7670af43085160d75d30ccaec88"
+    },
+    "02-educational-graphics/animals/gfx-animal-dolphin-bilingual-v1.png": {
+      "bytes": 158755,
+      "sha256": "fed20f2002d0ac9fb3f387548ea6444b7f7ed038cd5d239bba3603dfb4d8eeb0"
+    },
+    "02-educational-graphics/animals/gfx-animal-dolphin-v1.png": {
+      "bytes": 162925,
+      "sha256": "95483f202272b8d076b889368ccc06e8968e0bc4844c999804491652fb1ccbc7"
+    },
+    "02-educational-graphics/animals/gfx-animal-dragonfly-bilingual-v1.png": {
+      "bytes": 214317,
+      "sha256": "86232425d09fd10c8477884cde4e5546d04c5edd70bb335a43e58e19d92f0b80"
+    },
+    "02-educational-graphics/animals/gfx-animal-dragonfly-v1.png": {
+      "bytes": 135221,
+      "sha256": "b604552eb39525a18bea639b4a474c6872198d960753c125807479d670958ca9"
+    },
+    "02-educational-graphics/animals/gfx-animal-duck-bilingual-v1.png": {
+      "bytes": 143985,
+      "sha256": "d3bc5be08e20a54c8276a11d04e199e9653e62f4b0ce1613ccdf8b16eb649587"
+    },
+    "02-educational-graphics/animals/gfx-animal-duck-v1.png": {
+      "bytes": 91599,
+      "sha256": "968a7923e534e7561813cdfdcf6b467c96b27066a778c87cb9e155b508f01765"
+    },
+    "02-educational-graphics/animals/gfx-animal-eagle-bilingual-v1.png": {
+      "bytes": 130655,
+      "sha256": "cc7d4d9fa2bc63624621fff96b9570c6b4fddb1f905864ae66cae42bd3b59b8f"
+    },
+    "02-educational-graphics/animals/gfx-animal-eagle-v1.png": {
+      "bytes": 147765,
+      "sha256": "fecc895fa84274b10f2a990de94f613a3ce53087fdedd8086398b5d8d26ba08c"
+    },
+    "02-educational-graphics/animals/gfx-animal-elephant-bilingual-v1.png": {
+      "bytes": 401446,
+      "sha256": "5852c01a63d223e4897f6867fb93879af945420fce07bae54d3cd0c0fad6ce9b"
+    },
+    "02-educational-graphics/animals/gfx-animal-elephant-v1.png": {
+      "bytes": 548071,
+      "sha256": "ac6e2b927d824cfe5491c61bb437a6483e5ec43d8cc2a0166638e03266f595cd"
+    },
+    "02-educational-graphics/animals/gfx-animal-flamingo-bilingual-v1.png": {
+      "bytes": 107023,
+      "sha256": "b68bffde72612590668ea94ae3968cb127d415c8d70a950b88d73d51432d1210"
+    },
+    "02-educational-graphics/animals/gfx-animal-flamingo-v1.png": {
+      "bytes": 130622,
+      "sha256": "393e8936facb5ff7b4783b53a62d8d4ac4fecfb5f91f5695399cc9dc2e976ba2"
+    },
+    "02-educational-graphics/animals/gfx-animal-fly-bilingual-v1.png": {
+      "bytes": 174433,
+      "sha256": "1400a189cc7b87a93c1fc2ccc7d8954f562fdc5a34b3e9c80f7879c81a5b944c"
+    },
+    "02-educational-graphics/animals/gfx-animal-fly-v1.png": {
+      "bytes": 107537,
+      "sha256": "a39db03a6bd1d4449cd3b5ad8e7e945494fc6e6d8ba7bbf8ce070f53fa276e3b"
+    },
+    "02-educational-graphics/animals/gfx-animal-frog-bilingual-v1.png": {
+      "bytes": 191569,
+      "sha256": "381bfa2f42b161d7ed29359984f54844e996a495cccd694654d8a618a92c1a54"
+    },
+    "02-educational-graphics/animals/gfx-animal-frog-v1.png": {
+      "bytes": 114083,
+      "sha256": "ea61d11cd5ec2c0d9e9a6e43b6ad6abe9a123053322f7117116c97535f1c792e"
+    },
+    "02-educational-graphics/animals/gfx-animal-gecko-bilingual-v1.png": {
+      "bytes": 94024,
+      "sha256": "5c53e289e869b12f704dcb18169029a63e735373262c95f3f62fecc12d440116"
+    },
+    "02-educational-graphics/animals/gfx-animal-gecko-v1.png": {
+      "bytes": 89072,
+      "sha256": "15753ac623a701b40eaea291f9ccc993bb9d54bb4c7122c98cb803bddd847d2f"
+    },
+    "02-educational-graphics/animals/gfx-animal-giraffe-bilingual-v1.png": {
+      "bytes": 229517,
+      "sha256": "059cb82e3e0f0d787229fafe7e5b7461b68912c941a6676db1bb848ce950e070"
+    },
+    "02-educational-graphics/animals/gfx-animal-giraffe-v1.png": {
+      "bytes": 316408,
+      "sha256": "d89e04cbd397e856c6075a7f56fd85a44b10d2949f14e3da21add00071afd087"
+    },
+    "02-educational-graphics/animals/gfx-animal-goat-bilingual-v1.png": {
+      "bytes": 336705,
+      "sha256": "0ca976224ecbeeec3c5b37948130b6ea8a1451d7cd3e55a2e103f996d0fd805f"
+    },
+    "02-educational-graphics/animals/gfx-animal-goat-v1.png": {
+      "bytes": 466524,
+      "sha256": "eb39ca9988042276379a2ccd537c7ce4275d91376cac95b708d4465b9b786023"
+    },
+    "02-educational-graphics/animals/gfx-animal-grasshopper-bilingual-v1.png": {
+      "bytes": 139328,
+      "sha256": "117f74dd4ce3d69ba8475e5cfc59b161e625da1015611adb9134236bb55741d0"
+    },
+    "02-educational-graphics/animals/gfx-animal-grasshopper-v1.png": {
+      "bytes": 85318,
+      "sha256": "d02b88c998e4952166a0c74eb2f8f532ea762b995ba2f6691c03a3281bbc32d3"
+    },
+    "02-educational-graphics/animals/gfx-animal-hippopotamus-bilingual-v1.png": {
+      "bytes": 409875,
+      "sha256": "9ab8f83556ca4fa893bfc086cb17206c1d5719cc66f2d61130cefb3a04342148"
+    },
+    "02-educational-graphics/animals/gfx-animal-hippopotamus-v1.png": {
+      "bytes": 558825,
+      "sha256": "fa4de736bb11d122ca6c72f045de27e99013c5b343de072b0714363797d41bf8"
+    },
+    "02-educational-graphics/animals/gfx-animal-jellyfish-bilingual-v1.png": {
+      "bytes": 176321,
+      "sha256": "14db6abee9fa82120ef124396bd6ef2bf327056d74409bed88da5ad5e5ed006d"
+    },
+    "02-educational-graphics/animals/gfx-animal-jellyfish-v1.png": {
+      "bytes": 231154,
+      "sha256": "6686868297ad9da91298ef82b9d44084fdd542dc3add2fec15d175365e31d439"
+    },
+    "02-educational-graphics/animals/gfx-animal-komodo-dragon-bilingual-v1.png": {
+      "bytes": 86372,
+      "sha256": "2e177ed81f2f4c856b3df02c72bd9e02fbe516ffb8f7ec1fd5540c4c9ce5409b"
+    },
+    "02-educational-graphics/animals/gfx-animal-komodo-dragon-v1.png": {
+      "bytes": 78743,
+      "sha256": "e624ec3c7e445720abac9c5d2ec28b4c0fba698830a78f03a6de306f70929354"
+    },
+    "02-educational-graphics/animals/gfx-animal-ladybug-bilingual-v1.png": {
+      "bytes": 137222,
+      "sha256": "04f2ba589d967bbdc3cc99450686f67e22a933ada320e1e69ce83ccdd6575d89"
+    },
+    "02-educational-graphics/animals/gfx-animal-ladybug-v1.png": {
+      "bytes": 95647,
+      "sha256": "9d82232268653c6bd4c5f70299af9f3ad43a6d687a352f205622cc4bf1595e05"
+    },
+    "02-educational-graphics/animals/gfx-animal-lion-bilingual-v1.png": {
+      "bytes": 366242,
+      "sha256": "36b96e1f10260b47ce365f947affed818f6994d1312abfaab28c06a0aa22e693"
+    },
+    "02-educational-graphics/animals/gfx-animal-lion-v1.png": {
+      "bytes": 506342,
+      "sha256": "1ea35aac363d17d520b3ed255b431191ba927460d9425131e318fab86488d28e"
+    },
+    "02-educational-graphics/animals/gfx-animal-monkey-bilingual-v1.png": {
+      "bytes": 349254,
+      "sha256": "0959ff76e9341bdf7529b2e02bf30262032d9e723886b4e0e3e3d6ca95e199b4"
+    },
+    "02-educational-graphics/animals/gfx-animal-monkey-v1.png": {
+      "bytes": 478854,
+      "sha256": "ccab5eba77149ce9949b48b44ce008000714416a5aaa58854ed45b0a50fe051d"
+    },
+    "02-educational-graphics/animals/gfx-animal-mosquito-bilingual-v1.png": {
+      "bytes": 159346,
+      "sha256": "8e2b59a374233454076937cc742cf7a48c38b2fc3f7b2609c84e3b194754d70f"
+    },
+    "02-educational-graphics/animals/gfx-animal-mosquito-v1.png": {
+      "bytes": 112045,
+      "sha256": "24f9ee85bfe70c977081b22f6dbacf579af1b1f7d5c8c31bbf715ea805531d12"
+    },
+    "02-educational-graphics/animals/gfx-animal-octopus-bilingual-v1.png": {
+      "bytes": 241217,
+      "sha256": "b5cffac2007ddc2f8957892994691f3db608292afc8d4042dd8f0531bf19fd34"
+    },
+    "02-educational-graphics/animals/gfx-animal-octopus-v1.png": {
+      "bytes": 278610,
+      "sha256": "d71b7a551b23541651be3074a615dd98904dfa02af585b5a118338a415b589da"
+    },
+    "02-educational-graphics/animals/gfx-animal-owl-bilingual-v1.png": {
+      "bytes": 163306,
+      "sha256": "dd2624757a95b38b761c8629ada729cc400460efc6467e63684f3969da4e4509"
+    },
+    "02-educational-graphics/animals/gfx-animal-owl-v1.png": {
+      "bytes": 110791,
+      "sha256": "a439233261b584914a4cf8e9f8ff8e9ab94e7d10313e529f5f0493d207608837"
+    },
+    "02-educational-graphics/animals/gfx-animal-parrot-bilingual-v1.png": {
+      "bytes": 131371,
+      "sha256": "5829570a8a2312f1da9963abba7a74c4c79ef541ab0332a9de8df98d87b56555"
+    },
+    "02-educational-graphics/animals/gfx-animal-parrot-v1.png": {
+      "bytes": 163061,
+      "sha256": "7d5f91ef14daf23c5c3ee8e4d161c63a239883a90b02ba4f5e91f21c9f6e9bc4"
+    },
+    "02-educational-graphics/animals/gfx-animal-peacock-bilingual-v1.png": {
+      "bytes": 231411,
+      "sha256": "4fb0351edba8b1e5d21e8a12989b637fd0a12fb4a873b368a499bce286ea580a"
+    },
+    "02-educational-graphics/animals/gfx-animal-peacock-v1.png": {
+      "bytes": 293786,
+      "sha256": "e1bba936631a229d41d65b8b4e3b9765f2ddccb665cc13e55d01517096c23a8e"
+    },
+    "02-educational-graphics/animals/gfx-animal-penguin-bilingual-v1.png": {
+      "bytes": 135245,
+      "sha256": "cbd7652c354e3509f76528cb97d231844c7a2bb2b663935cd3ab2933975aafb6"
+    },
+    "02-educational-graphics/animals/gfx-animal-penguin-v1.png": {
+      "bytes": 160574,
+      "sha256": "afeccc90783afcb08afb93778e20862716bb08181631ad4b1b97785d4f21d515"
+    },
+    "02-educational-graphics/animals/gfx-animal-pigeon-bilingual-v1.png": {
+      "bytes": 135328,
+      "sha256": "b401fc6b36b3a12da8a0ce525fc390395c9f3e9c63ff9a8cc9dc17e9cd2e208f"
+    },
+    "02-educational-graphics/animals/gfx-animal-pigeon-v1.png": {
+      "bytes": 86821,
+      "sha256": "c747bfdd2365dd8edd6f39ae3a5d90950ad21d4e7c6539cfc495a9262d51f5eb"
+    },
+    "02-educational-graphics/animals/gfx-animal-rabbit-bilingual-v1.png": {
+      "bytes": 281811,
+      "sha256": "fdca9045b14a994dc48cbe78195579350c6479c44cbc4241febab71a54b79e50"
+    },
+    "02-educational-graphics/animals/gfx-animal-rabbit-v1.png": {
+      "bytes": 393416,
+      "sha256": "6484d9bd5fa7343ef799f611ea3bced7dd76bb8f51ab5cd1a0ee4d3e9bbdd137"
+    },
+    "02-educational-graphics/animals/gfx-animal-rhinoceros-bilingual-v1.png": {
+      "bytes": 407523,
+      "sha256": "1a2306699452bd1d6a87497c689e50cb14bc38bbaaa075ad5bd7b1f5b299cdd2"
+    },
+    "02-educational-graphics/animals/gfx-animal-rhinoceros-v1.png": {
+      "bytes": 555428,
+      "sha256": "a87d41d38452742dca4cce6b87d9857986c77c6eeeae0f95531996d388508c5f"
+    },
+    "02-educational-graphics/animals/gfx-animal-salamander-bilingual-v1.png": {
+      "bytes": 90727,
+      "sha256": "9b9b61cf322215a6f2a433a8b66647465b9cb53c685d9e2a990d71e0203bcc42"
+    },
+    "02-educational-graphics/animals/gfx-animal-salamander-v1.png": {
+      "bytes": 82911,
+      "sha256": "5559dd328b5cf2d46a4c568dc2f790cc2cda579ee9a8aa6cde54588ad8dfc489"
+    },
+    "02-educational-graphics/animals/gfx-animal-sea-star-bilingual-v1.png": {
+      "bytes": 122524,
+      "sha256": "ba6a193f55329593c7b1fa61ff86dca56e867cdaf2f0807899acfba4ad83fada"
+    },
+    "02-educational-graphics/animals/gfx-animal-sea-star-v1.png": {
+      "bytes": 149743,
+      "sha256": "d37346d7f56e2e66b98e92a1b184cb4c681c105a95c6318101f9ee1d43653316"
+    },
+    "02-educational-graphics/animals/gfx-animal-sea-turtle-bilingual-v1.png": {
+      "bytes": 237660,
+      "sha256": "096e1a39079e631381881950f20196eae970f1c03caafca6ecbacde0496649da"
+    },
+    "02-educational-graphics/animals/gfx-animal-sea-turtle-v1.png": {
+      "bytes": 241882,
+      "sha256": "70b689904a8fbfaf65eb074e7a53d998d02acdb8c4f95c50ee866f917a3cf37e"
+    },
+    "02-educational-graphics/animals/gfx-animal-shark-bilingual-v1.png": {
+      "bytes": 192375,
+      "sha256": "92d076ab77950b33e3409b490de796ec0f01805398f1ce469b344185b52ff2f0"
+    },
+    "02-educational-graphics/animals/gfx-animal-shark-v1.png": {
+      "bytes": 195260,
+      "sha256": "580ff89f6299362e2c0676a42940351d9506d923b396417ec79cc9f8ece8c16d"
+    },
+    "02-educational-graphics/animals/gfx-animal-snake-bilingual-v1.png": {
+      "bytes": 145212,
+      "sha256": "30ffcfa060b3476375dae6007237d20c4ae84873ad88fbc0ee199048e67170b8"
+    },
+    "02-educational-graphics/animals/gfx-animal-snake-v1.png": {
+      "bytes": 98786,
+      "sha256": "d8d8241d86c201d9516256c702aa038138da7f0452278ee707170c85745f50ab"
+    },
+    "02-educational-graphics/animals/gfx-animal-sparrow-bilingual-v1.png": {
+      "bytes": 147100,
+      "sha256": "c5c2a3123342d827761adac338566b21b170f11ff64af85fad39e35b6fec2b8c"
+    },
+    "02-educational-graphics/animals/gfx-animal-sparrow-v1.png": {
+      "bytes": 93311,
+      "sha256": "239e999164363a3de9ec1e3a79f331fa5fa094aa30a1367805155e7a7d378898"
+    },
+    "02-educational-graphics/animals/gfx-animal-tiger-bilingual-v1.png": {
+      "bytes": 394825,
+      "sha256": "5d881ef56e5bb3f43bb13cf2c16fdc6a5c972f250dfe5080d276e25ef99c5d26"
+    },
+    "02-educational-graphics/animals/gfx-animal-tiger-v1.png": {
+      "bytes": 548117,
+      "sha256": "aef25b894cc818e62c3fad572f9000db7f7cdd4d61ef6214d9992fdcd61a0d73"
+    },
+    "02-educational-graphics/animals/gfx-animal-toad-bilingual-v1.png": {
+      "bytes": 182953,
+      "sha256": "3aff7afe02a22576852e73c51b3f46a7d36ac137fbf9f95690b72ec41ebd636b"
+    },
+    "02-educational-graphics/animals/gfx-animal-toad-v1.png": {
+      "bytes": 108940,
+      "sha256": "1d9fb105f6deb19d1b6fc68531d425949598c697d00eca928907c1a0d15282e9"
+    },
+    "02-educational-graphics/animals/gfx-animal-tortoise-bilingual-v1.png": {
+      "bytes": 202828,
+      "sha256": "632e7b61900ed68716246c730fc5045600bdcced18d021f815eb0f24dc4c85ff"
+    },
+    "02-educational-graphics/animals/gfx-animal-tortoise-v1.png": {
+      "bytes": 118746,
+      "sha256": "929fbaecbe43dfac9f9fd56330f2b828c26f45d1f408e930121d8ac1bc514906"
+    },
+    "02-educational-graphics/animals/gfx-animal-whale-bilingual-v1.png": {
+      "bytes": 169575,
+      "sha256": "6ebcd3cc9b930cb0f3c8a6e644946fe305ff0518e4d19320d7a26be461946b77"
+    },
+    "02-educational-graphics/animals/gfx-animal-whale-v1.png": {
+      "bytes": 175699,
+      "sha256": "07a6c5e55043de97a0356e6f9ee52d17f5bc8b679d8abed707207f95884b052d"
+    },
+    "02-educational-graphics/animals/gfx-animal-zebra-bilingual-v1.png": {
+      "bytes": 347726,
+      "sha256": "c8972eda5b5ecbdd61e73b23ccccd1a0de26d924961b461093068d1bdb243527"
+    },
+    "02-educational-graphics/animals/gfx-animal-zebra-v1.png": {
+      "bytes": 483187,
+      "sha256": "c5d8ec325f35b6e19690c9518a4e3bab2cdd4240a58cda091937fa8af6105272"
+    },
+    "02-educational-graphics/colors/README.md": {
+      "bytes": 5023,
+      "sha256": "8de2b2558df4ee1f4a9afdf46d9eee71e2d3b909e76a10cf7500448cce236a6f"
+    },
+    "02-educational-graphics/colors/asset-index.json": {
+      "bytes": 6940,
+      "sha256": "4d83e27d274ea46e99f77b483b2b38634254379b04e2469f359f15d01fb27882"
+    },
+    "02-educational-graphics/colors/gfx-color-black-v1.png": {
+      "bytes": 50565,
+      "sha256": "e8c757627975ac9777ab7690326d630c031ef97f4fdff2999e5c4eb8b305df98"
+    },
+    "02-educational-graphics/colors/gfx-color-blue-v1.png": {
+      "bytes": 44889,
+      "sha256": "1a2f414769c06acab6aeec26013f35ca80a29c0fe7641c6964ed866e6b02aff8"
+    },
+    "02-educational-graphics/colors/gfx-color-brown-v1.png": {
+      "bytes": 56448,
+      "sha256": "7111b0880475264490e5802e99329fd1a9e3e1805954d16a9214d2f34c32f871"
+    },
+    "02-educational-graphics/colors/gfx-color-gray-v1.png": {
+      "bytes": 50844,
+      "sha256": "7ea639d4afa1e97fcb2a08ed09929871ee1c5b28f5061f425dece5e10b594afd"
+    },
+    "02-educational-graphics/colors/gfx-color-green-v1.png": {
+      "bytes": 46728,
+      "sha256": "369c839d062b609d7cd161c21c64dad55e366411db64aff46363a2a1e85e5f75"
+    },
+    "02-educational-graphics/colors/gfx-color-light-blue-v1.png": {
+      "bytes": 61967,
+      "sha256": "81253b5af07eda51ec40191143e84009b66b53db36b62f4684ac76beeafc7bb0"
+    },
+    "02-educational-graphics/colors/gfx-color-orange-v1.png": {
+      "bytes": 57951,
+      "sha256": "d372241f7ab5cf3fc8567fc06ec9e5dc43f2e615b2864d04325680df972d9898"
+    },
+    "02-educational-graphics/colors/gfx-color-pink-v1.png": {
+      "bytes": 58512,
+      "sha256": "e20d96f2401d24d148f745f81387da0e25525a3fb5faa8549912731da6159830"
+    },
+    "02-educational-graphics/colors/gfx-color-purple-v1.png": {
+      "bytes": 51185,
+      "sha256": "e34cada40b645da2487d90e77dc12b8ca253a598fcc6a3dca211140599e33af1"
+    },
+    "02-educational-graphics/colors/gfx-color-red-v1.png": {
+      "bytes": 52512,
+      "sha256": "4a363fe6bac13f989ba7a530fef9c89f72a83ce91a1cfe640f5598357c30f2bc"
+    },
+    "02-educational-graphics/colors/gfx-color-white-v1.png": {
+      "bytes": 51698,
+      "sha256": "32613057016a0fe3997559694d926bce7756f76af89e224fe0aed14310b46c08"
+    },
+    "02-educational-graphics/colors/gfx-color-yellow-v1.png": {
+      "bytes": 57924,
+      "sha256": "f065049d178df3bc417805d89f7ca0104e6b3f99a45fedd9fef9e6318f920093"
+    },
+    "02-educational-graphics/fruits/README.md": {
+      "bytes": 4656,
+      "sha256": "ecc3809886a5075e89d54e6ab3d74cd088430b0e0b099c88fad6f3398732a6a1"
+    },
+    "02-educational-graphics/fruits/asset-index.json": {
+      "bytes": 13779,
+      "sha256": "a9383898e9eb3d4e296654a0a23fa2c6395c7fde6bbc78fc3519c67e1d90d042"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-apple-bilingual-v1.png": {
+      "bytes": 207939,
+      "sha256": "706f785266d78675d78931ae550ab93a7dbd8dd332c4bd4779e96cfa78569753"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-apple-v1.png": {
+      "bytes": 366125,
+      "sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-banana-bilingual-v1.png": {
+      "bytes": 151922,
+      "sha256": "d7efb48b979e7ad479075a6c3621eb7b52d0a747d95193c1dbefe346a1ae9bb5"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-banana-v1.png": {
+      "bytes": 255542,
+      "sha256": "d2f3371ce6601700ccef673f71ae51c6d4df827af053cb4da8b511276e4835a6"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-grapes-bilingual-v1.png": {
+      "bytes": 213607,
+      "sha256": "e5a399b908f167e2c9371f2f8c2aaf944963684fa9b23fae7022068d4613be3c"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-grapes-v1.png": {
+      "bytes": 358914,
+      "sha256": "260f4526f10b03dd2e4668856418d6bc963ced80aa9afe2f6f594996f4e1d45f"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-mango-bilingual-v1.png": {
+      "bytes": 323713,
+      "sha256": "2d9f864c4de1e3f9ea9d9350d1c97bed0059a22874812b3eda28afd007a9d8a4"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-mango-v1.png": {
+      "bytes": 515666,
+      "sha256": "289b1a0f430848f1f833d1ab3f69080f3494f16b2af25babf6d39f0c4b124fca"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-orange-bilingual-v1.png": {
+      "bytes": 199405,
+      "sha256": "f75e8362aaef12169129b5118c65175c98aa86a268509de9369fb2677bb06b85"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-orange-v1.png": {
+      "bytes": 345653,
+      "sha256": "10bb303db3bf25746e1a43daa478a8a72cfee186c355dd69146d15d932c4029c"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-papaya-bilingual-v1.png": {
+      "bytes": 323257,
+      "sha256": "c074b90bfab75e765ec3449f909b6350bac561b4d0a2970cf11bcaa8dcae4976"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-papaya-v1.png": {
+      "bytes": 520985,
+      "sha256": "a7d4f13931febada153a65b0b3dfe8ff04cef316c0eed1344ea597488c000953"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-pear-bilingual-v1.png": {
+      "bytes": 242746,
+      "sha256": "10a6d0331f279d337bbf956cb0eeb763d6e6313272487c9f2bd8eda232ad23e7"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-pear-v1.png": {
+      "bytes": 394463,
+      "sha256": "67508e7fff66cd66d536f5eddf886ab0a3882dd6dd169b921f6565298cd94f79"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-pineapple-bilingual-v1.png": {
+      "bytes": 301213,
+      "sha256": "97b434e557988399a0a684bc8bda3040154c7c27f5c0bdf5907a67691caac08c"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-pineapple-v1.png": {
+      "bytes": 501060,
+      "sha256": "f0a001ce1beaa71db65ee803f5aed21c3232d3eb69892a516abdfa0269a4907d"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-strawberry-bilingual-v1.png": {
+      "bytes": 300296,
+      "sha256": "5a4e57940375e0273f87ba8584cb08066241a85a84bb8b65c992702855bce023"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-strawberry-v1.png": {
+      "bytes": 480693,
+      "sha256": "9d23c1f590c51b74382f1b9201fd9aeb7de7a070cf6a2303a90c9185275acab4"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-watermelon-bilingual-v1.png": {
+      "bytes": 235023,
+      "sha256": "3c42f46a53045d9df239acd24d673282461f17b31f78a938f81ffc20d394b7f9"
+    },
+    "02-educational-graphics/fruits/gfx-fruit-watermelon-v1.png": {
+      "bytes": 409275,
+      "sha256": "99ef3e673870ff4de73e2d60803b49143ce6288082d14936eec1a03f89061c4b"
+    },
+    "02-educational-graphics/numbers/README.md": {
+      "bytes": 4947,
+      "sha256": "385861232ef6de1c9c4eff59286e8fbedfa2bce0700d4aa05b2b2e316fc762d9"
+    },
+    "02-educational-graphics/numbers/asset-index.json": {
+      "bytes": 9634,
+      "sha256": "d4f4793931b97ce536f1ab67a2a546be454c920d77b645500b4a3ddab19a475d"
+    },
+    "02-educational-graphics/numbers/gfx-number-00-v1.png": {
+      "bytes": 29630,
+      "sha256": "b291b3ae7f83f65aaf861d4ad160b80652f93b99d1bffc2b1b6a847e919b44e7"
+    },
+    "02-educational-graphics/numbers/gfx-number-01-v1.png": {
+      "bytes": 20103,
+      "sha256": "7906a9c5768e7d19cc8bb72883091434185b915a557e24810c5e8bcb76a58303"
+    },
+    "02-educational-graphics/numbers/gfx-number-02-v1.png": {
+      "bytes": 27959,
+      "sha256": "5df844bfaeb5e1875175f217e5685af0812d95220bc24d4b62032befa308d8d0"
+    },
+    "02-educational-graphics/numbers/gfx-number-03-v1.png": {
+      "bytes": 31846,
+      "sha256": "09324e37713c65ad08f2492dc5c1ad6ff60a32d88825ea60d33d4bc58c080659"
+    },
+    "02-educational-graphics/numbers/gfx-number-04-v1.png": {
+      "bytes": 22607,
+      "sha256": "354d3ff4e010031b68ee6d1eef1d8f2150b7332e3e1de8ba7f5383a57ed25a43"
+    },
+    "02-educational-graphics/numbers/gfx-number-05-v1.png": {
+      "bytes": 28843,
+      "sha256": "126e981c2c222a5380ca95bc58dbc1cfc843d9600cb506339fb894b445e877ba"
+    },
+    "02-educational-graphics/numbers/gfx-number-06-v1.png": {
+      "bytes": 36082,
+      "sha256": "b6391db2b82018f52724984d68bb4d543b56223f220a5a1e8ecf4776c5fb6d6a"
+    },
+    "02-educational-graphics/numbers/gfx-number-07-v1.png": {
+      "bytes": 27336,
+      "sha256": "f833b684a9c88b0996965422eafa57a4681c765d89c8b5b38acb073b7e37ac60"
+    },
+    "02-educational-graphics/numbers/gfx-number-08-v1.png": {
+      "bytes": 38067,
+      "sha256": "df73f8b3aeb6f9afe0297d6b94c041d7ba6ca6d9674a2a4df493113fee96097d"
+    },
+    "02-educational-graphics/numbers/gfx-number-09-v1.png": {
+      "bytes": 36616,
+      "sha256": "bfb6f7ecc378e4de333ac2baaf2a45b2352454b90cc8bf147156466904d390a3"
+    },
+    "02-educational-graphics/numbers/gfx-number-10-v1.png": {
+      "bytes": 39685,
+      "sha256": "751a805b71c5cd28c23b8aac3ab344a49cd9d46f39b793c37fcec043b47ef904"
+    },
+    "02-educational-graphics/numbers/gfx-number-11-v1.png": {
+      "bytes": 26324,
+      "sha256": "491b22c5feb02b8a84e8af7cfede9d324b5870526dde06f55cec842183bdf013"
+    },
+    "02-educational-graphics/numbers/gfx-number-12-v1.png": {
+      "bytes": 37596,
+      "sha256": "1f0ad432574eb7f0fde319a84826842659e1310f0177a4536f44515435716d31"
+    },
+    "02-educational-graphics/numbers/gfx-number-13-v1.png": {
+      "bytes": 42212,
+      "sha256": "c86710ad7cf654f30fd0d7cc5544d589ddbda407a145bca984ab4e7b7ebe50bd"
+    },
+    "02-educational-graphics/numbers/gfx-number-14-v1.png": {
+      "bytes": 32343,
+      "sha256": "24be08abc31dad3a46aa66e8476b87fe97639b7c36be1d265089ee7b04bbca07"
+    },
+    "02-educational-graphics/numbers/gfx-number-15-v1.png": {
+      "bytes": 38872,
+      "sha256": "8caecafe55eb4bb94281fd85a6070e95e3f048565d1630d7645a1e86aac4e496"
+    },
+    "02-educational-graphics/numbers/gfx-number-16-v1.png": {
+      "bytes": 46058,
+      "sha256": "dd71c88ac8fac59b25dfa7dd56100c863d54a5acf2223ec824d47b32f9a52e88"
+    },
+    "02-educational-graphics/numbers/gfx-number-17-v1.png": {
+      "bytes": 36920,
+      "sha256": "fe9b44237d90f1268a570cddc9a7193aea9c775e0200be70a58fda443281da7d"
+    },
+    "02-educational-graphics/numbers/gfx-number-18-v1.png": {
+      "bytes": 48206,
+      "sha256": "9b7b516f4ca30865325c25a84805048598cd5173c9766168e57337879912f98f"
+    },
+    "02-educational-graphics/numbers/gfx-number-19-v1.png": {
+      "bytes": 46535,
+      "sha256": "0699d87631d6af481f9707d4ee0d45895f889c80c17b621f39addedc5ade52c4"
+    },
+    "02-educational-graphics/numbers/gfx-number-20-v1.png": {
+      "bytes": 52178,
+      "sha256": "9982ebcf9bc11bd6d7d5d7e4fd7e144f6d41e47793e55e6a091b870054f5222d"
+    },
+    "02-educational-graphics/plants/README.md": {
+      "bytes": 4068,
+      "sha256": "6c8afd5dd53189fd183875e176ed5e9e75b04029954a1e30a091d3c807659e09"
+    },
+    "02-educational-graphics/plants/asset-index.json": {
+      "bytes": 12449,
+      "sha256": "ff6b8a1755ad2ae5e805fd401865af70458f7a8bdbd1d43c7cdb85e48c211e39"
+    },
+    "02-educational-graphics/plants/gfx-plant-apple-tree-bilingual-v1.png": {
+      "bytes": 340315,
+      "sha256": "2de75e452ed816e99f8cc56262b10a0ab5421b95077461f433fd2eae4e088b3f"
+    },
+    "02-educational-graphics/plants/gfx-plant-apple-tree-v1.png": {
+      "bytes": 539983,
+      "sha256": "1569125ad959805c79b31ad41b7513987baede4064a8c0f44f9cff38d265bc33"
+    },
+    "02-educational-graphics/plants/gfx-plant-bamboo-bilingual-v1.png": {
+      "bytes": 233768,
+      "sha256": "3d0ee90a9fc2339424cd60fde9ffe7736e0528727dce495b664d5d44ddf50a7a"
+    },
+    "02-educational-graphics/plants/gfx-plant-bamboo-v1.png": {
+      "bytes": 361895,
+      "sha256": "8db1b6b59970c2efd9f3fed7e2d319ce2c1ab5de1dabe5feb38b0b67a70c4433"
+    },
+    "02-educational-graphics/plants/gfx-plant-banana-plant-bilingual-v1.png": {
+      "bytes": 275174,
+      "sha256": "fef6fea6a98fe82f8836cb1cf4c8a6318f7747c19e4c17653208d63f47e38ddb"
+    },
+    "02-educational-graphics/plants/gfx-plant-banana-plant-v1.png": {
+      "bytes": 427000,
+      "sha256": "da8747fa29eb8f3d9e9521f7d10372bb3e41a1763a6af3d756107d4027326c63"
+    },
+    "02-educational-graphics/plants/gfx-plant-cactus-bilingual-v1.png": {
+      "bytes": 214434,
+      "sha256": "934aedcf6ef37c203544e82c49f927a394178924fab994ed2880ae738e504e4c"
+    },
+    "02-educational-graphics/plants/gfx-plant-cactus-v1.png": {
+      "bytes": 342631,
+      "sha256": "2bec1061f89e206dd7943c65b032c9d197fb380fc73c7b1b5890bb96e74f4802"
+    },
+    "02-educational-graphics/plants/gfx-plant-coconut-tree-bilingual-v1.png": {
+      "bytes": 234174,
+      "sha256": "f02b6ce9c5acb7705ad3080ff4d5db652dc6522ff780003e7a9c488e30b55f93"
+    },
+    "02-educational-graphics/plants/gfx-plant-coconut-tree-v1.png": {
+      "bytes": 361735,
+      "sha256": "8ea83963f71524100416f8be536965d1b7e160a3d8fa67886d68ae4fe8100a14"
+    },
+    "02-educational-graphics/plants/gfx-plant-fern-bilingual-v1.png": {
+      "bytes": 380861,
+      "sha256": "604de3d7d445b6ec54e5539d5c24ef2a7b45fbc22971d934e8b6eb71b3180a51"
+    },
+    "02-educational-graphics/plants/gfx-plant-fern-v1.png": {
+      "bytes": 609828,
+      "sha256": "154d7042836966043728aa6e5022e576aba3606de94ea97b8094be1444fd2f21"
+    },
+    "02-educational-graphics/plants/gfx-plant-rice-bilingual-v1.png": {
+      "bytes": 296200,
+      "sha256": "94c81ae384678a250513afb249669962c56e246d99f025227fda0bc9e391e4bf"
+    },
+    "02-educational-graphics/plants/gfx-plant-rice-v1.png": {
+      "bytes": 465519,
+      "sha256": "c9e1931062c11002d32ccf6f5afc17a20920d215e9e620e8bcfdc544a5230f52"
+    },
+    "02-educational-graphics/plants/gfx-plant-rose-bilingual-v1.png": {
+      "bytes": 207759,
+      "sha256": "b9711a76951f22bb44e92402d8696fa2491372e21f62411e3828da278261d88f"
+    },
+    "02-educational-graphics/plants/gfx-plant-rose-v1.png": {
+      "bytes": 323049,
+      "sha256": "8a464adef3bad6506167197163597721c99238006e5c2fd5ecdbc80dfa187b56"
+    },
+    "02-educational-graphics/plants/gfx-plant-sunflower-bilingual-v1.png": {
+      "bytes": 222143,
+      "sha256": "2d29a6b8c6fb4dbe091af41ab84ce9e39579a9e2815f7cedd42740e43ee07f19"
+    },
+    "02-educational-graphics/plants/gfx-plant-sunflower-v1.png": {
+      "bytes": 340804,
+      "sha256": "ff858a74988dc2be7eca1eea0c05dbcccee17fa5e792bcfcaef32b40b28b2cef"
+    },
+    "02-educational-graphics/shapes/README.md": {
+      "bytes": 5494,
+      "sha256": "69367d167232b2394298170e29d7d4cf9aaf5ff9bcce6230274230eb143095ea"
+    },
+    "02-educational-graphics/shapes/asset-index.json": {
+      "bytes": 8767,
+      "sha256": "5f161cdb2fdfa919aec6d80852cc72be5ffe47a8f65c6e08cc1b5e1da82b0ad6"
+    },
+    "02-educational-graphics/shapes/gfx-shape-circle-v1.png": {
+      "bytes": 60369,
+      "sha256": "49639e44598937ded6e5a924838970d0860c6cc7417ade3184254cb815ec6d1f"
+    },
+    "02-educational-graphics/shapes/gfx-shape-hexagon-v1.png": {
+      "bytes": 57948,
+      "sha256": "b1590fa9299b4c20a147b48d672db131e659b71b547b34d6a732039359e30ec3"
+    },
+    "02-educational-graphics/shapes/gfx-shape-octagon-v1.png": {
+      "bytes": 74258,
+      "sha256": "f9f2b878c8ccc8867b7fcafed8ff55553990a379af28568b6315128065082ecd"
+    },
+    "02-educational-graphics/shapes/gfx-shape-oval-v1.png": {
+      "bytes": 53051,
+      "sha256": "b29bcb32df56f19f3060cdae349ff7f382d85bf34c105b3a048e66bd01ecb9fa"
+    },
+    "02-educational-graphics/shapes/gfx-shape-parallelogram-v1.png": {
+      "bytes": 48579,
+      "sha256": "27a67d640a6b3f1ffa18c661abb5fad7e38c1d3f2929b6f1fcf8abafd0429e22"
+    },
+    "02-educational-graphics/shapes/gfx-shape-pentagon-v1.png": {
+      "bytes": 58304,
+      "sha256": "d2bdeacf1583e9084ec848b11025c8683c96ef0421cf3018c7dcbb5f36eae728"
+    },
+    "02-educational-graphics/shapes/gfx-shape-rectangle-v1.png": {
+      "bytes": 46905,
+      "sha256": "fc20851bc94026c01d2f05f0f7203ae3eabee3db040711d0bba7286922e502c3"
+    },
+    "02-educational-graphics/shapes/gfx-shape-rhombus-v1.png": {
+      "bytes": 59464,
+      "sha256": "d2fdb70020564c1552af2e188bc324fdcfc76d9c8b205649c638fedf4beeeaa6"
+    },
+    "02-educational-graphics/shapes/gfx-shape-square-v1.png": {
+      "bytes": 33916,
+      "sha256": "b6e20e3493d3d68d6021a5705ea16f94f50102b9154fe70188a6f783083b8df4"
+    },
+    "02-educational-graphics/shapes/gfx-shape-star-v1.png": {
+      "bytes": 61203,
+      "sha256": "0e650228bc05474ceeb7ddb6676688282873d475821b12150382da3dd3667408"
+    },
+    "02-educational-graphics/shapes/gfx-shape-trapezoid-v1.png": {
+      "bytes": 54491,
+      "sha256": "11704ce8e6e52472a326a8efa9c48552f8f19f40fbff4f24ab3eac5fc7c99232"
+    },
+    "02-educational-graphics/shapes/gfx-shape-triangle-v1.png": {
+      "bytes": 62577,
+      "sha256": "0acbfd9717e3ea4ac0bff6c1e32be7bffbe242a2d1611e4e0ea33688e70ba81f"
+    },
+    "02-educational-graphics/vegetables/README.md": {
+      "bytes": 5691,
+      "sha256": "a0e46dde36ac60f5b8ed1af8d345bf0bdd45924de84301bb5afca059673a4a2b"
+    },
+    "02-educational-graphics/vegetables/asset-index.json": {
+      "bytes": 13106,
+      "sha256": "e46d8f5b7bd08db1830cf4c752de1bbe8598d91092de9fa25a4cbdb13afab1d3"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-broccoli-bilingual-v1.png": {
+      "bytes": 294277,
+      "sha256": "fef4d30350919d630330813efd5cee3af5b4ea4bde67912293fbe86f3fd9a100"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-broccoli-v1.png": {
+      "bytes": 469800,
+      "sha256": "6d5d6514688c4f5286df6d46cee3d35740bc1bd86814a3573542cbdf49ebf625"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-cabbage-bilingual-v1.png": {
+      "bytes": 374672,
+      "sha256": "2802640c11b1e64ace698f6d0496fcaec95be4b2a9986d52554bb19cdd9c2895"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-cabbage-v1.png": {
+      "bytes": 598050,
+      "sha256": "d6e78a3bddd73f844d985d5a61c3745073d77be21309e43563a4c60d0086caf8"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-carrot-bilingual-v1.png": {
+      "bytes": 190322,
+      "sha256": "5cd1574d47c579d198a376abb7f37487ee67f5e61e4e3fef8628b25344f50569"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-carrot-v1.png": {
+      "bytes": 295744,
+      "sha256": "7e7c89788be91145bdec7155f1c763cf01188ae37622508e1b222c5563150c8a"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-corn-bilingual-v1.png": {
+      "bytes": 264640,
+      "sha256": "5c1f300e7a03a843331c05c7a6c413c1adaa4f5a5dc4df3b6da55271bda997c7"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-corn-v1.png": {
+      "bytes": 419267,
+      "sha256": "06815a75a208f9352107ca8a849e0cda16cbab427d17e25f3d9876491b82769f"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-cucumber-bilingual-v1.png": {
+      "bytes": 243667,
+      "sha256": "001849ccb8397391403d0bd7fe1ba1b4aca091fc95f163084a56b518cf754d70"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-cucumber-v1.png": {
+      "bytes": 381691,
+      "sha256": "5d68715f56968ab3dc7160864fd5c24f9f76f2425f6e7e91a7690b9b7916ec44"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-eggplant-bilingual-v1.png": {
+      "bytes": 214005,
+      "sha256": "ac804527b37636aa84f64f847546448cc48d597e1be5c555b0827b5aa520e324"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-eggplant-v1.png": {
+      "bytes": 335203,
+      "sha256": "1b52cd83cc3c98f3e232a001796e166d93d1855fc5a1eb1cafa095be607760ab"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-onion-bilingual-v1.png": {
+      "bytes": 239130,
+      "sha256": "2436fdaa7808093e1a32a469cb72cbc3caf7cbda8ac12111131cf65254a37eb5"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-onion-v1.png": {
+      "bytes": 368756,
+      "sha256": "70b4591924aa9ee3924fdae330ea2588620ec572689b535b10725de10a96dea8"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-potato-bilingual-v1.png": {
+      "bytes": 302982,
+      "sha256": "62055fe219a48795cde864741dfeb4e0964af19c46bb20915b06cdeda6f37827"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-potato-v1.png": {
+      "bytes": 460765,
+      "sha256": "867d1a9da10b6054e544116d11b6e7d1f118979d4f5c61780167d2e58e64d03c"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-tomato-bilingual-v1.png": {
+      "bytes": 275774,
+      "sha256": "5fc46f21f4f939c1d546f4d8034cd3f9c41fa5206c0d91864fd76ab06f084258"
+    },
+    "02-educational-graphics/vegetables/gfx-vegetable-tomato-v1.png": {
+      "bytes": 429151,
+      "sha256": "e37ca1c2777ac3423134b8e42197916dcab62cca04f167d9b743b82b6c8f1970"
+    },
+    "03-backgrounds/environments/README.md": {
+      "bytes": 3422,
+      "sha256": "502b3d27355e821493a65c547b55eba53919788f73321a0dd8b842b954915a9c"
+    },
+    "03-backgrounds/environments/asset-index.json": {
+      "bytes": 7615,
+      "sha256": "11c49638dfa4452a1257c8d9454a372160f44c62367ff4fa8b729fdfad9796a7"
+    },
+    "03-backgrounds/environments/bg-indoor-classroom-v1.png": {
+      "bytes": 75906,
+      "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71"
+    },
+    "03-backgrounds/environments/bg-indoor-educational-studio-v1.png": {
+      "bytes": 53439,
+      "sha256": "bcbd6860361de2a58f6d5608cadce129eabee71aca3642d61aad283534035005"
+    },
+    "03-backgrounds/environments/bg-indoor-playroom-v1.png": {
+      "bytes": 88448,
+      "sha256": "05b28298e8452edb9cabf856bc43c12dc77428eaa38b6549f2f4a241a05b536d"
+    },
+    "03-backgrounds/environments/bg-marine-underwater-v1.png": {
+      "bytes": 96059,
+      "sha256": "a56fe10869be4dc37a49f850f3b36b3df5022250579d3e1c66fd23e3d6ca4b23"
+    },
+    "03-backgrounds/environments/bg-nature-beach-v1.png": {
+      "bytes": 94409,
+      "sha256": "927de950e574a004655da580c05b69712bf9fddec2b939bf0da5bebe5b0f9370"
+    },
+    "03-backgrounds/environments/bg-nature-farm-v1.png": {
+      "bytes": 111583,
+      "sha256": "ed1045c8588217c9ba34b58ec76beb127f4ab87320544494675958431edb6635"
+    },
+    "03-backgrounds/environments/bg-nature-forest-v1.png": {
+      "bytes": 129424,
+      "sha256": "c2a370c31c9904173f9c5fba86f67f4e363bf9bd0971d9acfd75f9389e4b8253"
+    },
+    "03-backgrounds/environments/bg-nature-garden-v1.png": {
+      "bytes": 181155,
+      "sha256": "b53ce142b26f08e71c47c2de60a5c3ba89b6b67e6d583e721aeb002c8d3d55a1"
+    },
+    "03-backgrounds/environments/bg-nature-rice-field-v1.png": {
+      "bytes": 161531,
+      "sha256": "ee669fb63247a0d59f21113cefa5c0a169264f845b4f04dfea3f8bd74b229eed"
+    },
+    "04-props/educational/README.md": {
+      "bytes": 6721,
+      "sha256": "7df373513000eaf9fd51e6bfff606965f6d2ef95eea70a333ad837f216d2f579"
+    },
+    "04-props/educational/asset-index.json": {
+      "bytes": 19983,
+      "sha256": "58bf9ada5259794585b4f28ccea0fb7caac7ef1f748ae13b1cc878491478ba6d"
+    },
+    "04-props/educational/prop-educational-ball-bilingual-v1.png": {
+      "bytes": 131776,
+      "sha256": "2591400e5187455696635a7e3dcf4c80a2da069f4da95074e954d427190b1208"
+    },
+    "04-props/educational/prop-educational-ball-v1.png": {
+      "bytes": 168723,
+      "sha256": "159ad19c191cefc2f3f094dc811e4677014f57b85aad47e8c265bfc9a0893d5f"
+    },
+    "04-props/educational/prop-educational-book-bilingual-v1.png": {
+      "bytes": 143696,
+      "sha256": "12c2e8e8c5ddfc475fed3d3ed52a7d1a9f56a132e822a8ab2aa0f9b26a9de4a4"
+    },
+    "04-props/educational/prop-educational-book-v1.png": {
+      "bytes": 170824,
+      "sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2"
+    },
+    "04-props/educational/prop-educational-clock-bilingual-v1.png": {
+      "bytes": 160924,
+      "sha256": "3e1ff170ff6d994fc33f55815fe5443b56d5ff454139f737b2a1f888c73ec329"
+    },
+    "04-props/educational/prop-educational-clock-v1.png": {
+      "bytes": 201256,
+      "sha256": "0d69b43759fa00358262906392efdef874d71d6fcaecab87f314406bc38d6931"
+    },
+    "04-props/educational/prop-educational-crayons-bilingual-v1.png": {
+      "bytes": 227342,
+      "sha256": "062c34524439814467f9748dc439e8ba3a729b7668db75c6ce3ef09ab5da5e57"
+    },
+    "04-props/educational/prop-educational-crayons-v1.png": {
+      "bytes": 286218,
+      "sha256": "fabf84a86b55cc471181e5eec8ddd86ef789254f8e0b42e4e69e95e49d6d6fd2"
+    },
+    "04-props/educational/prop-educational-globe-bilingual-v1.png": {
+      "bytes": 144284,
+      "sha256": "4e07b210c395f386871febf6486e23e7143470f21bbc7950be154c0ed15b740b"
+    },
+    "04-props/educational/prop-educational-globe-v1.png": {
+      "bytes": 183299,
+      "sha256": "4103589481fdeac5604e01e22ae3dde196b79ba24158270b778ea4e8405e98d2"
+    },
+    "04-props/educational/prop-educational-magnifying-glass-bilingual-v1.png": {
+      "bytes": 121162,
+      "sha256": "3b05f597e851fb79a3dcbcb365e09fdf78572fc5a4250a5288d94f6d1effe292"
+    },
+    "04-props/educational/prop-educational-magnifying-glass-v1.png": {
+      "bytes": 142805,
+      "sha256": "fde2bbbf840ec30a74b71b47252474b1e2f0717c786d8e5593ff5281308e322c"
+    },
+    "04-props/educational/prop-educational-paint-palette-bilingual-v1.png": {
+      "bytes": 168655,
+      "sha256": "e65d3c955de440b0598d2dab13b14a0b244a3dd14865799de041e3b5da69a315"
+    },
+    "04-props/educational/prop-educational-paint-palette-v1.png": {
+      "bytes": 212175,
+      "sha256": "a3510021b27cda51b65771c6c29f2728d71a9c5627fd46075e0054cbeac5d102"
+    },
+    "04-props/educational/prop-educational-pencil-bilingual-v1.png": {
+      "bytes": 153863,
+      "sha256": "731c534724f7ea270fb03ec65e061886fb9a5b197310643dd2fd6508379a3585"
+    },
+    "04-props/educational/prop-educational-pencil-v1.png": {
+      "bytes": 164146,
+      "sha256": "20c14e48203ba5ddbae43c8aee715d519f4fcdf9bb6b60d1bfb1f87e0298d07b"
+    },
+    "04-props/educational/prop-educational-puzzle-bilingual-v1.png": {
+      "bytes": 150312,
+      "sha256": "3b572beae2aa71d6814e03427021ae6200dd72f978ffc74252c3abb8fa3421cb"
+    },
+    "04-props/educational/prop-educational-puzzle-v1.png": {
+      "bytes": 192310,
+      "sha256": "67c41b3e9f34caa3a6e48d41dcb081d677b305ca95dba9abae54172ef2157f8d"
+    },
+    "04-props/educational/prop-educational-ruler-bilingual-v1.png": {
+      "bytes": 209296,
+      "sha256": "68b70c9f4314a6f124af120708986284ea4a190185f1e4d3c4d669601e0f0ffb"
+    },
+    "04-props/educational/prop-educational-ruler-v1.png": {
+      "bytes": 215978,
+      "sha256": "288a496f4b6207fb4af75d3a97f521f5a4c3a5933635ea6b65293574e3043f7c"
+    },
+    "04-props/educational/prop-educational-school-bag-bilingual-v1.png": {
+      "bytes": 116579,
+      "sha256": "7a1f8e57d9aa9ba3694adff4d1563034e58411af68c8ff8ad55f34a0de896cac"
+    },
+    "04-props/educational/prop-educational-school-bag-v1.png": {
+      "bytes": 146283,
+      "sha256": "9add1d888ea338bdd3c3154dad855fa7610427f72010f59e599fbc861205f21c"
+    },
+    "04-props/educational/prop-educational-teddy-bear-bilingual-v1.png": {
+      "bytes": 185987,
+      "sha256": "66c53bc12a233e10a80094698ffe751ffac55e4e18f88ef03c417c083e6fd106"
+    },
+    "04-props/educational/prop-educational-teddy-bear-v1.png": {
+      "bytes": 231100,
+      "sha256": "b35c7e9894ab3f6edf976a5ec307b46d8577ed37218d251dd4748fc34597358a"
+    },
+    "05-audio/01-voice-library/README.md": {
+      "bytes": 2038,
+      "sha256": "9aa80b24b12652870643af460d432501e0d8cb7e47a99ab99847b45298d24809"
+    },
+    "05-audio/01-voice-library/VOICE-001-KAYSAN/README.md": {
+      "bytes": 1858,
+      "sha256": "6979e1e57197202cf71cbd2e1cc46dbafdce2bbfd8bd9f59ab36386dece9318d"
+    },
+    "05-audio/01-voice-library/VOICE-001-KAYSAN/voice-identity.md": {
+      "bytes": 3166,
+      "sha256": "36583930bd2a6499243a818f180be77da7c2bbbeb5b97fc9f433a976cf2c71ed"
+    },
+    "05-audio/01-voice-library/VOICE-001-KAYSAN/voice-profile.json": {
+      "bytes": 4856,
+      "sha256": "c2eadc9c0f9b89965c047744e43582d208a8ad5923e28bb1bc93b025fac931f6"
+    },
+    "05-audio/01-voice-library/VOICE-002-NARRATOR-ID/README.md": {
+      "bytes": 1735,
+      "sha256": "8b9706a888633709b4c9c2eb9d2de4abe1741223315ac4e7ae4837a5a7855c43"
+    },
+    "05-audio/01-voice-library/VOICE-002-NARRATOR-ID/voice-identity.md": {
+      "bytes": 3008,
+      "sha256": "5f20eb7dca8ff552e367feb388b617bdf2a55c2a4b692fd4095ed7d8d0952b33"
+    },
+    "05-audio/01-voice-library/VOICE-002-NARRATOR-ID/voice-profile.json": {
+      "bytes": 4747,
+      "sha256": "2c78fc264a39c6cf3e486a9abc62194af6df8ab72db2b6b3324b19f4df088d70"
+    },
+    "05-audio/01-voice-library/VOICE-003-NARRATOR-EN/README.md": {
+      "bytes": 1734,
+      "sha256": "0a988168df0f5d9ca9d0c4544c2975fd95e2272c2e527d6307f994205a5fa719"
+    },
+    "05-audio/01-voice-library/VOICE-003-NARRATOR-EN/voice-identity.md": {
+      "bytes": 3036,
+      "sha256": "6f54fd49c679ab17b3917a8a9cc0f6420ba6570361524e3358a358cf392957ea"
+    },
+    "05-audio/01-voice-library/VOICE-003-NARRATOR-EN/voice-profile.json": {
+      "bytes": 4706,
+      "sha256": "8c5c336f88e1cf29a0ebb287698d1a566a69b90f108f092925aa739bff54c335"
+    },
+    "05-audio/01-voice-library/VOICE-004-EDUCATIONAL-GUIDE/README.md": {
+      "bytes": 1738,
+      "sha256": "b328f16e3a8565494b214dceed0fb978e492d70440dac89913c5087915d954b3"
+    },
+    "05-audio/01-voice-library/VOICE-004-EDUCATIONAL-GUIDE/voice-identity.md": {
+      "bytes": 3023,
+      "sha256": "ac826249e720104413018d80bc023125809e992d7a7b69ba310ac094fc7ebf03"
+    },
+    "05-audio/01-voice-library/VOICE-004-EDUCATIONAL-GUIDE/voice-profile.json": {
+      "bytes": 4821,
+      "sha256": "8fb07cc0dd0b91fdb0cfd480fe216096814d20afe0292c2e69817afd713563ad"
+    },
+    "05-audio/01-voice-library/voice-sample-register.json": {
+      "bytes": 32720,
+      "sha256": "52a4839aa5454fbc7addd5732415055fe1b5a81979831e71f9cd28dac0c741a1"
+    },
+    "05-audio/01-voice-library/voice-source-map.json": {
+      "bytes": 4170,
+      "sha256": "7d0ea8850ab3a9879aa727bbeb17f660313ef56fe25c389df7fca191e5f56e0a"
+    },
+    "05-audio/02-narration/README.md": {
+      "bytes": 1933,
+      "sha256": "44bc21f8ea15fb73647db773f7506c14cada7fa338ca7098507b75716ca49cb6"
+    },
+    "05-audio/02-narration/educational-lessons/README.md": {
+      "bytes": 1763,
+      "sha256": "b866754260fe862442e1b86802145535898c70b2f1bdccacd199c10a5025932b"
+    },
+    "05-audio/02-narration/narration-register.json": {
+      "bytes": 38566,
+      "sha256": "eb69f22e0849db311b0a1e3961190fadf66dcda4192395e0207e8ef7ea004f23"
+    },
+    "05-audio/02-narration/storyboard/README.md": {
+      "bytes": 1811,
+      "sha256": "f5b2659ef5fac24195b029e0c55152d31ef465e468f59feff083c6a0e10d4b5c"
+    },
+    "05-audio/02-narration/storyboard/TEST-006-planned-subtitle-template.srt": {
+      "bytes": 546,
+      "sha256": "4a8c1ec2d79a269326658b41b516e95755fa388cbea1b4f993549fb01ba91e75"
+    },
+    "05-audio/02-narration/storyboard/scene-audio-mapping.json": {
+      "bytes": 6066,
+      "sha256": "66d6887572b9613a52bf716dc7a019e3d7d7dc950a712bfeef42fc9732798654"
+    },
+    "05-audio/02-narration/storybook/README.md": {
+      "bytes": 1745,
+      "sha256": "36f248cc8d926a3340b0b03101eb0ba1972f71463c3e35560d75a1980a73ebd1"
+    },
+    "05-audio/03-pronunciation/README.md": {
+      "bytes": 1900,
+      "sha256": "6ef36e4630bdebb0848ad8f31a6188cfc9650b91567ddb8b66292905528baa7d"
+    },
+    "05-audio/03-pronunciation/english/README.md": {
+      "bytes": 1769,
+      "sha256": "18fe69f7d982a452ade09d8cd1695f96e5b0cb00c0bcfee8c8caf5f469708843"
+    },
+    "05-audio/03-pronunciation/english/pronunciation-plan-en.json": {
+      "bytes": 85298,
+      "sha256": "630adc7ab2b76a3ab7722bc3ee8da481e1103826db0829a428ee130e4b8ba565"
+    },
+    "05-audio/03-pronunciation/indonesian/README.md": {
+      "bytes": 1780,
+      "sha256": "da3ed75c89454df8b1dc8e322fec36a084f13ba029b7ead6c1d2b62401b3774b"
+    },
+    "05-audio/03-pronunciation/indonesian/pronunciation-plan-id.json": {
+      "bytes": 85850,
+      "sha256": "dcb408b1d58151598113b329c3df59f1aa986897ff92e5278d5195fe37652fee"
+    },
+    "05-audio/03-pronunciation/pronunciation-audio-id-mapping.json": {
+      "bytes": 178279,
+      "sha256": "e2dbe5ce60603755e40e6801f9ce19d7587fd3fe81f3afe45f773e7ed7b48fc1"
+    },
+    "05-audio/03-pronunciation/pronunciation-register.json": {
+      "bytes": 553663,
+      "sha256": "d435f9721e8c2423cf2d47053c5ff55b62de987c695d4f06d025a87d6c32d657"
+    },
+    "05-audio/04-sound-effects/README.md": {
+      "bytes": 1972,
+      "sha256": "46464b14af0adb6f0a4cc5e9cf9aa0e12586bb817aeef19e049dc4440a8084f4"
+    },
+    "05-audio/04-sound-effects/environment/README.md": {
+      "bytes": 1738,
+      "sha256": "06e26ad0c98c954f2c64485858542895139d0123386ff5268526d32aeddd6763"
+    },
+    "05-audio/04-sound-effects/feedback/README.md": {
+      "bytes": 1753,
+      "sha256": "d4a5090cef83090b0302799f3bfe2df73fe58bd87819a8737d532685370da5ca"
+    },
+    "05-audio/04-sound-effects/interface/README.md": {
+      "bytes": 1679,
+      "sha256": "49816da26f3ec1e245e168d0c44805725d8c61771219d0383cda4870255027de"
+    },
+    "05-audio/04-sound-effects/sound-effects-register.json": {
+      "bytes": 58501,
+      "sha256": "6a4aeb53f3a3b0cc514e38481beefe0fed31a751eee68fa9bfc9cca2749f08cc"
+    },
+    "05-audio/04-sound-effects/transitions/README.md": {
+      "bytes": 1677,
+      "sha256": "cae1bc753e3374ade5199f6218c8b78a997f4a85606d6d12272474fce3211985"
+    },
+    "05-audio/05-background-music/README.md": {
+      "bytes": 1951,
+      "sha256": "8c56f294b3bf54ec868aa4db7c08e81a2c31649455e0c59d6ac641116d6ba210"
+    },
+    "05-audio/05-background-music/closing/README.md": {
+      "bytes": 1676,
+      "sha256": "4095985c123eb4c8c903e83783c27f247789bc4fc0b4dcaa8b1302d1f16cb0f7"
+    },
+    "05-audio/05-background-music/learning/README.md": {
+      "bytes": 1719,
+      "sha256": "2e47be186a11386caec634dd557d437138cfaceff8c553b409735d414f026bd3"
+    },
+    "05-audio/05-background-music/music-register.json": {
+      "bytes": 22469,
+      "sha256": "3d70e9706ee5287f9d9e8020a5729a10a42568e3f2421063b7b910b77a51a174"
+    },
+    "05-audio/05-background-music/opening/README.md": {
+      "bytes": 1677,
+      "sha256": "baf038c080a7defdceaebd27c41023bcae18b0f10b221211d2a991551fc509a2"
+    },
+    "05-audio/05-background-music/storybook/README.md": {
+      "bytes": 1716,
+      "sha256": "1a24c5cd1b34bd3584b75c56f8e83ad10ebfcf05ab97700eee735eb897374af8"
+    },
+    "05-audio/06-audio-production/README.md": {
+      "bytes": 1621,
+      "sha256": "81be02d07998775159eccf4c3f3ee3b259fc2665f29452771d2f87d19a7b548c"
+    },
+    "05-audio/06-audio-production/audio-asset-selection-rules.md": {
+      "bytes": 2978,
+      "sha256": "1cb92908ffaca84a9059134f04a835b77b617b656d715d457253e64ce6b34620"
+    },
+    "05-audio/06-audio-production/audio-visual-composition-rules.md": {
+      "bytes": 3025,
+      "sha256": "e72c78e8a09f12f46498b46d35126bd7ca588baa8f1ca962778f1b4e0150fb2b"
+    },
+    "05-audio/06-audio-production/quality-control/README.md": {
+      "bytes": 1452,
+      "sha256": "8df1948f8beda8cc2fa94ecde6fba391fa0468761af2367c641dbb8d5bc25a5f"
+    },
+    "05-audio/06-audio-production/quality-control/audio-mixing-rules.md": {
+      "bytes": 4240,
+      "sha256": "5211e46358f9266831b271aebb33b0c005206f74ad47a75e36c5f3ece6d85885"
+    },
+    "05-audio/06-audio-production/quality-control/audio-production-qc.md": {
+      "bytes": 3564,
+      "sha256": "cf3cc11dd9d77267f873fddecb31581c88d957098beb82f02578e05c027ccfcd"
+    },
+    "05-audio/06-audio-production/quality-control/audio-release-gate-rules.md": {
+      "bytes": 2889,
+      "sha256": "8eed8a43a3006e0d603ea6f0ae61b18c9ba69a82c889c1bb15f8da951558ce13"
+    },
+    "05-audio/06-audio-production/quality-control/audio-release-gate-v1.1.md": {
+      "bytes": 2634,
+      "sha256": "141ffc51dc342781abecf57e4956794a84ce32a3cf2e43714c0fee26814660a3"
+    },
+    "05-audio/06-audio-production/quality-control/voice-quality-checklist.md": {
+      "bytes": 4704,
+      "sha256": "9215d4e2636b0aff2cafbd8827dbb1a682b77c18f39d10b13fa5462a549d89f5"
+    },
+    "05-audio/06-audio-production/scripts/README.md": {
+      "bytes": 1438,
+      "sha256": "166538548e6f0b6c955f40272dd02f293b4cca9c5870aa769b718ff24cd45908"
+    },
+    "05-audio/06-audio-production/scripts/audio-asset-explorer.html": {
+      "bytes": 215792,
+      "sha256": "71bffc83dfdc001ed9ae5c64c8017a8f5fcfea3d5e2e3cdcc1faeb7fcb7262c6"
+    },
+    "05-audio/06-audio-production/scripts/audio-import-inspector.html": {
+      "bytes": 7371,
+      "sha256": "d14979b55648e00694cc8d89d5c9a9cfea0dfd3d6d55cfe894dde2a03c367ff0"
+    },
+    "05-audio/06-audio-production/scripts/audio-qc-validator-v1.1.html": {
+      "bytes": 156052,
+      "sha256": "9e98a05f9d64e58cd4dd8bad79b65f38806f4444bb3be4a065272381de4626cd"
+    },
+    "05-audio/06-audio-production/scripts/audio-qc-validator.html": {
+      "bytes": 22799,
+      "sha256": "2246a7a1d93e4d0a905b5bb6c8a69d0503693aeecf1648b24e4bf4ab2b527efb"
+    },
+    "05-audio/06-audio-production/scripts/narration-sync-planner.html": {
+      "bytes": 12884,
+      "sha256": "239c1aca4bb43e658d47f140ccf1bd303577b671ef5c67882e5bc0e6911e3de3"
+    },
+    "05-audio/06-audio-production/scripts/pronunciation-explorer.html": {
+      "bytes": 114633,
+      "sha256": "8632f99a16e963d6664f54bae83625ce973329554143e3693689ce07c06c3518"
+    },
+    "05-audio/06-audio-production/scripts/validate-audio-index.py": {
+      "bytes": 3760,
+      "sha256": "fe1cb97f6b20440315eaa509c8a7fa08e037cab75d5caec51f9e456972fba40e"
+    },
+    "05-audio/06-audio-production/templates/README.md": {
+      "bytes": 1425,
+      "sha256": "1e5f39fd8c3867847488c413fcaef509a328fcc8f372cb6c180383206aba1b06"
+    },
+    "05-audio/06-audio-production/templates/TEST-006-unified-production-plan.json": {
+      "bytes": 25378,
+      "sha256": "5176d140754cfae5ba204ef1d98ee1f6990dd8b738fbe750bbba75065a340c24"
+    },
+    "05-audio/06-audio-production/templates/audio-cue-mapping.json": {
+      "bytes": 8125,
+      "sha256": "c22433fd548a0095f6119012ad223ef8fe41087e47743a72152f68c30f694628"
+    },
+    "05-audio/06-audio-production/templates/audio-metadata-template.json": {
+      "bytes": 1582,
+      "sha256": "f316599024d44225880debb8759b8be07768386ffc407552e62002e6241c5cd9"
+    },
+    "05-audio/06-audio-production/templates/audio-production-plan.json": {
+      "bytes": 6305,
+      "sha256": "e31df1048ca311d19d7ab10ab9af90243fdebefdce2c0d5d640974b6c7a4fef2"
+    },
+    "05-audio/06-audio-production/templates/audio-production-templates.json": {
+      "bytes": 14961,
+      "sha256": "41ef534b7568c4cea5e543c846d198d617a2492e0aef0300cfe5439061d7bfe0"
+    },
+    "05-audio/06-audio-production/templates/audio-qc-report-template.json": {
+      "bytes": 3544,
+      "sha256": "6c5fe7d8cdecab1444151714301c438dd143e65616d7ab3ef187f0609e17b09f"
+    },
+    "05-audio/06-audio-production/templates/narration-production-template.json": {
+      "bytes": 1121,
+      "sha256": "3b52e9d16b5625647f2eaa62e57c57cf8b5bb559ed79b48ed207e6f85e77c789"
+    },
+    "05-audio/06-audio-production/templates/narration-request-template.json": {
+      "bytes": 869,
+      "sha256": "8dc40f5a3172c5d8544cd10fa046de805b8a9009dab27376125f54fb62fc8389"
+    },
+    "05-audio/06-audio-production/templates/pronunciation-production-template.json": {
+      "bytes": 1916,
+      "sha256": "8b2d055221888a94dc667f2548262b851bf168307f2771fb5b43ba998c575773"
+    },
+    "05-audio/06-audio-production/templates/sfx-music-production-template.json": {
+      "bytes": 3224,
+      "sha256": "b7f9dbaf4797721f98f59957808c2eeae146bd961ee4e94d6d1b7a2351412a95"
+    },
+    "05-audio/06-audio-production/templates/subtitle-timing-template.json": {
+      "bytes": 471,
+      "sha256": "25ee53711fbcb07a168abfaa7a5d92bd3fdf6004f5bdedb5aa3797ea5c4714b7"
+    },
+    "05-audio/06-audio-production/templates/voice-integration-record-template.json": {
+      "bytes": 5113,
+      "sha256": "82df6951f38b1ccd992e2fb15a40c4c10c768826efa73d9b4c3ffcdce95b107e"
+    },
+    "05-audio/06-audio-production/templates/voice-test-script.md": {
+      "bytes": 6552,
+      "sha256": "ad292fae5e625a9923c29d97cf6c20960853eccd67bdbb3d5b7e7200b95735b8"
+    },
+    "05-audio/06-audio-production/unified-production-workflow.md": {
+      "bytes": 3627,
+      "sha256": "a4594742c5623a51b70db800beb8b68674402f7c6806d11a02b6f56ce1076e2a"
+    },
+    "05-audio/06-audio-production/voice-selection-rules.md": {
+      "bytes": 2493,
+      "sha256": "d26e0ca2825a99e2f73f77356d5732fb3dfef079bd4cffaee9d50fde3c7d43c0"
+    },
+    "05-audio/07-audio-testing/README.md": {
+      "bytes": 1529,
+      "sha256": "9462e97c721c72375392c00e249b1dce6959452779b7588776327d874543724c"
+    },
+    "05-audio/07-audio-testing/runtime-tests/README.md": {
+      "bytes": 1432,
+      "sha256": "81a2cee0c6af94bfb93fedae2c7c9dd79c6a09a184dc4375456fbb1d0ed0bd4b"
+    },
+    "05-audio/07-audio-testing/runtime-tests/step08-voice-integration-test-plan.md": {
+      "bytes": 2672,
+      "sha256": "726cb16e7d1d842475ceb2d2be4d6934d3ae3e4b30cbfbc58a33d041b450c657"
+    },
+    "05-audio/07-audio-testing/runtime-tests/step09-audio-qc-test-plan.md": {
+      "bytes": 1924,
+      "sha256": "200c7b917f8c6b38ac67ed98477ee31137e95d05278b2dc2f3b76932ba2eee5c"
+    },
+    "05-audio/07-audio-testing/runtime-tests/step10-narration-test-plan.md": {
+      "bytes": 1123,
+      "sha256": "0eb9056942db28b04496e13dc3d576c408240ac8539b1580b8fbc63513e67a7f"
+    },
+    "05-audio/07-audio-testing/runtime-tests/step11-pronunciation-test-plan.md": {
+      "bytes": 1405,
+      "sha256": "aceab599d431f63adc06a16e3635577d32fc9b3832614939567b49f5a8dbc96c"
+    },
+    "05-audio/07-audio-testing/runtime-tests/step12-sfx-music-test-plan.md": {
+      "bytes": 1464,
+      "sha256": "5ff061358735d580b64487a873a57545d384d7b0b0f3be1fef665cc11847527b"
+    },
+    "05-audio/07-audio-testing/runtime-tests/step13-master-index-test-plan.md": {
+      "bytes": 1464,
+      "sha256": "d3ee14dc77eaef5b3ab0b3f28001053b079689adbf8646f55cafd3254f314f8c"
+    },
+    "05-audio/07-audio-testing/runtime-tests/step14-production-rules-test-plan.md": {
+      "bytes": 1914,
+      "sha256": "ba9dc27b7954adb99a6f9fea72be1f672d9fd3289a23014ba695b9f18efcc154"
+    },
+    "05-audio/07-audio-testing/validation/README.md": {
+      "bytes": 1424,
+      "sha256": "2845b2594b749130abff8033e46a6a235bc5efa6ad361d7b7796f765c6be3734"
+    },
+    "05-audio/07-audio-testing/validation/step09-package-validation.json": {
+      "bytes": 1773,
+      "sha256": "4cd4370807963962be74f0345116a9b46f591014f3376e52534014b927718cc1"
+    },
+    "05-audio/07-audio-testing/validation/step10-package-validation.json": {
+      "bytes": 972,
+      "sha256": "246f0718c6913b63195a2e3058e8ddfb60ec9347197f094dafda08e246fccbc3"
+    },
+    "05-audio/07-audio-testing/validation/step11-package-validation.json": {
+      "bytes": 1569,
+      "sha256": "5c8751955f0c403cb52f9386e565efcce62cba888cb1512ac8a1b6c07d38158d"
+    },
+    "05-audio/07-audio-testing/validation/step12-package-validation.json": {
+      "bytes": 1021,
+      "sha256": "4170fc77787b3c09b06d71683fe900226c3d3b13b5c18d8f68efb6ebb4ab1954"
+    },
+    "05-audio/07-audio-testing/validation/step13-package-validation.json": {
+      "bytes": 2158,
+      "sha256": "0dccc2eb9618cc15b304f587781c7bd6d2e8fe545b1570812d523be64a9fd945"
+    },
+    "05-audio/07-audio-testing/validation/step14-package-validation.json": {
+      "bytes": 3556,
+      "sha256": "4e6627c1194bc2ce1abb7d3cfa017352b3251e09b41c3e85ecaaace0e26f4bb5"
+    },
+    "05-audio/08-rights-and-licenses/README.md": {
+      "bytes": 1656,
+      "sha256": "16effdba7c80afe7497430b3f5faea787f2a28ff919585d76b96aa624e54f2a5"
+    },
+    "05-audio/README.md": {
+      "bytes": 835,
+      "sha256": "fbd97994a6340151412e8f2a66e961f5e78c09070b7bc5c54ca95f76c1485b1a"
+    },
+    "05-audio/audio-architecture.md": {
+      "bytes": 8166,
+      "sha256": "3a6cefa06038929e0f2d9f44280a38c42b37c3ed5c2fba7f06511660de390dc0"
+    },
+    "05-audio/audio-asset-index.json": {
+      "bytes": 901143,
+      "sha256": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7"
+    },
+    "05-audio/audio-format-standard.md": {
+      "bytes": 7765,
+      "sha256": "a2b24817d1f6ece765eadad04c29e0a71c872507a3de7b6500dee83db9c16460"
+    },
+    "05-audio/audio-import-rules.md": {
+      "bytes": 3349,
+      "sha256": "01f5ffc990a456b63e08578f6bfb0152acea528e9e7db660139027fbdf0956f0"
+    },
+    "05-audio/audio-integration-rules.md": {
+      "bytes": 3076,
+      "sha256": "edc61f4da183111005b928545135743731136a8aa7c3828218a62ad9482cc8f6"
+    },
+    "05-audio/audio-license-metadata-template.json": {
+      "bytes": 2907,
+      "sha256": "d81d4c6135d6d6221160840c27a7b166bcebd6a3d715bbea0d187fe0a12343ec"
+    },
+    "05-audio/audio-production-rules.md": {
+      "bytes": 5041,
+      "sha256": "d83ff4fdbf2ce2d9eac96b865c2d0ba2ee61ee7303a624584c54ab5732e0100c"
+    },
+    "05-audio/audio-provider-config.json": {
+      "bytes": 1697,
+      "sha256": "2d169a3aa05e6e08a1f623ece42606ecc8a25442709c7ce757510fa9f30811f1"
+    },
+    "05-audio/audio-quality-control-system.md": {
+      "bytes": 4221,
+      "sha256": "c97f99ac643ce46a59f7106f463519cdb027f457502bfb624e52f51ca8532bb8"
+    },
+    "05-audio/audio-rights-policy.md": {
+      "bytes": 13257,
+      "sha256": "dbe0372d78d46e66e334f3543d55d8288c6d94e5e086e6ff1cec2c8c51a1f70b"
+    },
+    "05-audio/audio-rights-register.json": {
+      "bytes": 504,
+      "sha256": "89c928a25f5c6c41f8d8286b6fed3c655ece7fd5a10e34fadcca854c1e5a6b9f"
+    },
+    "05-audio/external-audio-workflow.md": {
+      "bytes": 3402,
+      "sha256": "3f952fd1917df8475d4286683a21cab2c688328b88b3fd9a33774886f178adc7"
+    },
+    "05-audio/master-audio-asset-index.md": {
+      "bytes": 3666,
+      "sha256": "8bc3883a987c4148eec36f6a03ac637956da15f3674fba9793881e4a4c28798d"
+    },
+    "05-audio/narration-production-system.md": {
+      "bytes": 3931,
+      "sha256": "4137550f8bfa74c586f52dc8d0476f84dd7e826555e1ba85156f04a4542b5ad5"
+    },
+    "05-audio/pronunciation-production-system.md": {
+      "bytes": 4612,
+      "sha256": "e455ebc320fcdce629cebfdd6b35d618651a4c05e8d785b70bc49370e42e3aa9"
+    },
+    "05-audio/sound-effects-music-system.md": {
+      "bytes": 3224,
+      "sha256": "710f78612de4513b38fe6aac19d47b08266647c8c6a3f7b374b608c6b402f53c"
+    },
+    "05-audio/visual-audio-link-index.json": {
+      "bytes": 136039,
+      "sha256": "b3564ab4ac8d1785c7a00b7b9dfd11a86c6263394196db11f90a3350c5003f88"
+    },
+    "05-audio/voice-library-integration.md": {
+      "bytes": 5700,
+      "sha256": "798eea67c58a348a8b3158697a5bf86afee5546d3e16f19efd5bfbec9d5b960d"
+    },
+    "05-audio/voice-style-guide.md": {
+      "bytes": 5623,
+      "sha256": "eee7953ce9c2f3fbf554107c00a58a78678b1fae3d9562847489f20ad1e65496"
+    },
+    "10-asset-index/README.md": {
+      "bytes": 6823,
+      "sha256": "204142be3464e9a46f5561e10ab19676a9dd9ef9bf4c5776705e824c61d7a531"
+    },
+    "10-asset-index/asset-explorer.html": {
+      "bytes": 362589,
+      "sha256": "288e6ce7de5aa1a28c1c9e0921599248cc3232ec35f731ae8a941705ed0db617"
+    },
+    "10-asset-index/asset-tools.py": {
+      "bytes": 4048,
+      "sha256": "e20be88c72f6a510da96c19cf7c6777da36521d883b1d9a3524d39db0a53be54"
+    },
+    "10-asset-index/master-asset-index.json": {
+      "bytes": 482371,
+      "sha256": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232"
+    },
+    "10-asset-index/validation-report.json": {
+      "bytes": 852,
+      "sha256": "478940031247bf15903078de9e971da6113c7be2ff2b4e973d2bd6d3a3b227d4"
+    },
+    "11-production-system/asset-selection-rules.md": {
+      "bytes": 5676,
+      "sha256": "dcedcdd315cd198963c4a9ab3085e859a813419e847c692f71667372874403a1"
+    },
+    "11-production-system/educational-content-rules.md": {
+      "bytes": 4482,
+      "sha256": "fd02932dec30b8e5b27522ce36f60d5cf3fe8699c31e3e0954999590b1799e67"
+    },
+    "11-production-system/production-system.md": {
+      "bytes": 7255,
+      "sha256": "b92ad23c957e1a7e6fda672b9610a4162e84924fb7fce2a73a7770da1a13c340"
+    },
+    "11-production-system/production-templates.json": {
+      "bytes": 29191,
+      "sha256": "1e4d48feb2d6e0e4d8c761316074a069e3345885a95a3a695ecc3a520d3a7a82"
+    },
+    "11-production-system/quality-control.md": {
+      "bytes": 4143,
+      "sha256": "512b6e809253dc8f3d0d0ff4240909fd5636beebf406baeb5b7bf99b1594c651"
+    },
+    "11-production-system/scene-composition-rules.md": {
+      "bytes": 4761,
+      "sha256": "2e5d57a07b0bd945a580ea068417e3d76965888cba6ab51629c565aeb593e7d0"
+    },
+    "12-animation-system/01-motion-assets/README.md": {
+      "bytes": 408,
+      "sha256": "d102e1884387dea69f05173194f94d7ed200e0466e88e6f4cb1e221010fe11f8"
+    },
+    "12-animation-system/01-motion-assets/alpha-bounds-index.json": {
+      "bytes": 199886,
+      "sha256": "d9a772e04f15ce8fef735bdc421598a5182c1c8839d6d650477417807f31622e"
+    },
+    "12-animation-system/01-motion-assets/anchor-pivot-mapping.json": {
+      "bytes": 190226,
+      "sha256": "125b0dccd94e790c745da7750e8df98002cd170e85b1b10263c46fff9b1e243d"
+    },
+    "12-animation-system/01-motion-assets/derivative-asset-rules.md": {
+      "bytes": 2409,
+      "sha256": "5fa104b1f773550fc3e1ba80f493d40c2e00f195318159f001dab66fe42b52e5"
+    },
+    "12-animation-system/01-motion-assets/motion-asset-register.json": {
+      "bytes": 261457,
+      "sha256": "2adcf5103e0141a10b9f280a56cff30c7e616033b3cbc53f27918c2c487a1c40"
+    },
+    "12-animation-system/01-motion-assets/motion-eligibility.json": {
+      "bytes": 123851,
+      "sha256": "8dd45d7875506b6a5a7b160012b976227180669ee77dfb3509ecf746ec92a67c"
+    },
+    "12-animation-system/01-motion-assets/verify-motion-assets.py": {
+      "bytes": 8782,
+      "sha256": "27f1ce12ed0c88fff83a4658c69b3a02f8cc694b275d7955a3729cde112c069d"
+    },
+    "12-animation-system/02-character-motion/README.md": {
+      "bytes": 406,
+      "sha256": "6c9bcae4c80b095c1631bee2d7230ed1a8bc4a15fab78aaf704764e39fd1e373"
+    },
+    "12-animation-system/02-character-motion/TEST-006-character-motion-plan.json": {
+      "bytes": 3360,
+      "sha256": "fe9a686acd16cd712b6f65a5aba0fcf5ca638f07ed6f93f404ea65c76a5e876c"
+    },
+    "12-animation-system/02-character-motion/character-motion-register.json": {
+      "bytes": 9792,
+      "sha256": "51faae77c790f10eee5d5e6ef736222ad96d420bf4d95dba6fddad7ab05f6784"
+    },
+    "12-animation-system/02-character-motion/character-motion-rules.md": {
+      "bytes": 3356,
+      "sha256": "ddf3eab87cd601b1aa37078440ded1a377a774dc762c1535a0411dcb1a6e4768"
+    },
+    "12-animation-system/02-character-motion/kaysan-motion-mapping.json": {
+      "bytes": 9302,
+      "sha256": "0dd129a5901e4d607250236da6ea57b8fe8830aec25d7018a4ae8480a9c01e00"
+    },
+    "12-animation-system/02-character-motion/presets/mot-char-bounce-001-v1.json": {
+      "bytes": 1483,
+      "sha256": "df6aa0b12a23f4b919d959932b93d95e4bc989e4d522bb7d361f6a267f074691"
+    },
+    "12-animation-system/02-character-motion/presets/mot-char-celebrate-001-v1.json": {
+      "bytes": 1848,
+      "sha256": "9d69bec8744ad043a887f98b8c9e4b846212428295ec8cf94adf7244cd8a758f"
+    },
+    "12-animation-system/02-character-motion/presets/mot-char-enter-001-v1.json": {
+      "bytes": 1414,
+      "sha256": "671cc861fc665bcbad9d5ee44afe534546ad4e742f39804af37985f19f8b6fe0"
+    },
+    "12-animation-system/02-character-motion/presets/mot-char-enter-002-v1.json": {
+      "bytes": 1415,
+      "sha256": "4b636eaa9d839681ce331105f2139ec1b4ae62e8d2e64ced379dd4422baee4bd"
+    },
+    "12-animation-system/02-character-motion/presets/mot-char-exit-001-v1.json": {
+      "bytes": 1389,
+      "sha256": "ac653d8fd9e23a00fc407b187d5c295b1f809c976e25656c37998c6deecc3601"
+    },
+    "12-animation-system/02-character-motion/presets/mot-char-exit-002-v1.json": {
+      "bytes": 1390,
+      "sha256": "2555119d8a67598b7a70bdc129ba81c3446fcc5cba97703221237f8c9844910d"
+    },
+    "12-animation-system/02-character-motion/presets/mot-char-idle-001-v1.json": {
+      "bytes": 1604,
+      "sha256": "0216f2ed776856b44c747ccf30e472e32b21daf6c0f01c3fb4cb75e642a42efa"
+    },
+    "12-animation-system/02-character-motion/presets/mot-char-move-001-v1.json": {
+      "bytes": 1424,
+      "sha256": "0bad28199689701c503a6e7d352f315f6fbac708bb5940d72e44c498a8c0d447"
+    },
+    "12-animation-system/02-character-motion/presets/mot-char-pop-001-v1.json": {
+      "bytes": 1436,
+      "sha256": "0ba018900790987bbe5b21b0ac98b68239ee54883be46e06c7dcf8cd8a1c39fe"
+    },
+    "12-animation-system/02-character-motion/presets/mot-char-sway-001-v1.json": {
+      "bytes": 1870,
+      "sha256": "6a829b9bc0167646129621d17f69fbc1a6561d36b7514f793eef755fc3ff7893"
+    },
+    "12-animation-system/02-character-motion/sample-character-motion.py": {
+      "bytes": 3322,
+      "sha256": "b7aebcc6d08ac657b11932328c54e1828d3846fb84b412b4139be2bf7c023945"
+    },
+    "12-animation-system/03-expression-system/README.md": {
+      "bytes": 410,
+      "sha256": "931660d43285a758fd1f9ff69c4f501abb4186cb0d73065166a97a2e5e6ff48d"
+    },
+    "12-animation-system/03-expression-system/TEST-006-character-state-plan.json": {
+      "bytes": 6983,
+      "sha256": "4bc8478c1dded258ac86f8e250e6b0801e2071cd2a1a35ce17b29633996807db"
+    },
+    "12-animation-system/03-expression-system/character-pose-register.json": {
+      "bytes": 11114,
+      "sha256": "a487b2edfc5f4c53224e3bd7939ff6dacb68b580e562c60b76a37063b4bdcf7c"
+    },
+    "12-animation-system/03-expression-system/character-state-system.json": {
+      "bytes": 1192,
+      "sha256": "264d5cf9368997efca18095b7c73fa60b27617c7d6aa276a4dbfc61b0047ed41"
+    },
+    "12-animation-system/03-expression-system/expression-register.json": {
+      "bytes": 6307,
+      "sha256": "9a466291930901271cc6c84884a169ddb064e5e810e3c995947a52cf7b771d3d"
+    },
+    "12-animation-system/03-expression-system/expression-selection-rules.md": {
+      "bytes": 1172,
+      "sha256": "0a5e40cd3b48848f63302c31d16d035fd4687b988c1454ead474d2f10173670c"
+    },
+    "12-animation-system/03-expression-system/pose-alignment.json": {
+      "bytes": 2251,
+      "sha256": "2cdad2b9165bae302dfae0dc89ab170b15d4e887f25630bdc05854023b1e1748"
+    },
+    "12-animation-system/03-expression-system/pose-expression-rules.md": {
+      "bytes": 2900,
+      "sha256": "7b788233f197bf5851a64794db662aae82baf9a5b805ce4d102d145d0edd0108"
+    },
+    "12-animation-system/03-expression-system/pose-expression-transition-mapping.json": {
+      "bytes": 29654,
+      "sha256": "550355b6bb853aac51baefd74b09eb82d53ec97e65d577ef54f3fb1a1ce5fe5d"
+    },
+    "12-animation-system/03-expression-system/sample-character-state.py": {
+      "bytes": 6633,
+      "sha256": "e4c96d58bd64cbbf34f4cca3ae92557a54ab564ef9fefe1f094e1bacd4b7e163"
+    },
+    "12-animation-system/04-object-motion/README.md": {
+      "bytes": 393,
+      "sha256": "0c9990dfdbad41d646fa2307392b1ccbbd0fb708665903ce20fc82f3e2b7044e"
+    },
+    "12-animation-system/04-object-motion/TEST-006-object-motion-plan.json": {
+      "bytes": 8291,
+      "sha256": "14e3c99f6a1ac1579bda3d84a1a836b7645b43e71f95dcd91136a3e66d29d9cb"
+    },
+    "12-animation-system/04-object-motion/bilingual-readability-rules.md": {
+      "bytes": 1190,
+      "sha256": "25027f67b3fa4afa92e2d1b8bbacd0fa1236277ef9f7a9f5f1bac9e43af8d085"
+    },
+    "12-animation-system/04-object-motion/object-motion-eligibility-mapping.json": {
+      "bytes": 298350,
+      "sha256": "cb5e75c4e0469bb22ec80d66e07631703471ab4aebb6ec51f89c94f375cd0a35"
+    },
+    "12-animation-system/04-object-motion/object-motion-register.json": {
+      "bytes": 6417,
+      "sha256": "d340afa941a8de13efde25cd50b374d793a2be96c141ce8267f4d991672eb869"
+    },
+    "12-animation-system/04-object-motion/object-motion-rules.md": {
+      "bytes": 1979,
+      "sha256": "58e9d056e07bfbb6548bd2252b8e3fff1049d63f75be4ed2dd991445c48f7a83"
+    },
+    "12-animation-system/04-object-motion/presets/mot-obj-bounce-001-v1.json": {
+      "bytes": 3749,
+      "sha256": "dbdff44218e672d3a1badef64d09e15928f20ad0b7de62bf449980743aa33984"
+    },
+    "12-animation-system/04-object-motion/presets/mot-obj-fade-001-v1.json": {
+      "bytes": 8621,
+      "sha256": "5a09f1cb414fc8f29249879cc0f38b1c5a5d509ea53f6b25eb3a8eefec0329ec"
+    },
+    "12-animation-system/04-object-motion/presets/mot-obj-fade-002-v1.json": {
+      "bytes": 8622,
+      "sha256": "6073fda8b621daa08b0cc63ff0c1e38ede6fc3dfb2340c6ccac2c60e7a1a4fe5"
+    },
+    "12-animation-system/04-object-motion/presets/mot-obj-float-001-v1.json": {
+      "bytes": 3738,
+      "sha256": "bb3124d2c24f79fa81bf03a8018d959da9c5bf6c74c5103884f82e4883b11ade"
+    },
+    "12-animation-system/04-object-motion/presets/mot-obj-pop-001-v1.json": {
+      "bytes": 3576,
+      "sha256": "ceb691b8a1bd6205212e367ff55d0acda61e3f2f420a5644f29a5c0e45acc59d"
+    },
+    "12-animation-system/04-object-motion/presets/mot-obj-pulse-001-v1.json": {
+      "bytes": 8878,
+      "sha256": "5b1ec73cd1b7b0dabb0038d06ceac69fe52d1d15904a0c1fedbd8e93506e50ed"
+    },
+    "12-animation-system/04-object-motion/presets/mot-obj-reveal-001-v1.json": {
+      "bytes": 8862,
+      "sha256": "efa807baa00a821feeb16710e360f3c317ff34af210d7391278d496d3a833ec3"
+    },
+    "12-animation-system/04-object-motion/presets/mot-obj-rotate-001-v1.json": {
+      "bytes": 4109,
+      "sha256": "45767143c95abe4a6204095cd5969d9619a626af8e94b387f34463785019e4ad"
+    },
+    "12-animation-system/04-object-motion/presets/mot-obj-slide-001-v1.json": {
+      "bytes": 8639,
+      "sha256": "b7b5e3653a199e7b9c5f401cd35e6cd35504abc80ff9fc82f058bc463f408c32"
+    },
+    "12-animation-system/04-object-motion/presets/mot-obj-slide-002-v1.json": {
+      "bytes": 8639,
+      "sha256": "9f48c470800a064b31bd3d53513c64599cb9e8e18a76fcfdca253e463f34c65d"
+    },
+    "12-animation-system/04-object-motion/reveal-sequence-rules.md": {
+      "bytes": 1170,
+      "sha256": "484504c91160f349cc1a2d54d17e3dde751834445ed7dc29a470b29f57b45da9"
+    },
+    "12-animation-system/04-object-motion/sample-object-motion.py": {
+      "bytes": 5987,
+      "sha256": "2a92dce643fc0622f07e22b5c05b8044722bb18a3853b116eafda42a3caf0177"
+    },
+    "12-animation-system/05-camera-motion/README.md": {
+      "bytes": 365,
+      "sha256": "5497e1b1445540d6aef7f9628e6d6d985d24d4012d4b154976d287154c7d1060"
+    },
+    "12-animation-system/05-camera-motion/TEST-006-camera-motion-plan.json": {
+      "bytes": 8775,
+      "sha256": "e843364307049b22278ecf08003070ebb279514e15c7a79dc9efdcbb00fd2527"
+    },
+    "12-animation-system/05-camera-motion/camera-motion-register.json": {
+      "bytes": 5026,
+      "sha256": "c652becf37827f1ebe53d28f08ee7a4a263b7d608e043d6b7d6ccd874ce7b683"
+    },
+    "12-animation-system/05-camera-motion/camera-motion-rules.md": {
+      "bytes": 1760,
+      "sha256": "b72d9807e87267dc1159f2f92359868b18223d048a0dd3f0d8c30467f8345fdc"
+    },
+    "12-animation-system/05-camera-motion/camera-transform-config.json": {
+      "bytes": 858,
+      "sha256": "6d3a674c430343115a7dcc9a193fa01327f73d0a91c1f56faaf6857397b2939b"
+    },
+    "12-animation-system/05-camera-motion/object-focus-rules.md": {
+      "bytes": 1164,
+      "sha256": "cb695e97327f796e31ba29a7ea2732cb5f298a2388d44292a479e44e1e2386c9"
+    },
+    "12-animation-system/05-camera-motion/presets/mot-cam-focus-001-v1.json": {
+      "bytes": 919,
+      "sha256": "3777b5d058e0cc7fef4fd72b03abbad4a3715872f41c78f25acb51130b9f67eb"
+    },
+    "12-animation-system/05-camera-motion/presets/mot-cam-pan-001-v1.json": {
+      "bytes": 948,
+      "sha256": "a98e592388f6169f8468b0296551dd6c9301d9c2057707b168f2a9181054beb1"
+    },
+    "12-animation-system/05-camera-motion/presets/mot-cam-pan-002-v1.json": {
+      "bytes": 949,
+      "sha256": "4277e50e7a6923cabee8369b765db715b95111bd03e730598a5b8826328d944a"
+    },
+    "12-animation-system/05-camera-motion/presets/mot-cam-pan-003-v1.json": {
+      "bytes": 946,
+      "sha256": "6531b4a96de95c649494a1559dd720608eed70c75405077d7937d455b12deff8"
+    },
+    "12-animation-system/05-camera-motion/presets/mot-cam-pan-004-v1.json": {
+      "bytes": 948,
+      "sha256": "7ea7e657573dbf4992e39955fbf5336765d061aabc151507d5b3bec189dcb0b0"
+    },
+    "12-animation-system/05-camera-motion/presets/mot-cam-static-001-v1.json": {
+      "bytes": 947,
+      "sha256": "64e47331ec7ce63d43013f93e212185f02be09560dec6fdc519378b8a7028a78"
+    },
+    "12-animation-system/05-camera-motion/presets/mot-cam-zoom-001-v1.json": {
+      "bytes": 944,
+      "sha256": "d6f7ce7f8a94c1b7bec03eab43f99ce60d6491fff347c89b0ddc103fbd41a458"
+    },
+    "12-animation-system/05-camera-motion/presets/mot-cam-zoom-002-v1.json": {
+      "bytes": 945,
+      "sha256": "e36e9b74b36340522c1436107a87fd3b0ab881563aab70fd3089e687bd4bc10d"
+    },
+    "12-animation-system/05-camera-motion/safe-area-and-screen-space-rules.md": {
+      "bytes": 1253,
+      "sha256": "a4cceabcb97f40b9d88caf5dee006ad530307e40e51b3c230ef5b4d9a1ff84db"
+    },
+    "12-animation-system/05-camera-motion/sample-camera-motion.py": {
+      "bytes": 8677,
+      "sha256": "109e89438761a77ad63150377b6b4a8366129fe66d43de1cdf4da2bc368ca058"
+    },
+    "12-animation-system/06-transitions/README.md": {
+      "bytes": 368,
+      "sha256": "23a01a2e6fee074a1831ab09327ea9e2c4264fb9c5a91a8a6b3e4576405173e3"
+    },
+    "12-animation-system/06-transitions/TEST-006-transition-plan.json": {
+      "bytes": 12090,
+      "sha256": "aa6b34c62123fea0e22815600d06bdd2b9b72253c4208149aa4b98282c699ace"
+    },
+    "12-animation-system/06-transitions/presets/mot-trans-crossfade-001-v1.json": {
+      "bytes": 804,
+      "sha256": "79c1f69d05cd41015190604a6f5ce7181b7910bcba043893c5cc924ab40f7069"
+    },
+    "12-animation-system/06-transitions/presets/mot-trans-cut-001-v1.json": {
+      "bytes": 599,
+      "sha256": "2cd5d576bcb8a5656b4cb9b7ddf01c0aeff2e9b0ffbe95234fb2378f8955b0f8"
+    },
+    "12-animation-system/06-transitions/presets/mot-trans-dip-001-v1.json": {
+      "bytes": 981,
+      "sha256": "fc3b5fc62b7db3e10cd696d027e37c9d8997a1f40d8b83244b34614da6f02fd6"
+    },
+    "12-animation-system/06-transitions/presets/mot-trans-fade-001-v1.json": {
+      "bytes": 786,
+      "sha256": "31f121d510d45bf4097179845cc9496aace4e7c034e533112ed00ba5ade6ea22"
+    },
+    "12-animation-system/06-transitions/presets/mot-trans-fade-002-v1.json": {
+      "bytes": 788,
+      "sha256": "c5cda1fd1b912517b1a675ef1acad65e2d0038316fa4224bb1ef2b3c4125138b"
+    },
+    "12-animation-system/06-transitions/presets/mot-trans-slide-001-v1.json": {
+      "bytes": 798,
+      "sha256": "ab17f8543150a8414392802f0d983151a7157b73a6d60efa329d102cb0f61749"
+    },
+    "12-animation-system/06-transitions/presets/mot-trans-slide-002-v1.json": {
+      "bytes": 800,
+      "sha256": "68024c3707d1c8491f93c8b68a983846705a08e4b5bd2e77e367f0a2d535b1c5"
+    },
+    "12-animation-system/06-transitions/presets/mot-trans-wipe-001-v1.json": {
+      "bytes": 798,
+      "sha256": "39579c059e7e79cc258952d8ca0d548206b408fa46b9aa5d39dfecef1bb8f1b5"
+    },
+    "12-animation-system/06-transitions/protected-pause-rules.md": {
+      "bytes": 1220,
+      "sha256": "77f84dde0c3d5db6610ec9d84b1bac01b90ba21eddf19a402c7b13816442e058"
+    },
+    "12-animation-system/06-transitions/sample-scene-transition.py": {
+      "bytes": 8610,
+      "sha256": "190c3ad5f469ee1303a903f46743a5e7e7e30d2106b9bd0dc98fb17ac6438a24"
+    },
+    "12-animation-system/06-transitions/scene-boundary-mapping.json": {
+      "bytes": 3162,
+      "sha256": "f0efacf648a4996e95c38cbde2ccd41f0c5d0e4e64d02a5e90cca5b5b6fd7711"
+    },
+    "12-animation-system/06-transitions/scene-transition-register.json": {
+      "bytes": 4404,
+      "sha256": "face092e0fcf41e6f4ff49ca5739497c603cc2965311dc4ca72e83c1cf3436cf"
+    },
+    "12-animation-system/06-transitions/transition-composition-rules.md": {
+      "bytes": 2450,
+      "sha256": "694a595883a7e0c4e07493eef4952c7585d9b510c66d1ab4df75e57bd31f82dd"
+    },
+    "12-animation-system/06-transitions/transition-timing-config.json": {
+      "bytes": 679,
+      "sha256": "0c83823b4ccb623a20cbbb65a4124f279283745154806eddc169f1204cbeaabd"
+    },
+    "12-animation-system/06-transitions/transition-timing-rules.md": {
+      "bytes": 647,
+      "sha256": "6c79be2bac259c151447f9edcba1ce580a2109e72cff707b8c641579e4a70f02"
+    },
+    "12-animation-system/07-motion-timeline/README.md": {
+      "bytes": 394,
+      "sha256": "99014556bd36c488309c8641a58a9ba2a60d554f5ef7bb6bbbaeda93fa7681cb"
+    },
+    "12-animation-system/07-motion-timeline/TEST-006-DRAFT-synchronized-subtitles.srt": {
+      "bytes": 546,
+      "sha256": "4a8c1ec2d79a269326658b41b516e95755fa388cbea1b4f993549fb01ba91e75"
+    },
+    "12-animation-system/07-motion-timeline/TEST-006-synchronized-production-plan.json": {
+      "bytes": 1801,
+      "sha256": "c6a3a01f5068de4bca45a7477ddb008df5aebc78d88f6e7da60ed22242e69f99"
+    },
+    "12-animation-system/07-motion-timeline/TEST-006-unified-motion-plan.json": {
+      "bytes": 28060,
+      "sha256": "437d13585f738ac35bd72042ebca7302d8bbfbc23be78087463b640adb4d6328"
+    },
+    "12-animation-system/07-motion-timeline/audio-cue-timeline.json": {
+      "bytes": 15189,
+      "sha256": "a9451081c04d2f4a13f39709c4820a65bc47cec537296363803d4ee6e5e30b1e"
+    },
+    "12-animation-system/07-motion-timeline/audio-duration-validator.py": {
+      "bytes": 5321,
+      "sha256": "f83fce4f7f0037ade028ca858d9516736500c600ec84a5035fb4956c23519151"
+    },
+    "12-animation-system/07-motion-timeline/audio-motion-rights-release-gate.md": {
+      "bytes": 1394,
+      "sha256": "f3dfc230a3dba0657d524a81eadf1143781d7347db8bd924c904a32f29304b66"
+    },
+    "12-animation-system/07-motion-timeline/audio-motion-sync-register.json": {
+      "bytes": 212865,
+      "sha256": "c4b89bb1477dd868d9455dd53d5acfe00345381b92511b71bd1ee89472489131"
+    },
+    "12-animation-system/07-motion-timeline/audio-sync-source-snapshot.json": {
+      "bytes": 20257,
+      "sha256": "a64708801a327a10ef4341d4d8ccb39202ef8012e09e46512c5101b5af07b9d1"
+    },
+    "12-animation-system/07-motion-timeline/keyframe-resolver.py": {
+      "bytes": 5607,
+      "sha256": "b5189e0b62d2653d2cbb1804572970350b5359f61e8b8a687fbd6348132d643b"
+    },
+    "12-animation-system/07-motion-timeline/master-motion-index.json": {
+      "bytes": 27487,
+      "sha256": "b1ca250f2eba7ec36215d0dfff19e0bdb84aa26b2dc61df54f5ebc3d5282dc0f"
+    },
+    "12-animation-system/07-motion-timeline/motion-conflict-rules.md": {
+      "bytes": 1465,
+      "sha256": "c4c8d8170b2af34f34b089fe184edabd41580df9c5ca659e0d1ca43402696b7f"
+    },
+    "12-animation-system/07-motion-timeline/narration-motion-mapping.json": {
+      "bytes": 5478,
+      "sha256": "a1ee8751d75f6adcf66bb8ee9ad7464d1223623f9c804b7172caeb7c124dd343"
+    },
+    "12-animation-system/07-motion-timeline/protected-silence-rules.md": {
+      "bytes": 674,
+      "sha256": "4d23d9735907a09f4d0934449ee6337aa4c11582a50d7559e0c9315445ac7ecf"
+    },
+    "12-animation-system/07-motion-timeline/sample-audio-motion-sync.py": {
+      "bytes": 5277,
+      "sha256": "d67ffc66f52137c568bdfe1a93c0fa8477b6bc4d952a129385929206e17690c2"
+    },
+    "12-animation-system/07-motion-timeline/source-snapshot.json": {
+      "bytes": 17826,
+      "sha256": "c9fe3a8391033651695f756dec75971b4176df30dd215b238338096e0dae87f4"
+    },
+    "12-animation-system/07-motion-timeline/subtitle-timing-system.json": {
+      "bytes": 3052,
+      "sha256": "068388f2cee8099923d9fbc3d52758ce01dacf22c67010c184ec0da4d16b2e41"
+    },
+    "12-animation-system/07-motion-timeline/sync-conflict-rules.md": {
+      "bytes": 1583,
+      "sha256": "211674fa6409b1c11ff116dcd6e6fea34ae94a06ae90741f052258780f4dca28"
+    },
+    "12-animation-system/07-motion-timeline/timeline-evaluator.py": {
+      "bytes": 15843,
+      "sha256": "e51da0b0f41968ef62e3fbdab86eda14d255516ff9911c13f480302c3281690b"
+    },
+    "12-animation-system/07-motion-timeline/timeline-schema.json": {
+      "bytes": 17768,
+      "sha256": "7d384bdd05ca15fe1cdfde9e7af4994d201c550f589bf0e50b1698ef6136ceab"
+    },
+    "12-animation-system/07-motion-timeline/track-clip-system.md": {
+      "bytes": 2397,
+      "sha256": "7b96a2ec923fa41c2c29521a2805ff746e2499f16b4792442436faac24025b82"
+    },
+    "12-animation-system/08-animation-templates/README.md": {
+      "bytes": 409,
+      "sha256": "6e930c83b3f2b80a7c84b705fa5095f89dd43b166f7b4efe00e395a5a7bd7ccd"
+    },
+    "12-animation-system/08-animation-templates/animation-brief-schema.json": {
+      "bytes": 1838,
+      "sha256": "4d6a8f8f319f6b5b525d800c32c295d040b902a7bc019509953d8acc00f4031e"
+    },
+    "12-animation-system/08-animation-templates/animation-production-plan-schema.json": {
+      "bytes": 2788,
+      "sha256": "75c5f33ad9aa73bee5e9d547426acfab3465ff1fd5f3e3c6df5e443e811ca1a9"
+    },
+    "12-animation-system/08-animation-templates/animation-template-register.json": {
+      "bytes": 2171,
+      "sha256": "2f6edea3353f599105ae923f2cfe8dd6949c698d0a0654c9101b96f73e06f056"
+    },
+    "12-animation-system/08-animation-templates/example-animation-briefs.json": {
+      "bytes": 3535,
+      "sha256": "76195dfe540e3fbb33f7bf52d09c7bcf4962a716f0de3dd8505b3da7543a3007"
+    },
+    "12-animation-system/08-animation-templates/example-production-plans.json": {
+      "bytes": 105780,
+      "sha256": "dbad50a39542f4a63fbec94264f0d54cc29d9ecc4b4ff16510fdc06b6e70eef2"
+    },
+    "12-animation-system/08-animation-templates/motion-scene-template.json": {
+      "bytes": 2978,
+      "sha256": "94f9fa8007f66e3a4e1c34bf0da60d4681348d3c64dc23d0b9797951b355ad11"
+    },
+    "12-animation-system/08-animation-templates/production-plan-generator.py": {
+      "bytes": 13107,
+      "sha256": "30daa5c108256bac5b15d98bb0b3610f44ec748accac913c5670aaee766b3a4e"
+    },
+    "12-animation-system/08-animation-templates/production-prompt-system.md": {
+      "bytes": 2050,
+      "sha256": "5411bb43d262451658e25d3e5aba5d9ad28236b05f680fcc9a5535446b905111"
+    },
+    "12-animation-system/08-animation-templates/production-scene-timeline-rules.md": {
+      "bytes": 1636,
+      "sha256": "06e42e61e76d79e8626071a95a30685d7b229641b2799333a1dc331036fcc147"
+    },
+    "12-animation-system/08-animation-templates/production-selection-rules.md": {
+      "bytes": 1895,
+      "sha256": "89670b8d970aa950692a7dcec795cc489d8c313485a42f3616320b873b6c88a6"
+    },
+    "12-animation-system/08-animation-templates/production-template-quality-control.md": {
+      "bytes": 1406,
+      "sha256": "76ddbf6993559205689fb6e17129c558e48314514017c4aaa77592ca02d2880d"
+    },
+    "12-animation-system/08-animation-templates/profiles/tpl-anim-alphabet-001-v1.json": {
+      "bytes": 887,
+      "sha256": "0006b99369e976ae98099edaefb055b180790d53db05ed7c9570271114168440"
+    },
+    "12-animation-system/08-animation-templates/profiles/tpl-anim-color-shape-001-v1.json": {
+      "bytes": 911,
+      "sha256": "de331402177d3dc2648fcca02751e012c947a62e27718a8ca84522638ca70992"
+    },
+    "12-animation-system/08-animation-templates/profiles/tpl-anim-number-001-v1.json": {
+      "bytes": 883,
+      "sha256": "016a8929dee32b52ab8dc130ccc8d631c7f4d5bdd59a7e645fd7315220671d5b"
+    },
+    "12-animation-system/08-animation-templates/profiles/tpl-anim-presentation-001-v1.json": {
+      "bytes": 1060,
+      "sha256": "51ed5994a73f2989a13372571c20416d400d34a2b5e01f80b17f6754d87f5dd1"
+    },
+    "12-animation-system/08-animation-templates/profiles/tpl-anim-quiz-001-v1.json": {
+      "bytes": 978,
+      "sha256": "be131e5873f0f0ab88a1c5b9c923c265965c632155d7a1d24452671095420bc1"
+    },
+    "12-animation-system/08-animation-templates/profiles/tpl-anim-short-001-v1.json": {
+      "bytes": 1045,
+      "sha256": "ef7ea2ca559b7d4fc3af70086adfe558e6368e40d3b9e81fabe45c41a2eb07ae"
+    },
+    "12-animation-system/08-animation-templates/profiles/tpl-anim-storybook-001-v1.json": {
+      "bytes": 954,
+      "sha256": "42293d35269435d97aa7744242d386874e5ab7ada33dd29726e71f02ce90b74b"
+    },
+    "12-animation-system/08-animation-templates/profiles/tpl-anim-vocabulary-001-v1.json": {
+      "bytes": 972,
+      "sha256": "e94acbf52a5b032929761eaabed44a77e0b82cf8ad250824063bb9bca4298867"
+    },
+    "12-animation-system/08-animation-templates/template-source-snapshot.json": {
+      "bytes": 22310,
+      "sha256": "81888bd2a12bcfd7d9edec0220f0155c25cb7607bc71c8666a181647a42bca71"
+    },
+    "12-animation-system/09-animation-engine/README.md": {
+      "bytes": 409,
+      "sha256": "d3d1d0aa2754c47c1fc8f5cb2b2e1d5db61d4b48ad2bde86a3cd6057c66c9a85"
+    },
+    "12-animation-system/09-animation-engine/asset_loader.py": {
+      "bytes": 2677,
+      "sha256": "19c8616eccc864fa8fe7e9f8dc06a4ed9aff7bf82f0a2d0707b790a5f7e430c0"
+    },
+    "12-animation-system/09-animation-engine/camera_processor.py": {
+      "bytes": 309,
+      "sha256": "2ad3c35ecb0ac47c63c3c07ba262bc093bd33d106a48eaf7a7a89d35ec6aa321"
+    },
+    "12-animation-system/09-animation-engine/cloud-execution-rules.md": {
+      "bytes": 2678,
+      "sha256": "275a37c1d67a1d72e4b2649176e507ace9da1fcada9572c4a68489ed5d11718b"
+    },
+    "12-animation-system/09-animation-engine/educational-content-panel-rules.md": {
+      "bytes": 1400,
+      "sha256": "d35e841d2ed851259497038e7ad75fdb350e625dc7d7a452c15370d95fbd1adf"
+    },
+    "12-animation-system/09-animation-engine/educational_content_panel.py": {
+      "bytes": 768,
+      "sha256": "4a35cb673493fea2a1d9245be5c9b6bcb9dd710bb122c0e7fdeeb08c0cd2f949"
+    },
+    "12-animation-system/09-animation-engine/engine-architecture.md": {
+      "bytes": 2921,
+      "sha256": "ec745620a9681beb677a6116a5f7f3b8656a53b984b166b143523931ca3399a1"
+    },
+    "12-animation-system/09-animation-engine/engine-quality-control.md": {
+      "bytes": 1708,
+      "sha256": "9361b9bc1684b4179d6aa074b65d9527a8389e0d142a194fe332c740055d6e3e"
+    },
+    "12-animation-system/09-animation-engine/engine-source-snapshot.json": {
+      "bytes": 25083,
+      "sha256": "88aa09030f253cf98407d07745caad9a44ca59333610210856aec81b66083d9e"
+    },
+    "12-animation-system/09-animation-engine/frame_renderer.py": {
+      "bytes": 2749,
+      "sha256": "497ac6082fb37e83ca1b5741ae5e89e20af2926d53c02386bfaad239b012e3ab"
+    },
+    "12-animation-system/09-animation-engine/preview_renderer.py": {
+      "bytes": 3253,
+      "sha256": "591f0e642bffc777b6b57a884e66c446c74dc08804619f740263e4a8279baa7e"
+    },
+    "12-animation-system/09-animation-engine/qc_frame_renderer.py": {
+      "bytes": 1755,
+      "sha256": "06c52c0ec275b79916b587de5dba3f582bb45d0e54cf86a7149874ccd231fb7d"
+    },
+    "12-animation-system/09-animation-engine/requirements-engine.txt": {
+      "bytes": 98,
+      "sha256": "6ae0b7ab4b83023a5474e11a352758d4d0fc2193da06fdc1f4a58b211701189d"
+    },
+    "12-animation-system/09-animation-engine/runtime-config.json": {
+      "bytes": 494,
+      "sha256": "94a6f4ea5a9ec40beedc2e2853c4cf10661426d637f9a101b632115c4767da09"
+    },
+    "12-animation-system/09-animation-engine/sprite_compositor.py": {
+      "bytes": 2226,
+      "sha256": "cacbbb0056427c3be1558675107e4c093a5a838e8c338d1b98515efb21bc9b78"
+    },
+    "12-animation-system/09-animation-engine/text_layer.py": {
+      "bytes": 1737,
+      "sha256": "610f4c89ac519ac35d90ddc82daf5fbbe524f2714406b5c91009cb87cb0cf1d8"
+    },
+    "12-animation-system/09-animation-engine/timeline_adapter.py": {
+      "bytes": 3572,
+      "sha256": "f36366a977409fdebd4413d0aaaa527af92e5de4606897cc37da20d6c03faae6"
+    },
+    "12-animation-system/09-animation-engine/transition_processor.py": {
+      "bytes": 2126,
+      "sha256": "91f4b7883bdfd18f1b71d2bdceaafe1a867bf9e954a9d4a1667c7acc63b06c6f"
+    },
+    "12-animation-system/10-animation-testing/README.md": {
+      "bytes": 384,
+      "sha256": "2b8ef280054ddb9da54d8e0e3c5c20517ba5559f49c6a80a3373a3dd3eaeb255"
+    },
+    "12-animation-system/10-animation-testing/pilot/final-pilot-render-plan.json": {
+      "bytes": 1838,
+      "sha256": "eb21a4b3ce4d3ffbf3c22cf58df997824a4455ddd844ab0a0265e99c81376072"
+    },
+    "12-animation-system/10-animation-testing/pilot/frame_sequence_validator.py": {
+      "bytes": 6892,
+      "sha256": "10492e7cb4e35d0d885f8819cdf87e715cb6bd5e236f8f69e0fe76ba01d28d2a"
+    },
+    "12-animation-system/10-animation-testing/pilot/motion-continuity-report.json": {
+      "bytes": 221923,
+      "sha256": "fcc3a60b953513e34b4d0618fed50841a5d16ae00a665b8f9bff2b4e104a283e"
+    },
+    "12-animation-system/10-animation-testing/pilot/pilot-acceptance-report.json": {
+      "bytes": 2134,
+      "sha256": "a0310385150881fc04934a81ccd9f4efc5731cd691d376b3009ee7995a33d487"
+    },
+    "12-animation-system/10-animation-testing/pilot/pilot-frame-manifest.json": {
+      "bytes": 1090939,
+      "sha256": "d79817c5eab3e1c6ef2d6b5cd74a1977331fa1967f8c19688d9f39d4ccf4b04b"
+    },
+    "12-animation-system/10-animation-testing/pilot/pilot-preview-report.json": {
+      "bytes": 938,
+      "sha256": "92263ab0296f106c3fc56116a1e71c179dce4a679e356740b49c3e8145177a34"
+    },
+    "12-animation-system/10-animation-testing/pilot/pilot-production-register.json": {
+      "bytes": 579,
+      "sha256": "c5e582e105aaf0e291748a6b5f2b3293358e0c5a5a0212aecd41bc41268ec0b2"
+    },
+    "12-animation-system/10-animation-testing/pilot/pilot-source-snapshot.json": {
+      "bytes": 29454,
+      "sha256": "8b9307f129f655163663356caae3d50ac819d11929cb3feca586052d7ef7b3e3"
+    },
+    "12-animation-system/10-animation-testing/pilot/pilot_runner.py": {
+      "bytes": 4657,
+      "sha256": "a5a1b3b534682d9c2b16e82e0eef66fccadceac884ade5aea3ecddb9f4bd7229"
+    },
+    "12-animation-system/10-animation-testing/pilot/preview-build-rules.md": {
+      "bytes": 748,
+      "sha256": "a26ad5ef5044faa15fe6677a34192ef22401685fe0d58a65731bd64c5c7a3293"
+    },
+    "12-animation-system/10-animation-testing/pilot/protected-pause-qc.json": {
+      "bytes": 591,
+      "sha256": "68f84abcbb496b74a41763833f7eba8da024385afd2eebbf89760693e626ca4a"
+    },
+    "12-animation-system/10-animation-testing/pilot/release-readiness-gate.md": {
+      "bytes": 784,
+      "sha256": "95cef8985799380abeb11881c6d5be4bbd2a774762f3850c06bae6fac07566b7"
+    },
+    "12-animation-system/10-animation-testing/pilot/render-batch-system.md": {
+      "bytes": 1270,
+      "sha256": "3853f3fee8feb51394a82e718d8c964c31ca28c5bfa9b696fd296e9cc136bed2"
+    },
+    "12-animation-system/10-animation-testing/qc/animation-qc-dashboard.html": {
+      "bytes": 24695,
+      "sha256": "e2d83a64826e4b138a8ebd3fad546fbb3099bb5d90fcfc7c4159efd59e46ef77"
+    },
+    "12-animation-system/10-animation-testing/qc/animation-qc-register.json": {
+      "bytes": 4055,
+      "sha256": "6bce2ee18a676e7dc53a01ab07f83027fbd1d3c9f5d6e6015a2dcb75d9cb707a"
+    },
+    "12-animation-system/10-animation-testing/qc/animation-qc-report.json": {
+      "bytes": 26348,
+      "sha256": "0907c636fa1cc5a32586fb05b2d97c64a8143b348622acf34c5bfa9ab2ecf700"
+    },
+    "12-animation-system/10-animation-testing/qc/animation-qc-rules.md": {
+      "bytes": 1915,
+      "sha256": "b1eab51251b61dadb355b088b671871d3ba60f1a0a960f6dabfaa83406f32911"
+    },
+    "12-animation-system/10-animation-testing/qc/animation-rights-release-gate.md": {
+      "bytes": 770,
+      "sha256": "37608fff88d526575721a51d7fe7f97a6da4b64129dd16768c40d02b98fa1fbf"
+    },
+    "12-animation-system/10-animation-testing/qc/qc-source-snapshot.json": {
+      "bytes": 27541,
+      "sha256": "42b63964bacb3f98772b804e289d04af2c2bd701d0babbe5d55176ae50d11ff4"
+    },
+    "12-animation-system/10-animation-testing/qc/quality_validators.py": {
+      "bytes": 4819,
+      "sha256": "e0dc3019def3e5c3c1f2f8e3736407cd4c3824e93c3ddcf1465e9082e8ffcc05"
+    },
+    "12-animation-system/10-animation-testing/step02-package-validation.json": {
+      "bytes": 3677,
+      "sha256": "52dce0533c25996cbe3bd095f98d04dd1dfaf63cc1a858c6d637f2d1576120de"
+    },
+    "12-animation-system/10-animation-testing/step02-standards-test-plan.md": {
+      "bytes": 1334,
+      "sha256": "7f9212ee1a460932fa3a1e59b2a2b4b741a654ae87f4ac03dca3da550a392da6"
+    },
+    "12-animation-system/10-animation-testing/step03-motion-assets-test-plan.md": {
+      "bytes": 1542,
+      "sha256": "4a249469a6e8d13eab4e6d23c152208c0d7d520ae04d16c707237132edcc8616"
+    },
+    "12-animation-system/10-animation-testing/step03-package-validation.json": {
+      "bytes": 2647,
+      "sha256": "052c40cdbd61a07569499319b5a185fabe8ddbe54c68ffae8a0dcdd0c95cb66e"
+    },
+    "12-animation-system/10-animation-testing/step04-character-motion-test-plan.md": {
+      "bytes": 878,
+      "sha256": "b899165ee83aab75091ba25ee768b0ec8b0e452a2fd6dca6b9da769b524cc8ec"
+    },
+    "12-animation-system/10-animation-testing/step04-package-validation.json": {
+      "bytes": 5088,
+      "sha256": "a1af97072639e7af09e5a804e7ce5726f96f688f10f693ced38c5003fc0f910e"
+    },
+    "12-animation-system/10-animation-testing/step05-package-validation.json": {
+      "bytes": 3506,
+      "sha256": "b4a6f54530981b56ae973f445bb1307d801015d52ef367c7f9b86d6d6845a08e"
+    },
+    "12-animation-system/10-animation-testing/step05-pose-expression-test-plan.md": {
+      "bytes": 1601,
+      "sha256": "b1aeeca6d9ba6a39d1ed65a3eadf026c4eb6174b7db787d8a86d535bbcd70490"
+    },
+    "12-animation-system/10-animation-testing/step06-object-motion-test-plan.md": {
+      "bytes": 1237,
+      "sha256": "d2de504e55cd85b2f0443fad76c563aee6da03d6841071a2eda9ab9c7dd99a99"
+    },
+    "12-animation-system/10-animation-testing/step06-package-validation.json": {
+      "bytes": 1160,
+      "sha256": "d01e98904cc4760bb64f78940ea9624002f26d9891e41f2987948442adaf11d1"
+    },
+    "12-animation-system/10-animation-testing/step07-camera-motion-test-plan.md": {
+      "bytes": 1034,
+      "sha256": "d2825d453bd8c2907f807db32c04c7a2195566f924d5295dd5cfa22f7520b28e"
+    },
+    "12-animation-system/10-animation-testing/step07-package-validation.json": {
+      "bytes": 2340,
+      "sha256": "d72ac5d4be7ff38fbc9b105a6bbabdbf6956ab52ffb8aa616d42f85a79ab91ca"
+    },
+    "12-animation-system/10-animation-testing/step08-package-validation.json": {
+      "bytes": 4004,
+      "sha256": "e62a51442e37cbaacba3ebf3872bfbef8c60d391d36dadb54f8ef5d01c17520d"
+    },
+    "12-animation-system/10-animation-testing/step08-scene-transition-test-plan.md": {
+      "bytes": 899,
+      "sha256": "a7e11fc3418b6fe47e70d76107e1b6b3687ac15d905981a3ea034b1a79016a18"
+    },
+    "12-animation-system/10-animation-testing/step09-motion-timeline-test-plan.md": {
+      "bytes": 1766,
+      "sha256": "458e8788068edee5b36909c33ea1a58a430f412a157f24afc031e593c9dbd4d5"
+    },
+    "12-animation-system/10-animation-testing/step09-package-validation.json": {
+      "bytes": 3707,
+      "sha256": "23f671d450ed359c2fc8bdeca3b4b71e32c02ee45af2442df8302d7da67baf98"
+    },
+    "12-animation-system/10-animation-testing/step10-audio-motion-test-plan.md": {
+      "bytes": 1470,
+      "sha256": "8b0ba9909e3b98bd66bde841f7e3d2d1406f4a10508c0d72e003b532671d0c3c"
+    },
+    "12-animation-system/10-animation-testing/step10-package-validation.json": {
+      "bytes": 2155,
+      "sha256": "90b7a7b7c8b193da1f1f7ee4f2c8c07ff3d35614448b05df9b5a770c15df9f1a"
+    },
+    "12-animation-system/10-animation-testing/step11-package-validation.json": {
+      "bytes": 5072,
+      "sha256": "b04369030b1fcef592bd2f5c2688a709c5e2da6214e71b95d67d70522309c9f1"
+    },
+    "12-animation-system/10-animation-testing/step11-production-templates-test-plan.md": {
+      "bytes": 1275,
+      "sha256": "78da2f311dee7e1c315d55c01d7df806a12a4be9e531543816a74da5a98b84dc"
+    },
+    "12-animation-system/10-animation-testing/step12-animation-engine-test-plan.md": {
+      "bytes": 1755,
+      "sha256": "1c4f5dc8fb46a2357dc9464101724073129c304452b2f05d3222144fdb2186c6"
+    },
+    "12-animation-system/10-animation-testing/step12-package-validation.json": {
+      "bytes": 4196,
+      "sha256": "22918ec62c61bba59195f1c8fcb1d5a927d542690886ab421decc0f9b68b11fc"
+    },
+    "12-animation-system/10-animation-testing/step13-animation-qc-test-plan.md": {
+      "bytes": 979,
+      "sha256": "5675974079ee3b3b5bfc3535724e55427617983b1955f1ebfc96ef0ccde200bd"
+    },
+    "12-animation-system/10-animation-testing/step13-package-validation.json": {
+      "bytes": 2440,
+      "sha256": "515ee4eb3aee5567c600cd62d43a8ef7a728342616db0a40c97d47c333ca745b"
+    },
+    "12-animation-system/10-animation-testing/step14-package-validation.json": {
+      "bytes": 762,
+      "sha256": "502e9720ca0ae36815ffe538a2072ee762437e2af62af115b37e8901752e06a8"
+    },
+    "12-animation-system/10-animation-testing/step14-pilot-test-plan.md": {
+      "bytes": 1252,
+      "sha256": "addfffb8139a80c5bf1cdc19809d63ac36ba5d6286c184f1eebb57ae160b6ea6"
+    },
+    "12-animation-system/10-animation-testing/test-animation-engine.py": {
+      "bytes": 8978,
+      "sha256": "ab05a5bb1dff03f0e1406d6dd436782a0f88c88463387ec6b525c9c1b9255d65"
+    },
+    "12-animation-system/10-animation-testing/test-animation-qc.py": {
+      "bytes": 9759,
+      "sha256": "5681a068a2f7c8908b1404a0ab839db226cbc8ce3840dd75d202334ca349b424"
+    },
+    "12-animation-system/10-animation-testing/test-audio-motion-sync.py": {
+      "bytes": 6108,
+      "sha256": "3aebe49909a0fd527ca8b0cc9f1871f87b04dd29a39cccb8e71ece7466d6956c"
+    },
+    "12-animation-system/10-animation-testing/test-camera-motion.py": {
+      "bytes": 7426,
+      "sha256": "9fc94e4e8a2f3ba31226526fdcc9df1afea34490dc727855e1801ac21b232849"
+    },
+    "12-animation-system/10-animation-testing/test-character-motion.py": {
+      "bytes": 4849,
+      "sha256": "0456fb25103523388926765e57ce1fe3e505185d559b5e09fccb3f139e8aca32"
+    },
+    "12-animation-system/10-animation-testing/test-character-state.py": {
+      "bytes": 7721,
+      "sha256": "092efc918d6b64f4b087865f8468da42367585fb753fb84cc67f4a54cb55f253"
+    },
+    "12-animation-system/10-animation-testing/test-motion-timeline.py": {
+      "bytes": 9069,
+      "sha256": "105e6ade5019555a32d61b894941cbcd54e9a43dd8060bc6c50c4931c809ba23"
+    },
+    "12-animation-system/10-animation-testing/test-object-motion.py": {
+      "bytes": 7831,
+      "sha256": "5dff2a0e5999046ce28342552faeb97effcbb800d2555170429ce716ea5b4e05"
+    },
+    "12-animation-system/10-animation-testing/test-production-templates.py": {
+      "bytes": 5355,
+      "sha256": "094920434ef0fd42d2b604b3870d2042262149f244044b308028a6acf15f9808"
+    },
+    "12-animation-system/10-animation-testing/test-scene-transition.py": {
+      "bytes": 6015,
+      "sha256": "444e405ddcf4c188d7cb19ccd41c434b6058278cda3cbc212ec2b25dcee6bc90"
+    },
+    "12-animation-system/README.md": {
+      "bytes": 1518,
+      "sha256": "c9b1a4631f9437b5316f7046cb70fbe9df691f395aa2fad6851e2bebc382cdd8"
+    },
+    "12-animation-system/animation-config.json": {
+      "bytes": 3938,
+      "sha256": "f55304b46b7c4505a30fe31bc5a62b70d6778df4979987cb71998afcb2a4b872"
+    },
+    "12-animation-system/animation-production-templates.md": {
+      "bytes": 3186,
+      "sha256": "7d9706033103b6851c8e0d285587b8f1e5cd23a71d83b2e9bcb04bafdfcf48b6"
+    },
+    "12-animation-system/animation-quality-control.md": {
+      "bytes": 2233,
+      "sha256": "27be34cf775c707404fc54bc11042163b230d1896a3d75e44aa0e0f62a0564f4"
+    },
+    "12-animation-system/animation-roadmap-v1.1.md": {
+      "bytes": 1597,
+      "sha256": "b508fc227eea044c50fbea28e32904392b1aa8b71a1e32b099b0dc1badf611df"
+    },
+    "12-animation-system/animation-roadmap.md": {
+      "bytes": 1670,
+      "sha256": "7d40c470fb66b6b50a69b6098bc1a7629dc0543fbce7d9fed72a60638e5f1bc5"
+    },
+    "12-animation-system/animation-standards.md": {
+      "bytes": 4097,
+      "sha256": "fe79dd1995c951815a5c54e74f0d823664fe58c883002e0299693da16f5677ed"
+    },
+    "12-animation-system/audio-motion-synchronization.md": {
+      "bytes": 1629,
+      "sha256": "78efd64a0c69e63013af8242ab0c0134d2fc55ec4b3942c218031bd0376d626a"
+    },
+    "12-animation-system/camera-motion-system.md": {
+      "bytes": 1263,
+      "sha256": "acf0e7d5fec15778a82100471c7dafcd217d74089fc963536999f7678536dd36"
+    },
+    "12-animation-system/character-motion-library.md": {
+      "bytes": 1441,
+      "sha256": "d55921da160eb39d473cc8ef9e96bd7ef979ee01b98b39656c97abaa2dbcde54"
+    },
+    "12-animation-system/cloud-compatible-animation-engine.md": {
+      "bytes": 2990,
+      "sha256": "ec22c243f749043d664fd9b84939ce33babdb25b3cc6b3ab0d3dcce7e6aa041a"
+    },
+    "12-animation-system/educational-object-motion.md": {
+      "bytes": 1510,
+      "sha256": "9a567bd26ef7a9352b1285f95436c2a4a7b250f6349f0446a0fc120884ea309c"
+    },
+    "12-animation-system/motion-architecture.md": {
+      "bytes": 3048,
+      "sha256": "1315f5225d06bc99c0da6d110924828e02854c8f379c5a9eb7e6e85210d15e0c"
+    },
+    "12-animation-system/motion-asset-audit.json": {
+      "bytes": 147022,
+      "sha256": "0b141864e5e139c0728d337455f14c102f2b66d6263eaa79fa9be873c15308bb"
+    },
+    "12-animation-system/motion-asset-preparation.md": {
+      "bytes": 3731,
+      "sha256": "42d08c4059189368da0c69c359afddfca97b61908a46d3319ad2ccede9cb5ad5"
+    },
+    "12-animation-system/motion-cloud-architecture.md": {
+      "bytes": 3195,
+      "sha256": "db560822e5e8626987796a0fc794b804e471b7c26727b1bdc58ed4d85308f187"
+    },
+    "12-animation-system/motion-ready-edition-v4.md": {
+      "bytes": 377,
+      "sha256": "5381092ac3b237b38ee3d2f8014140a065be67255bac75809a59a8d63783498e"
+    },
+    "12-animation-system/motion-timeline-system.md": {
+      "bytes": 2240,
+      "sha256": "7baa837a92e8ffb5fa43b05ba9464fb8402809fccae64d6988c87793fed60b86"
+    },
+    "12-animation-system/pose-expression-system.md": {
+      "bytes": 1933,
+      "sha256": "66430fc802d6f286285c96af7121b6261b1c243b5e554dafc6eb77c3e5959f79"
+    },
+    "12-animation-system/release-v4/assemble_runtime.py": {
+      "bytes": 2222,
+      "sha256": "c8988d59dc2acdad3b72f4f2dd8e24678c5f9af76ab09d2d962d3a65e8113ff9"
+    },
+    "12-animation-system/release-v4/asset-registry-v4.md": {
+      "bytes": 1518,
+      "sha256": "d306cbeef4fad9f9c5dd7b7df38c2a2e451415c5a36e1c8bbdd09bd768a47a65"
+    },
+    "12-animation-system/release-v4/asset-retrieval-contract.json": {
+      "bytes": 756,
+      "sha256": "7614a02274c64656f695e103db09933faffddc9fa493c77f1477920f6ea6e221"
+    },
+    "12-animation-system/release-v4/compatibility-report.json": {
+      "bytes": 1385,
+      "sha256": "7375bdb00c51298dcd0fb402db3ad8dd5b690452326a9f378f991519387f12ef"
+    },
+    "12-animation-system/release-v4/migration-guide.md": {
+      "bytes": 1943,
+      "sha256": "37ae2360e0cc8e38209c8bbba0b4fc753f093c2e9da16840e5528f03d7f62907"
+    },
+    "12-animation-system/release-v4/package_verifier.py": {
+      "bytes": 5659,
+      "sha256": "c6259fb10e55bca69e4419ddf15a52cd89ef7a90dbac900068f9574fc993a41a"
+    },
+    "12-animation-system/release-v4/production-prompt-library.md": {
+      "bytes": 5199,
+      "sha256": "bcb36997b54263ff8c5d7d6c93551380d398e8f73b2f24de1ec397a6b12f0a8d"
+    },
+    "12-animation-system/release-v4/release-readiness-report.json": {
+      "bytes": 2873,
+      "sha256": "eece694d9a35b7ffea460e124c776b875fe803464815ab139cf2391db79f4015"
+    },
+    "12-animation-system/release-v4/skill-full.md": {
+      "bytes": 4100,
+      "sha256": "97c8be8a0f2f05cc328477d6e8b87044341919eb6c4fddc8822d8e2a4c963383"
+    },
+    "12-animation-system/release-v4/skill-lite.md": {
+      "bytes": 4325,
+      "sha256": "ba059af14262e5d11a549edcf7430df20ae7e676181d96aaef751307bd3f9b99"
+    },
+    "12-animation-system/release-v4/source-inventory-v4.json": {
+      "bytes": 193829,
+      "sha256": "cc9e283a37fb9ce2f3e10274462d1cedc148e726e812e8937fc5ded430d1e746"
+    },
+    "12-animation-system/scene-transition-library.md": {
+      "bytes": 1332,
+      "sha256": "94b21719149809e4d3812d2a7a3d07ba6bb4e35a7d73f3745e15452a586052d4"
+    },
+    "12-animation-system/step01-motion-test-plan.md": {
+      "bytes": 1266,
+      "sha256": "045ebdb56de32ed73056c3704629957565f6aa660d1636197f2dc50e5dfa9802"
+    },
+    "12-animation-system/test-006-animation-pilot.md": {
+      "bytes": 749,
+      "sha256": "f7ef176831a204644ecb888982c0625d6e45c32a7a56884619363b1cf2046a40"
+    },
+    "ASSET-REGISTRY.md": {
+      "bytes": 1518,
+      "sha256": "d306cbeef4fad9f9c5dd7b7df38c2a2e451415c5a36e1c8bbdd09bd768a47a65"
+    },
+    "README.md": {
+      "bytes": 544,
+      "sha256": "c14ba84dbdf4e9c0e910a90227e77b7a61fef18213ab4d1d60c8e0c9468fb9ac"
+    },
+    "SKILL.md": {
+      "bytes": 4100,
+      "sha256": "97c8be8a0f2f05cc328477d6e8b87044341919eb6c4fddc8822d8e2a4c963383"
+    },
+    "references/production-prompts.md": {
+      "bytes": 2026,
+      "sha256": "5d29b184eeee2bbedb2966a410f06fda095d426568fef64857896d80eeaca424"
+    },
+    "references/stage25-source-inventory.json": {
+      "bytes": 24667,
+      "sha256": "426ae9c680ca6a4c1ad270dcc275033419ebee42b7a61293216d02afae914adb"
+    },
+    "references/v2-README.txt": {
+      "bytes": 2565,
+      "sha256": "09ba1ba9362ca7574c9c115464df762d08f100621e69cd5bc1bdf124a0d9d436"
+    },
+    "references/v2-SKILL.txt": {
+      "bytes": 7388,
+      "sha256": "ffe08c2f9582e7420bfd8e38a218be9e691727cddf2bc988442bde56c4ef452d"
+    },
+    "references/v2-package-manifest.json": {
+      "bytes": 13827,
+      "sha256": "c331a6950f4033ddf45df1e4070f7cfe02e9ecfdc036036c7e418ef6d0c00f96"
+    },
+    "references/v3-root-snapshot/ASSET-REGISTRY.md": {
+      "bytes": 78829,
+      "sha256": "f928a5e74c3aa1647072375af1bf0689f4df24a8beeb0ddc097cbf5ed7841929"
+    },
+    "references/v3-root-snapshot/README.md": {
+      "bytes": 2957,
+      "sha256": "b081c0b34d52bddaafa9bfe29d789e02ee71890b7b30e5c59b8161880c9eac4f"
+    },
+    "references/v3-root-snapshot/SKILL.md": {
+      "bytes": 7697,
+      "sha256": "a49bfef75b3ed5cc560f32cf012e0b0f07e0bd5a12aca7c049f47a768eaa6612"
+    },
+    "references/v3-root-snapshot/package-manifest.json": {
+      "bytes": 29369,
+      "sha256": "33d71baa471a0542e4c831dfa565524213c117dae632fd6f89137533dce8969f"
+    },
+    "scripts/verify-package.py": {
+      "bytes": 4602,
+      "sha256": "8455b6c64238c118de99f111969dee51f94cbea56406ab652370c047c2fc01df"
+    }
+  },
+  "manifest_self_hash": "excluded; use distribution report SHA-256"
+}

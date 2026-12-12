@@ -1,0 +1,60 @@
+{
+  "version": "4.0",
+  "design": "Hybrid Cloud-Based Production",
+  "full": {
+    "bundled_png": 282,
+    "requires_external_asset_root": false
+  },
+  "lite": {
+    "bundled_png": 0,
+    "asset_catalog": 282,
+    "requires_hydration_for_generator_renderer": true
+  },
+  "runtime": {
+    "python_tested": "3.13.5",
+    "pillow_tested": "12.3.0",
+    "os_tested": "Linux",
+    "font": "explicit authorized file; not bundled",
+    "network_required": false,
+    "cloud_enabled": false,
+    "max_frames_per_job": 120,
+    "decoded_asset_cache_bytes": 67108864,
+    "fps": 30,
+    "profiles": {
+      "lite": [
+        960,
+        540
+      ],
+      "standard": [
+        1280,
+        720
+      ],
+      "full_hd": [
+        1920,
+        1080
+      ]
+    }
+  },
+  "supported": [
+    "STEP10 pilot schema",
+    "STEP11 deterministic brief/plan schema",
+    "QCSession silent RGB PNG",
+    "Number Learning panel",
+    "existing 8 template profiles"
+  ],
+  "not_supported": [
+    "arbitrary 36-preset production scheduling",
+    "scheduled two-scene transitions",
+    "independent limb animation",
+    "3D rig",
+    "lip sync",
+    "actual audio mixing",
+    "final subtitles",
+    "final MP4 export",
+    "automatic private repository retrieval"
+  ],
+  "external_platform_upload": "NOT_RUN",
+  "cloud_deployment": "NOT_RUN",
+  "macbook_runtime": "NOT_RUN",
+  "release_gate": "BLOCKED"
+}
