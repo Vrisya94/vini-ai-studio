@@ -1,0 +1,48 @@
+{
+  "document_id": "VINI-MOT-AUD-SYNC-PILOT-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 10",
+  "test_id": "TEST-006",
+  "status": "Plan Only",
+  "fps": 30,
+  "sample_rate": 48000,
+  "total_frames": 1350,
+  "total_samples": 2160000,
+  "duration_seconds": 45,
+  "duration_extension_frames": 0,
+  "protected_pause_frames": [
+    1050,
+    1200
+  ],
+  "protected_silence_samples": [
+    1680000,
+    1920000
+  ],
+  "visual_plan_reference": "12-animation-system/07-motion-timeline/TEST-006-unified-motion-plan.json",
+  "visual_plan_sha256": "437d13585f738ac35bd72042ebca7302d8bbfbc23be78087463b640adb4d6328",
+  "component_sha256": {
+    "07-motion-timeline/audio-motion-sync-register.json": "c4b89bb1477dd868d9455dd53d5acfe00345381b92511b71bd1ee89472489131",
+    "07-motion-timeline/audio-cue-timeline.json": "a9451081c04d2f4a13f39709c4820a65bc47cec537296363803d4ee6e5e30b1e",
+    "07-motion-timeline/narration-motion-mapping.json": "a1ee8751d75f6adcf66bb8ee9ad7464d1223623f9c804b7172caeb7c124dd343",
+    "07-motion-timeline/subtitle-timing-system.json": "068388f2cee8099923d9fbc3d52758ce01dacf22c67010c184ec0da4d16b2e41",
+    "07-motion-timeline/TEST-006-DRAFT-synchronized-subtitles.srt": "4a8c1ec2d79a269326658b41b516e95755fa388cbea1b4f993549fb01ba91e75",
+    "07-motion-timeline/audio-sync-source-snapshot.json": "a64708801a327a10ef4341d4d8ccb39202ef8012e09e46512c5101b5af07b9d1"
+  },
+  "counts": {
+    "scenes": 6,
+    "tracks": 33,
+    "motion_clips": 7,
+    "instant_boundaries": 5,
+    "audio_cues": 9,
+    "required_narration": 6,
+    "optional_sfx": 3,
+    "subtitle_drafts": 6
+  },
+  "audio_enabled": false,
+  "optional_sfx_enabled": false,
+  "music_enabled": false,
+  "subtitle_enabled": false,
+  "actual_outputs": [],
+  "rights_preflight": "BLOCKED",
+  "release_gate": "BLOCKED"
+}

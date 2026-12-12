@@ -1,0 +1,196 @@
+{
+  "document_id": "VINI-MOT-NARRATION-MAP-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 10",
+  "records": [
+    {
+      "cue_id": "AUDIO-CUE-001",
+      "audio_id": "AUD-NAR-002-SC01-ID",
+      "scene_id": "SCENE-001",
+      "voice_id": "VOICE-001",
+      "transcript": "Halo, teman-teman! Ayo membaca bersama Kaysan.",
+      "related_visual_assets": [
+        "BG-INDOOR-CLASSROOM",
+        "CHAR-001-POSE-001",
+        "PROP-EDUCATIONAL-BOOK"
+      ],
+      "window_frames": [
+        12,
+        138
+      ],
+      "timing_links": [
+        {
+          "clip_id": "MOTION-CLIP-001",
+          "motion_id": "MOT-CHAR-IDLE-001",
+          "track_id": "SCENE-001-CHARACTER",
+          "overlap_frames": [
+            12,
+            120
+          ],
+          "relationship": "scheduled_time_overlap_only"
+        }
+      ],
+      "word_alignment": "NOT_RUN",
+      "lip_sync": "NOT_SUPPORTED",
+      "review_notes": []
+    },
+    {
+      "cue_id": "AUDIO-CUE-002",
+      "audio_id": "AUD-NAR-002-SC02-ID",
+      "scene_id": "SCENE-002",
+      "voice_id": "VOICE-001",
+      "transcript": "Ini buku. Di dalam buku ada gambar, huruf, dan cerita.",
+      "related_visual_assets": [
+        "BG-INDOOR-CLASSROOM",
+        "CHAR-001-POSE-009",
+        "PROP-EDUCATIONAL-BOOK"
+      ],
+      "window_frames": [
+        162,
+        345
+      ],
+      "timing_links": [
+        {
+          "clip_id": "MOTION-CLIP-002",
+          "motion_id": "MOT-OBJ-PULSE-001",
+          "track_id": "SCENE-002-OBJECT",
+          "overlap_frames": [
+            180,
+            210
+          ],
+          "relationship": "scheduled_time_overlap_only"
+        },
+        {
+          "clip_id": "MOTION-CLIP-003",
+          "motion_id": "MOT-CHAR-IDLE-001",
+          "track_id": "SCENE-002-CHARACTER",
+          "overlap_frames": [
+            162,
+            330
+          ],
+          "relationship": "scheduled_time_overlap_only"
+        },
+        {
+          "clip_id": "MOTION-CLIP-004",
+          "motion_id": "MOT-CAM-ZOOM-001",
+          "track_id": "SCENE-002-CAMERA",
+          "overlap_frames": [
+            240,
+            300
+          ],
+          "relationship": "scheduled_time_overlap_only"
+        }
+      ],
+      "word_alignment": "NOT_RUN",
+      "lip_sync": "NOT_SUPPORTED",
+      "review_notes": []
+    },
+    {
+      "cue_id": "AUDIO-CUE-003",
+      "audio_id": "AUD-NAR-002-SC03-ID",
+      "scene_id": "SCENE-003",
+      "voice_id": "VOICE-001",
+      "transcript": "Kita buka buku pelan-pelan. Lihat gambarnya, dengarkan ceritanya, lalu sebutkan kata bersama.",
+      "related_visual_assets": [
+        "BG-INDOOR-PLAYROOM",
+        "CHAR-001-POSE-003",
+        "PROP-EDUCATIONAL-BOOK"
+      ],
+      "window_frames": [
+        375,
+        615
+      ],
+      "timing_links": [],
+      "word_alignment": "NOT_RUN",
+      "lip_sync": "NOT_SUPPORTED",
+      "review_notes": []
+    },
+    {
+      "cue_id": "AUDIO-CUE-004",
+      "audio_id": "AUD-NAR-002-SC04-ID",
+      "scene_id": "SCENE-004",
+      "voice_id": "VOICE-001",
+      "transcript": "Ini huruf A besar dan a kecil. Apel dimulai dengan huruf A. Ayo ucapkan, A, apel!",
+      "related_visual_assets": [
+        "BG-INDOOR-EDUCATIONAL-STUDIO",
+        "CHAR-001-POSE-002",
+        "GFX-ALPHABET-A",
+        "GFX-FRUIT-APPLE"
+      ],
+      "window_frames": [
+        672,
+        915
+      ],
+      "timing_links": [
+        {
+          "clip_id": "MOTION-CLIP-005",
+          "motion_id": "MOT-OBJ-REVEAL-001",
+          "track_id": "SCENE-004-REVEAL-001",
+          "overlap_frames": [
+            672,
+            720
+          ],
+          "relationship": "scheduled_time_overlap_only"
+        }
+      ],
+      "word_alignment": "NOT_RUN",
+      "lip_sync": "NOT_SUPPORTED",
+      "review_notes": [
+        "Apple reveal at frame 690; exact spoken word timing unknown. Require listening or verified word alignment; no automatic retiming."
+      ]
+    },
+    {
+      "cue_id": "AUDIO-CUE-005",
+      "audio_id": "AUD-NAR-002-SC05-ID",
+      "scene_id": "SCENE-005",
+      "voice_id": "VOICE-001",
+      "transcript": "Apel dimulai dengan huruf apa?",
+      "related_visual_assets": [
+        "BG-INDOOR-EDUCATIONAL-STUDIO",
+        "CHAR-001-POSE-008",
+        "GFX-FRUIT-APPLE"
+      ],
+      "window_frames": [
+        969,
+        1050
+      ],
+      "timing_links": [],
+      "word_alignment": "NOT_RUN",
+      "lip_sync": "NOT_SUPPORTED",
+      "review_notes": []
+    },
+    {
+      "cue_id": "AUDIO-CUE-006",
+      "audio_id": "AUD-NAR-002-SC06-ID",
+      "scene_id": "SCENE-006",
+      "voice_id": "VOICE-001",
+      "transcript": "Huruf A! Hebat! Ayo membaca lagi besok.",
+      "related_visual_assets": [
+        "BG-INDOOR-EDUCATIONAL-STUDIO",
+        "CHAR-001-POSE-007",
+        "GFX-ALPHABET-A"
+      ],
+      "window_frames": [
+        1206,
+        1335
+      ],
+      "timing_links": [
+        {
+          "clip_id": "MOTION-CLIP-006",
+          "motion_id": "MOT-CHAR-CELEBRATE-001",
+          "track_id": "SCENE-006-CHARACTER",
+          "overlap_frames": [
+            1206,
+            1260
+          ],
+          "relationship": "scheduled_time_overlap_only"
+        }
+      ],
+      "word_alignment": "NOT_RUN",
+      "lip_sync": "NOT_SUPPORTED",
+      "review_notes": []
+    }
+  ],
+  "policy": "Fixed visual schedule; temporal overlap is not word-level alignment. No lip-sync, forced alignment, voice generation or automatic motion changes.",
+  "release_gate": "BLOCKED"
+}
