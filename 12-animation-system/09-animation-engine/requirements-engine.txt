@@ -1,0 +1,2 @@
+# Tested version in development environment only. Do not install on owner MacBook.
+Pillow==12.3.0

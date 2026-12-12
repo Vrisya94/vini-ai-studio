@@ -1,0 +1,8 @@
+# Engine quality control — v1.0
+VINI-MOT-ENGINE-QC-001
+
+Preflight: verify trusted source snapshot, exact ID/path/hash, complete immutable source and valid plan; fail closed for any mismatch, unauthorized audio/subtitle/release state, invalid profile or frame. Pixel pipeline: verify PNG format/dimensions/alpha, opaque full background coverage, original contain fit, correct pivot and clockwise rotation, fixed screen text and fit, transition weights/coverage and terminal cream. Do not stretch, mirror, replace or mutate source PNG. Compare identical protected-pause samples and evaluate all protected frames numerically. Quiz answer must not appear in question scene. Repeated seek should give identical pixels in same environment. Compare PNG SHA and pixel SHA separately.
+
+Tested in STEP12: 128 project frame render calls (including duplicate checks and preview exports), 8 generated plans/20 scenes, 450 numerical protected frames, 15 actual pixel-comparison samples (five per pause), 116 synthetic transition samples across all eight presets, 19 rejected invalid inputs. See report for details and observed environment. One earlier long-run attempt stopped by environment timeout; completed bounded rerun is the official report. It is not evidence of full-frame rendering for all projects.
+
+Manual review still required: original identity/visual consistency, label readability at output resolution, text wraps and glyph quality, motion comfort, alpha edges, composited overlays, frame continuity, final subtitles, actual audio timing/rights/mixing, complete sequence and release. Font hash is recorded but not a licensing attestation. Visual draft only. No release authorization, even if tests PASS.

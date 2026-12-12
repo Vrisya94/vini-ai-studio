@@ -1,0 +1,28 @@
+{
+  "document_id": "VINI-MOT-ENGINE-CFG-001",
+  "version": "1.0",
+  "fps": 30,
+  "profiles": {
+    "lite": [
+      960,
+      540
+    ],
+    "standard": [
+      1280,
+      720
+    ],
+    "full_hd": [
+      1920,
+      1080
+    ]
+  },
+  "default_profile": "lite",
+  "max_frames_per_job": 120,
+  "decoded_cache_bytes": 67108864,
+  "max_world_buffers": 2,
+  "audio_enabled": false,
+  "subtitle_enabled": false,
+  "cloud_enabled": false,
+  "network_required": false,
+  "release_gate": "BLOCKED"
+}
