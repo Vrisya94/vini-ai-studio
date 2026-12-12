@@ -1,0 +1,2 @@
+# TAHAP 27 STEP 2 — Authorized Execution & Runtime System v1.0
+Additive to STEP 1. Runtime is a provider-neutral development toolkit, not a hosted service. `01-runtime/` contains register, config, preflight, staging, job manager, synthetic encoder and QC evidence. Actual audio, public release and external cloud stay disabled. Use only authorized source packages. No MacBook installation or command execution is required for repository upload.

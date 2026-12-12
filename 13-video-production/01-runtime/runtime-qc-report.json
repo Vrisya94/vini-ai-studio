@@ -1,0 +1,151 @@
+{
+  "document_id": "VINI-VID-RUNTIME-QC-001",
+  "status": "PASS",
+  "scope": "development fixture and staging only",
+  "capability": {
+    "os": "Linux",
+    "python": "3.13.5",
+    "pillow": "12.3.0",
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 7.1.5-0+deb13u1 Copyright (c) 2007-2026 the FFmpeg developers",
+    "libx264_listed": true,
+    "aac_listed": true,
+    "disk_available_bytes": 30847438848,
+    "memory_available_bytes": 3686895616,
+    "external_cloud": "NOT_RUN",
+    "release_gate": "BLOCKED"
+  },
+  "source_step01_hashes": 13,
+  "staging_full": {
+    "status": "PASS",
+    "edition": "full-master",
+    "total_files": 680,
+    "manifest_sha256": "65610d21b75a70e533549d14fbd7c3e4fa9675fb1fb69a014a50f7c8e32dc2db",
+    "source_files_preserved_verified": 664,
+    "original_png_verified": 282,
+    "external_png_required": 0,
+    "audio_ids": 404,
+    "motion_ids": 36,
+    "templates": 8,
+    "previous_animation_files": 222,
+    "render_ready_asset_bytes": true,
+    "release_gate": "BLOCKED"
+  },
+  "staging_lite": {
+    "status": "PASS",
+    "edition": "hydrated-runtime",
+    "total_files": 680,
+    "manifest_sha256": "8a718a4c57cc7fe9b9d136a38aa1f334ad9898e4bcbc45d4eb1e5595d249332c",
+    "source_files_preserved_verified": 664,
+    "original_png_verified": 282,
+    "external_png_required": 0,
+    "audio_ids": 404,
+    "motion_ids": 36,
+    "templates": 8,
+    "previous_animation_files": 222,
+    "render_ready_asset_bytes": true,
+    "release_gate": "BLOCKED"
+  },
+  "pilot_estimate": {
+    "size": [
+      960,
+      540
+    ],
+    "frames": 1350,
+    "batches": 12,
+    "png_budget_per_frame": 1620736,
+    "png_budget_bytes": 2187993600,
+    "wav_budget_bytes": 12964096,
+    "estimated_job_bytes": 2426413824,
+    "disk_limit_bytes": 3221225472,
+    "minimum_memory_bytes": 536870912,
+    "free_bytes": 30847438848,
+    "available_memory_bytes": 3686895616,
+    "status": "PASS"
+  },
+  "pilot_batch_count": 12,
+  "fixture_batch_test": {
+    "first": {
+      "completed_batches": 1,
+      "total_batches": 3,
+      "completed_frames": 3,
+      "new_batches": 1,
+      "release_gate": "BLOCKED"
+    },
+    "resume": {
+      "completed_batches": 3,
+      "total_batches": 3,
+      "completed_frames": 7,
+      "new_batches": 2,
+      "release_gate": "BLOCKED"
+    },
+    "idempotent": {
+      "completed_batches": 3,
+      "total_batches": 3,
+      "completed_frames": 7,
+      "new_batches": 0,
+      "release_gate": "BLOCKED"
+    },
+    "completed_frames": 7,
+    "interrupted_batch_restarted": true
+  },
+  "synthetic_encoding": {
+    "status": "PASS",
+    "kind": "SYNTHETIC_NON_SPEECH_FIXTURE",
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "resolution": [
+      960,
+      540
+    ],
+    "fps": "30/1",
+    "decoded_video_frames": 60,
+    "duration_seconds": 2.0,
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "decoded_audio_sample_frames": 96256,
+    "nominal_audio_sample_frames": 96000,
+    "complete_decode": "PASS",
+    "bytes": 396310,
+    "sha256": "12a219de92ad1aadfbbde3e3d8259a28758880dc18580ef0516474692fa4f028",
+    "elapsed_seconds": 0.948,
+    "actual_narration": false,
+    "release_gate": "BLOCKED"
+  },
+  "negative_tests_rejected": 21,
+  "negative_tests": [
+    "missing Lite asset root",
+    "existing staging destination",
+    "overlapping staging source",
+    "wrong edition as external assets",
+    "tampered source member",
+    "invalid job_id",
+    "invalid batch_frames",
+    "invalid total_frames",
+    "invalid audio_enabled",
+    "invalid publication_enabled",
+    "invalid input_sha256",
+    "extra manifest field",
+    "low disk",
+    "low memory",
+    "disk ceiling exceeded",
+    "interrupted callback",
+    "changed manifest identity",
+    "wrong PNG",
+    "expired deadline",
+    "corrupt checkpoint frame",
+    "orphan partial rejected"
+  ],
+  "elapsed_seconds": 7.047,
+  "not_run": [
+    "external cloud",
+    "live GitHub",
+    "MacBook benchmark",
+    "full pilot MP4",
+    "actual speech",
+    "production audio mixing",
+    "OS-enforced quotas",
+    "power-loss durability"
+  ],
+  "release_gate": "BLOCKED"
+}

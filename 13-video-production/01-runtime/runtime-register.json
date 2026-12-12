@@ -1,0 +1,32 @@
+{
+  "document_id": "VINI-VID-RUNTIME-REG-001",
+  "version": "1.0",
+  "records": [
+    {
+      "runtime_id": "VINI-RT-DEV-001",
+      "type": "current development sandbox",
+      "scope": [
+        "synthetic fixture",
+        "verified staging",
+        "visual draft"
+      ],
+      "network": false,
+      "external_provider": null,
+      "status": "TESTED_SCOPE_ONLY"
+    },
+    {
+      "runtime_id": "VINI-RT-CLOUD-001",
+      "type": "external authorized environment",
+      "status": "NOT_RUN",
+      "provider": null,
+      "authorization": "PENDING",
+      "network": false
+    },
+    {
+      "runtime_id": "VINI-RT-MAC-001",
+      "type": "MacBook browser management",
+      "status": "NO_LOCAL_EXECUTION_REQUIRED"
+    }
+  ],
+  "release_gate": "BLOCKED"
+}

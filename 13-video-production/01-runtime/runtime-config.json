@@ -1,0 +1,39 @@
+{
+  "document_id": "VINI-VID-RUNTIME-CFG-001",
+  "version": "1.0",
+  "release_gate": "BLOCKED",
+  "mode": "development_fixture_and_visual_draft_only",
+  "external_cloud_enabled": false,
+  "network_enabled": false,
+  "publication_enabled": false,
+  "audio_production_enabled": false,
+  "provider": null,
+  "source_commit": null,
+  "profiles": {
+    "lite": [
+      960,
+      540
+    ],
+    "standard": [
+      1280,
+      720
+    ],
+    "full_hd": [
+      1920,
+      1080
+    ]
+  },
+  "fps": 30,
+  "sample_rate": 48000,
+  "max_frames_per_batch": 120,
+  "max_total_frames": 3600,
+  "decoded_cache_bytes": 67108864,
+  "max_world_buffers": 2,
+  "job_disk_limit_bytes": 3221225472,
+  "disk_reserve_bytes": 536870912,
+  "job_time_limit_seconds": 120,
+  "minimum_available_memory_bytes": 536870912,
+  "max_subprocess_seconds": 60,
+  "max_parallel_jobs": 1,
+  "limits_scope": "Internal preflight and cooperative job deadline; no OS-level quota or global scheduler. One writer per job. External runtime authorization required."
+}

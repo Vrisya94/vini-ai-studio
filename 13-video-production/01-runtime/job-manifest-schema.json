@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VINI runtime job manifest v1.0",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "kind": {
+      "enum": [
+        "synthetic_fixture",
+        "visual_draft"
+      ]
+    },
+    "profile": {
+      "enum": [
+        "lite",
+        "standard",
+        "full_hd"
+      ]
+    },
+    "total_frames": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3600
+    },
+    "batch_frames": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 120
+    },
+    "input_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "audio_enabled": {
+      "const": false
+    },
+    "publication_enabled": {
+      "const": false
+    },
+    "release_gate": {
+      "const": "BLOCKED"
+    }
+  },
+  "required": [
+    "job_id",
+    "version",
+    "kind",
+    "profile",
+    "total_frames",
+    "batch_frames",
+    "input_sha256",
+    "audio_enabled",
+    "publication_enabled",
+    "release_gate"
+  ],
+  "additionalProperties": false
+}

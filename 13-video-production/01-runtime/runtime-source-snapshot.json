@@ -1,0 +1,66 @@
+{
+  "document_id": "VINI-VID-RUNTIME-SOURCE-001",
+  "step01_files": {
+    "README.md": "f0a2d7856765981e05827cddf053f6e1c3e88ec1419aebe771eff179ada31d7f",
+    "audit_v4.py": "a92fb719699632c1164033a59d43f34632645cd1136a196f5ba7518714e09464",
+    "hybrid-production-rules.md": "9390fd5e556e4081c5bf3d3428e7f1fdfbbb1b90316f91cf6def5099f6a3398f",
+    "production-dependency-map.json": "112a00e24d495f474ef4d9050657ab43cf845ce89039ac5fe5017836db5b0d47",
+    "production-gap-analysis.json": "f8f1811d088ad2e1df504ef5dccf23be782bc373cb363241b2382bfa730e5bd0",
+    "source-snapshot.json": "eff42dd1887423a10ce23c865e9256d0ccca35b65672c6d6d5decbcd7b4e81ca",
+    "step01-package-validation.json": "cc1db07f44bff8e17f2b97b21b2edc961c5553786a4605de4936408f2a41fa7d",
+    "step01-test-plan.md": "8ee55bff1d01d4367603b8545f22fdb6e08886591fa3a1c03000c1a3471514e2",
+    "v4-readiness-audit.json": "851a15a95c1770471ec59d57872a15172ccc1538a7a85ed6f767b762b1ad291c",
+    "video-output-standards.md": "75c65df98eca3430be6d7540b650b05356a6f08ca1f1809d4e3ebae3c9c5485f",
+    "video-production-architecture.md": "07b03ccacb886bb91362804fcedee4988de04f1f5a5f14bdb5df7757eddf061f",
+    "video-production-config.json": "46ddc82804b0f7d37124c71afe57b27e15b00c4a6bce6e9d0470a5036b05b850",
+    "video-production-roadmap.md": "6d86e44e941dc5102e106805f90eb541787d2c15777a49f4116597127cdcc680"
+  },
+  "distribution_archives": {
+    "full-master": {
+      "filename": "vini-ai-studio-motion-v4-full.zip",
+      "bytes": 60861817,
+      "sha256": "c369c92b160704ae342325bd869b2abb06b2162a7dd5625020ed493c71bb4065",
+      "files": 680,
+      "manifest_records_verified": 679,
+      "verifier": {
+        "status": "PASS",
+        "edition": "full-master",
+        "total_files": 680,
+        "manifest_sha256": "65610d21b75a70e533549d14fbd7c3e4fa9675fb1fb69a014a50f7c8e32dc2db",
+        "source_files_preserved_verified": 664,
+        "original_png_verified": 282,
+        "external_png_required": 0,
+        "audio_ids": 404,
+        "motion_ids": 36,
+        "templates": 8,
+        "previous_animation_files": 222,
+        "render_ready_asset_bytes": true,
+        "release_gate": "BLOCKED"
+      }
+    },
+    "cloud-lite": {
+      "filename": "vini-ai-studio-motion-v4-lite.zip",
+      "bytes": 1203292,
+      "sha256": "1f0c86e632fa6ff8cdc98219b2e725f91a077b39cf150a6f55c3fb1958ab051f",
+      "files": 398,
+      "manifest_records_verified": 397,
+      "verifier": {
+        "status": "PASS",
+        "edition": "cloud-lite",
+        "total_files": 398,
+        "manifest_sha256": "9c338906584e9ad5b31ddb255a58109ee6207f80a7e1cb727b69e86603913159",
+        "source_files_preserved_verified": 382,
+        "original_png_verified": 0,
+        "external_png_required": 282,
+        "audio_ids": 404,
+        "motion_ids": 36,
+        "templates": 8,
+        "previous_animation_files": 222,
+        "render_ready_asset_bytes": false,
+        "release_gate": "BLOCKED"
+      }
+    }
+  },
+  "step01_zip_sha256": "83f5366c4cf213289b8f9420c6016932edab47a95dab6aaa65f8784eb4e004e0",
+  "source_scope": "Archive baseline only; live repository not checked"
+}

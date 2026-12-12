@@ -1,0 +1,12 @@
+{
+  "job_id": "TEST-006-DRAFT",
+  "version": "1.0",
+  "kind": "visual_draft",
+  "profile": "lite",
+  "total_frames": 1350,
+  "batch_frames": 120,
+  "input_sha256": "2be6f588a13da8a2e625fae7a40a3d2139481f7989aa7b14aa922f6e4f81e4ee",
+  "audio_enabled": false,
+  "publication_enabled": false,
+  "release_gate": "BLOCKED"
+}
