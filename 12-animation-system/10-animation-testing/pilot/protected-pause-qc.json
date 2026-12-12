@@ -1,0 +1,22 @@
+{
+  "document_id": "VINI-MOT-PILOT-PAUSE-001",
+  "version": "1.0",
+  "status": "PASS",
+  "frame_interval": [
+    1050,
+    1200
+  ],
+  "seconds_interval": [
+    35,
+    40
+  ],
+  "frames_checked": 150,
+  "unique_full_rgb_sha256": 1,
+  "pixel_sha256": "18e357dccc979118689092e1b7e9eeca44f863cf4646548a616dc911693eeaff",
+  "numeric_state_identical": true,
+  "planned_cue_intrusions": 0,
+  "answer_scene_first_frame": 1200,
+  "mixed_audio_silence": "NOT_RUN",
+  "webm_has_audio_track": false,
+  "scope": "All source PNG pause frames, not a claim of bit-identical lossy encoded video pixels."
+}

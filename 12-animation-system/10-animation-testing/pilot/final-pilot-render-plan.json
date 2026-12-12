@@ -1,0 +1,95 @@
+{
+  "document_id": "VINI-MOT-PILOT-RENDER-001",
+  "version": "1.0",
+  "test_id": "TEST-006",
+  "source_plan": "12-animation-system/07-motion-timeline/TEST-006-synchronized-production-plan.json",
+  "source_plan_sha256": "c6a3a01f5068de4bca45a7477ddb008df5aebc78d88f6e7da60ed22242e69f99",
+  "profile": "lite",
+  "size": [
+    960,
+    540
+  ],
+  "fps": 30,
+  "total_frames": 1350,
+  "duration_seconds": 45,
+  "scene_boundaries_frames": [
+    0,
+    150,
+    360,
+    660,
+    960,
+    1200,
+    1350
+  ],
+  "protected_pause_frames": [
+    1050,
+    1200
+  ],
+  "max_batch_frames": 120,
+  "batches": [
+    {
+      "batch_id": 1,
+      "start_frame": 0,
+      "end_frame_exclusive": 120
+    },
+    {
+      "batch_id": 2,
+      "start_frame": 120,
+      "end_frame_exclusive": 240
+    },
+    {
+      "batch_id": 3,
+      "start_frame": 240,
+      "end_frame_exclusive": 360
+    },
+    {
+      "batch_id": 4,
+      "start_frame": 360,
+      "end_frame_exclusive": 480
+    },
+    {
+      "batch_id": 5,
+      "start_frame": 480,
+      "end_frame_exclusive": 600
+    },
+    {
+      "batch_id": 6,
+      "start_frame": 600,
+      "end_frame_exclusive": 720
+    },
+    {
+      "batch_id": 7,
+      "start_frame": 720,
+      "end_frame_exclusive": 840
+    },
+    {
+      "batch_id": 8,
+      "start_frame": 840,
+      "end_frame_exclusive": 960
+    },
+    {
+      "batch_id": 9,
+      "start_frame": 960,
+      "end_frame_exclusive": 1080
+    },
+    {
+      "batch_id": 10,
+      "start_frame": 1080,
+      "end_frame_exclusive": 1200
+    },
+    {
+      "batch_id": 11,
+      "start_frame": 1200,
+      "end_frame_exclusive": 1320
+    },
+    {
+      "batch_id": 12,
+      "start_frame": 1320,
+      "end_frame_exclusive": 1350
+    }
+  ],
+  "audio_enabled": false,
+  "subtitle_enabled": false,
+  "cloud_enabled": false,
+  "release_gate": "BLOCKED"
+}

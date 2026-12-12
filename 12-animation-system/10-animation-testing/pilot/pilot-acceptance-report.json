@@ -1,0 +1,59 @@
+{
+  "document_id": "VINI-MOT-PILOT-ACCEPT-001",
+  "version": "1.0",
+  "technical_status": "PASS",
+  "owner_visual_review": "REVIEW",
+  "release_gate": "BLOCKED",
+  "checks": {
+    "source_integrity": "PASS",
+    "frame_sequence": "PASS",
+    "numeric_motion_continuity": "PASS",
+    "pixel_difference_inventory": "PASS",
+    "protected_pause_png": "PASS",
+    "preview_decode": "PASS",
+    "contact_sheet_sample_review": "REVIEW",
+    "full_motion_human_review": "REVIEW",
+    "font_license_review": "REVIEW",
+    "actual_audio_rights_and_qc": "BLOCKED",
+    "final_subtitles": "NOT_RUN",
+    "mixed_audio_silence": "NOT_RUN",
+    "external_cloud_deployment": "NOT_RUN",
+    "macbook_benchmark": "NOT_RUN",
+    "final_mp4_export": "NOT_RUN"
+  },
+  "observations": [
+    "Contact sheet shows Kaysan in all six scenes except final intentional cream frame.",
+    "Scene 004 places lowercase a near apple; review on intended device.",
+    "Scene 003 and 005 are intentionally static; no lip sync or independent limb motion.",
+    "Draft silent preview cannot establish narration alignment or final educational pacing."
+  ],
+  "owner_approval": null,
+  "runtime": {
+    "python": "3.13.5",
+    "pillow": "12.3.0",
+    "os": "linux",
+    "completed_batch_wall_seconds": 45.794,
+    "validation_wall_seconds": 22.803,
+    "resumed_runtime": {
+      "font_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+      "cache_peak_bytes": 23121936,
+      "loaded_assets": [
+        "BG-INDOOR-EDUCATIONAL-STUDIO",
+        "BG-INDOOR-PLAYROOM",
+        "CHAR-001-POSE-002",
+        "CHAR-001-POSE-003",
+        "CHAR-001-POSE-007",
+        "CHAR-001-POSE-008",
+        "GFX-ALPHABET-A",
+        "GFX-FRUIT-APPLE",
+        "PROP-EDUCATIONAL-BOOK"
+      ],
+      "wall_seconds": 13.644,
+      "peak_rss_platform_units": 161596,
+      "platform": "linux",
+      "scope": "batches 6–12 only"
+    },
+    "full_run_peak_rss": "NOT_MEASURED because initial run was interrupted",
+    "initial_execution": "Timed out after batches 1–5 and partial batch 6; incomplete batch 6 regenerated. All completed outputs validated."
+  }
+}

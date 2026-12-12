@@ -1,0 +1,40 @@
+{
+  "document_id": "VINI-MOT-PILOT-PREVIEW-001",
+  "version": "1.0",
+  "status": "PASS",
+  "video": {
+    "filename": "vini-step14-TEST-006-silent-preview.webm",
+    "bytes": 1605758,
+    "sha256": "2be6f588a13da8a2e625fae7a40a3d2139481f7989aa7b14aa922f6e4f81e4ee",
+    "codec": "vp9",
+    "container": "webm",
+    "size": [
+      960,
+      540
+    ],
+    "fps": "30/1",
+    "decoded_frames": 1350,
+    "duration_seconds": 45,
+    "audio_streams": 0,
+    "pixel_format": "yuv420p",
+    "encoding": "lossy draft; not source pixel equivalence"
+  },
+  "contact_sheet": {
+    "filename": "vini-step14-pilot-contact-sheet.jpg",
+    "sha256": "82969aa7209508735c5076f2bb2e2b3da0418c341fc39f480686f3d907f5e8f2",
+    "bytes": 177028,
+    "sample_frames": [
+      0,
+      270,
+      450,
+      689,
+      690,
+      1050,
+      1199,
+      1200,
+      1349
+    ]
+  },
+  "actual_media_in_repository_package": false,
+  "release_gate": "BLOCKED"
+}

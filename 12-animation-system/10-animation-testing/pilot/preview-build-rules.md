@@ -1,0 +1,3 @@
+# Preview Build Rules
+Only on an authorized compatible development environment with FFmpeg/FFprobe already available. After full sequence validation, create a silent WebM draft. Example from the actual run: `ffmpeg -framerate 30 -i <frames>/frame-%06d.png -frames:v 1350 -an -c:v libvpx-vp9 -deadline realtime -cpu-used 8 -threads 4 -b:v 0 -crf 30 -pix_fmt yuv420p <new-preview>.webm`.
+Inspect with `ffprobe -v error -count_frames -show_streams -show_format -of json <new-preview>.webm`. Require exactly one video stream, VP9, 960x540, 30/1, 1350 decoded frames and 45 seconds. No audio stream. Do not treat lossy video as bit-identical to source PNG. Keep preview private until release approval. No MP4 export or MacBook installation is required.

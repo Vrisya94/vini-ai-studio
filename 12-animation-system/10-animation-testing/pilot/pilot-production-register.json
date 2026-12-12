@@ -1,0 +1,19 @@
+{
+  "document_id": "VINI-MOT-PILOT-REG-001",
+  "version": "1.0",
+  "test_id": "TEST-006",
+  "project_id": "VINI-STORYBOARD-DEMO-001-v1.0",
+  "title": "Ayo Membaca Bersama Kaysan",
+  "source_plan_sha256": "c6a3a01f5068de4bca45a7477ddb008df5aebc78d88f6e7da60ed22242e69f99",
+  "status": "Visual draft rendered; review pending",
+  "scenes": 6,
+  "tracks": 33,
+  "motion_clips": 7,
+  "hard_cut_boundaries": 5,
+  "planned_audio_cues": 9,
+  "audio_enabled": false,
+  "subtitle_enabled": false,
+  "rendered_png_count": 1350,
+  "preview_format": "WebM VP9",
+  "release_gate": "BLOCKED"
+}
