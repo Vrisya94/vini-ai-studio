@@ -1,0 +1,42 @@
+{
+  "document_id": "VINI-MOT-STATE-SPEC-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 5",
+  "release_gate": "BLOCKED",
+  "fps": 30,
+  "interval": "[start_frame,end_frame_exclusive)",
+  "representations": [
+    "full_body",
+    "standalone_closeup"
+  ],
+  "state_fields": [
+    "state_id",
+    "scene_id",
+    "asset_id",
+    "start_frame",
+    "end_frame_exclusive",
+    "alignment_mode",
+    "slot_xywh",
+    "motion_clips",
+    "transition_in",
+    "audio_enabled",
+    "explicit_reframe"
+  ],
+  "transition_in": [
+    "initial",
+    "scene_boundary",
+    "in_scene_static_cut"
+  ],
+  "rules": {
+    "one_active_character_state": true,
+    "pose_and_expression_overlay": false,
+    "motion_clip_must_fit_state": true,
+    "in_scene_cut_requires_static_boundary": "Both adjoining states have no motion clips; identical slot and alignment.",
+    "explicit_reframe_for_representation_or_group_change": true,
+    "protected_pause_static": true,
+    "audio_enabled": false,
+    "reference_sampler_motion_scope": "Identity-start and identity-return clips only; STEP 9 will handle nonidentity terminal states and visibility."
+  },
+  "actual_outputs": [],
+  "runtime_status": "NOT_RUN"
+}

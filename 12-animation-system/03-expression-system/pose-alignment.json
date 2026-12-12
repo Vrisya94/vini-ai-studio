@@ -1,0 +1,80 @@
+{
+  "document_id": "VINI-MOT-ALIGN-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 5",
+  "release_gate": "BLOCKED",
+  "canvas_px": [
+    1920,
+    1080
+  ],
+  "default_mode": "step02_centered_contain",
+  "opt_in_mode": "common_visible_height",
+  "groups": [
+    {
+      "group_id": "standing",
+      "asset_ids": [
+        "CHAR-001-POSE-001",
+        "CHAR-001-POSE-002",
+        "CHAR-001-POSE-003",
+        "CHAR-001-POSE-004",
+        "CHAR-001-POSE-008",
+        "CHAR-001-POSE-009"
+      ],
+      "max_visible_aspect_ratio": 0.8521739130434782,
+      "anchor_policy": "bottom_center",
+      "alignment_mode": "common_visible_height",
+      "review_status": "NOT_RUN"
+    },
+    {
+      "group_id": "seated",
+      "asset_ids": [
+        "CHAR-001-POSE-005"
+      ],
+      "max_visible_aspect_ratio": 0.6701030927835051,
+      "anchor_policy": "bottom_center",
+      "alignment_mode": "common_visible_height",
+      "review_status": "NOT_RUN"
+    },
+    {
+      "group_id": "walking_single",
+      "asset_ids": [
+        "CHAR-001-POSE-006"
+      ],
+      "max_visible_aspect_ratio": 0.5552238805970149,
+      "anchor_policy": "bottom_center",
+      "alignment_mode": "common_visible_height",
+      "review_status": "NOT_RUN"
+    },
+    {
+      "group_id": "celebrating_airborne",
+      "asset_ids": [
+        "CHAR-001-POSE-007"
+      ],
+      "max_visible_aspect_ratio": 0.7516556291390728,
+      "anchor_policy": "bottom_center",
+      "alignment_mode": "common_visible_height",
+      "review_status": "NOT_RUN"
+    },
+    {
+      "group_id": "expression_closeup",
+      "asset_ids": [
+        "CHAR-001-EXP-001",
+        "CHAR-001-EXP-002",
+        "CHAR-001-EXP-003",
+        "CHAR-001-EXP-004",
+        "CHAR-001-EXP-005"
+      ],
+      "max_visible_aspect_ratio": 0.7857142857142857,
+      "anchor_policy": "center",
+      "alignment_mode": "common_visible_height",
+      "review_status": "NOT_RUN"
+    }
+  ],
+  "reference_slot_xywh": [
+    0.08,
+    0.25,
+    0.4,
+    0.65
+  ],
+  "note": "Opt-in per shot, group-specific. Common visible height uses maximum aspect ratio. Not an anatomical landmark or guaranteed size match. Seated/walking/airborne separate. No source PNG changes; magnification flagged, not quality approval."
+}

@@ -1,0 +1,1089 @@
+{
+  "document_id": "VINI-MOT-STATE-TRANS-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 5",
+  "release_gate": "BLOCKED",
+  "counts": {
+    "pose_pairs": 72,
+    "expression_pairs": 20,
+    "total_pairs": 92,
+    "in_scene_candidates": 50,
+    "scene_boundary_only": 42
+  },
+  "cross_representation": {
+    "allowed_contexts": [
+      "scene_boundary"
+    ],
+    "transition_type": "hard_cut",
+    "duration_frames": 0,
+    "explicit_reframe_required": true,
+    "face_overlay": false,
+    "approval_status": "Pending"
+  },
+  "same_asset": "hold_without_transition",
+  "protected_pause": "No state change at or inside [pause_start,pause_end); hold prior state; no active motion intersecting pause.",
+  "records": [
+    {
+      "from_asset_id": "CHAR-001-POSE-001",
+      "to_asset_id": "CHAR-001-POSE-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-001",
+      "to_asset_id": "CHAR-001-POSE-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-001",
+      "to_asset_id": "CHAR-001-POSE-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-001",
+      "to_asset_id": "CHAR-001-POSE-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-001",
+      "to_asset_id": "CHAR-001-POSE-006",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-001",
+      "to_asset_id": "CHAR-001-POSE-007",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-001",
+      "to_asset_id": "CHAR-001-POSE-008",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-001",
+      "to_asset_id": "CHAR-001-POSE-009",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-002",
+      "to_asset_id": "CHAR-001-POSE-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-002",
+      "to_asset_id": "CHAR-001-POSE-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-002",
+      "to_asset_id": "CHAR-001-POSE-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-002",
+      "to_asset_id": "CHAR-001-POSE-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-002",
+      "to_asset_id": "CHAR-001-POSE-006",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-002",
+      "to_asset_id": "CHAR-001-POSE-007",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-002",
+      "to_asset_id": "CHAR-001-POSE-008",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-002",
+      "to_asset_id": "CHAR-001-POSE-009",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-003",
+      "to_asset_id": "CHAR-001-POSE-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-003",
+      "to_asset_id": "CHAR-001-POSE-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-003",
+      "to_asset_id": "CHAR-001-POSE-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-003",
+      "to_asset_id": "CHAR-001-POSE-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-003",
+      "to_asset_id": "CHAR-001-POSE-006",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-003",
+      "to_asset_id": "CHAR-001-POSE-007",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-003",
+      "to_asset_id": "CHAR-001-POSE-008",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-003",
+      "to_asset_id": "CHAR-001-POSE-009",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-004",
+      "to_asset_id": "CHAR-001-POSE-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-004",
+      "to_asset_id": "CHAR-001-POSE-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-004",
+      "to_asset_id": "CHAR-001-POSE-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-004",
+      "to_asset_id": "CHAR-001-POSE-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-004",
+      "to_asset_id": "CHAR-001-POSE-006",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-004",
+      "to_asset_id": "CHAR-001-POSE-007",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-004",
+      "to_asset_id": "CHAR-001-POSE-008",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-004",
+      "to_asset_id": "CHAR-001-POSE-009",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-005",
+      "to_asset_id": "CHAR-001-POSE-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-005",
+      "to_asset_id": "CHAR-001-POSE-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-005",
+      "to_asset_id": "CHAR-001-POSE-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-005",
+      "to_asset_id": "CHAR-001-POSE-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-005",
+      "to_asset_id": "CHAR-001-POSE-006",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-005",
+      "to_asset_id": "CHAR-001-POSE-007",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-005",
+      "to_asset_id": "CHAR-001-POSE-008",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-005",
+      "to_asset_id": "CHAR-001-POSE-009",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-006",
+      "to_asset_id": "CHAR-001-POSE-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-006",
+      "to_asset_id": "CHAR-001-POSE-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-006",
+      "to_asset_id": "CHAR-001-POSE-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-006",
+      "to_asset_id": "CHAR-001-POSE-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-006",
+      "to_asset_id": "CHAR-001-POSE-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-006",
+      "to_asset_id": "CHAR-001-POSE-007",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-006",
+      "to_asset_id": "CHAR-001-POSE-008",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-006",
+      "to_asset_id": "CHAR-001-POSE-009",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-007",
+      "to_asset_id": "CHAR-001-POSE-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-007",
+      "to_asset_id": "CHAR-001-POSE-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-007",
+      "to_asset_id": "CHAR-001-POSE-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-007",
+      "to_asset_id": "CHAR-001-POSE-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-007",
+      "to_asset_id": "CHAR-001-POSE-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-007",
+      "to_asset_id": "CHAR-001-POSE-006",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-007",
+      "to_asset_id": "CHAR-001-POSE-008",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-007",
+      "to_asset_id": "CHAR-001-POSE-009",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-008",
+      "to_asset_id": "CHAR-001-POSE-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-008",
+      "to_asset_id": "CHAR-001-POSE-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-008",
+      "to_asset_id": "CHAR-001-POSE-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-008",
+      "to_asset_id": "CHAR-001-POSE-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-008",
+      "to_asset_id": "CHAR-001-POSE-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-008",
+      "to_asset_id": "CHAR-001-POSE-006",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-008",
+      "to_asset_id": "CHAR-001-POSE-007",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-008",
+      "to_asset_id": "CHAR-001-POSE-009",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-009",
+      "to_asset_id": "CHAR-001-POSE-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-009",
+      "to_asset_id": "CHAR-001-POSE-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-009",
+      "to_asset_id": "CHAR-001-POSE-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-009",
+      "to_asset_id": "CHAR-001-POSE-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-009",
+      "to_asset_id": "CHAR-001-POSE-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-009",
+      "to_asset_id": "CHAR-001-POSE-006",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-009",
+      "to_asset_id": "CHAR-001-POSE-007",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-POSE-009",
+      "to_asset_id": "CHAR-001-POSE-008",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-001",
+      "to_asset_id": "CHAR-001-EXP-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-001",
+      "to_asset_id": "CHAR-001-EXP-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-001",
+      "to_asset_id": "CHAR-001-EXP-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-001",
+      "to_asset_id": "CHAR-001-EXP-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-002",
+      "to_asset_id": "CHAR-001-EXP-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-002",
+      "to_asset_id": "CHAR-001-EXP-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-002",
+      "to_asset_id": "CHAR-001-EXP-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-002",
+      "to_asset_id": "CHAR-001-EXP-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-003",
+      "to_asset_id": "CHAR-001-EXP-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-003",
+      "to_asset_id": "CHAR-001-EXP-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-003",
+      "to_asset_id": "CHAR-001-EXP-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-003",
+      "to_asset_id": "CHAR-001-EXP-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-004",
+      "to_asset_id": "CHAR-001-EXP-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-004",
+      "to_asset_id": "CHAR-001-EXP-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-004",
+      "to_asset_id": "CHAR-001-EXP-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-004",
+      "to_asset_id": "CHAR-001-EXP-005",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-005",
+      "to_asset_id": "CHAR-001-EXP-001",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-005",
+      "to_asset_id": "CHAR-001-EXP-002",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-005",
+      "to_asset_id": "CHAR-001-EXP-003",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    },
+    {
+      "from_asset_id": "CHAR-001-EXP-005",
+      "to_asset_id": "CHAR-001-EXP-004",
+      "transition_type": "hard_cut",
+      "duration_frames": 0,
+      "allowed_contexts": [
+        "scene_boundary",
+        "in_scene_static_cut"
+      ],
+      "alignment_review": "NOT_RUN",
+      "approval_status": "Pending"
+    }
+  ]
+}
