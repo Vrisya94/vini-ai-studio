@@ -1,0 +1,61 @@
+{
+  "document_id": "VINI-MOT-TPL-REG-001",
+  "version": "1.0",
+  "counts": {
+    "templates": 8,
+    "visual_ids": 282,
+    "audio_ids": 404,
+    "motion_ids": 36
+  },
+  "records": [
+    {
+      "template_id": "TPL-ANIM-ALPHABET-001",
+      "name": "Alphabet Learning",
+      "profile_path": "profiles/tpl-anim-alphabet-001-v1.json",
+      "sha256": "0006b99369e976ae98099edaefb055b180790d53db05ed7c9570271114168440"
+    },
+    {
+      "template_id": "TPL-ANIM-NUMBER-001",
+      "name": "Number Learning",
+      "profile_path": "profiles/tpl-anim-number-001-v1.json",
+      "sha256": "016a8929dee32b52ab8dc130ccc8d631c7f4d5bdd59a7e645fd7315220671d5b"
+    },
+    {
+      "template_id": "TPL-ANIM-VOCABULARY-001",
+      "name": "Vocabulary Learning",
+      "profile_path": "profiles/tpl-anim-vocabulary-001-v1.json",
+      "sha256": "e94acbf52a5b032929761eaabed44a77e0b82cf8ad250824063bb9bca4298867"
+    },
+    {
+      "template_id": "TPL-ANIM-COLOR-SHAPE-001",
+      "name": "Color & Shape Learning",
+      "profile_path": "profiles/tpl-anim-color-shape-001-v1.json",
+      "sha256": "de331402177d3dc2648fcca02751e012c947a62e27718a8ca84522638ca70992"
+    },
+    {
+      "template_id": "TPL-ANIM-STORYBOOK-001",
+      "name": "Animated Storybook",
+      "profile_path": "profiles/tpl-anim-storybook-001-v1.json",
+      "sha256": "42293d35269435d97aa7744242d386874e5ab7ada33dd29726e71f02ce90b74b"
+    },
+    {
+      "template_id": "TPL-ANIM-QUIZ-001",
+      "name": "Interactive Quiz Video",
+      "profile_path": "profiles/tpl-anim-quiz-001-v1.json",
+      "sha256": "be131e5873f0f0ab88a1c5b9c923c265965c632155d7a1d24452671095420bc1"
+    },
+    {
+      "template_id": "TPL-ANIM-PRESENTATION-001",
+      "name": "Educational Presentation",
+      "profile_path": "profiles/tpl-anim-presentation-001-v1.json",
+      "sha256": "51ed5994a73f2989a13372571c20416d400d34a2b5e01f80b17f6754d87f5dd1"
+    },
+    {
+      "template_id": "TPL-ANIM-SHORT-001",
+      "name": "Short Educational Video",
+      "profile_path": "profiles/tpl-anim-short-001-v1.json",
+      "sha256": "ef7ea2ca559b7d4fc3af70086adfe558e6368e40d3b9e81fabe45c41a2eb07ae"
+    }
+  ],
+  "release_gate": "BLOCKED"
+}

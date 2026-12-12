@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VINI STEP11 draft plan envelope",
+  "type": "object",
+  "required": [
+    "document_id",
+    "version",
+    "status",
+    "brief",
+    "fps",
+    "canvas_px",
+    "output_size_px",
+    "total_frames",
+    "sample_rate",
+    "scenes",
+    "boundaries",
+    "audio_cues",
+    "narration_requests",
+    "subtitle_drafts",
+    "protected_pauses",
+    "source_sha256",
+    "audio_enabled",
+    "subtitle_enabled",
+    "cloud_enabled",
+    "actual_outputs",
+    "release_gate",
+    "engine_compatibility",
+    "counts"
+  ],
+  "properties": {
+    "document_id": {
+      "const": "VINI-MOT-PRODUCTION-DRAFT-001"
+    },
+    "version": {
+      "const": "1.0"
+    },
+    "status": {
+      "const": "Plan Only"
+    },
+    "brief": {
+      "$ref": "animation-brief-schema.json"
+    },
+    "fps": {
+      "const": 30
+    },
+    "canvas_px": {
+      "const": [
+        1920,
+        1080
+      ]
+    },
+    "sample_rate": {
+      "const": 48000
+    },
+    "total_frames": {
+      "type": "integer",
+      "minimum": 180,
+      "maximum": 3600
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "scene_id",
+          "start_frame",
+          "end_frame_exclusive",
+          "kind",
+          "tracks",
+          "motion_clips",
+          "camera",
+          "protected_pause_frames"
+        ]
+      }
+    },
+    "boundaries": {
+      "type": "array"
+    },
+    "audio_cues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "audio_id",
+          "start_frame",
+          "end_frame_exclusive",
+          "enabled",
+          "actual_file"
+        ],
+        "properties": {
+          "enabled": {
+            "const": false
+          },
+          "actual_file": {
+            "const": null
+          }
+        }
+      }
+    },
+    "narration_requests": {
+      "type": "array"
+    },
+    "subtitle_drafts": {
+      "type": "array"
+    },
+    "protected_pauses": {
+      "type": "array"
+    },
+    "source_sha256": {
+      "type": "object"
+    },
+    "audio_enabled": {
+      "const": false
+    },
+    "subtitle_enabled": {
+      "const": false
+    },
+    "cloud_enabled": {
+      "const": false
+    },
+    "actual_outputs": {
+      "const": []
+    },
+    "release_gate": {
+      "const": "BLOCKED"
+    },
+    "engine_compatibility": {
+      "const": "STEP11_DRAFT_NOT_STEP9_PILOT_SCHEMA"
+    },
+    "counts": {
+      "type": "object"
+    },
+    "output_size_px": {
+      "enum": [
+        [
+          960,
+          540
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          1920,
+          1080
+        ]
+      ]
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,31 @@
+{
+  "template_id": "TPL-ANIM-NUMBER-001",
+  "version": "1.0",
+  "name": "Number Learning",
+  "mode": "teach",
+  "allowed_collections": [
+    "GFX-NUMBERS"
+  ],
+  "min_items": 1,
+  "max_items": 10,
+  "minimum_scene_seconds": 6,
+  "max_project_seconds": 120,
+  "question_pause_seconds": 0,
+  "required_variant": null,
+  "custom_text_required": false,
+  "languages": [
+    "id-ID",
+    "en-US",
+    "bilingual"
+  ],
+  "language_policy": "story/presentation require authored text and unbound narration request; other profiles plan existing pronunciation IDs only; embedded labels preserved",
+  "character_pose": "CHAR-001-POSE-009",
+  "default_background": "BG-INDOOR-CLASSROOM",
+  "motion_candidates": {
+    "character": "MOT-CHAR-IDLE-001",
+    "object": "MOT-OBJ-PULSE-001",
+    "camera": "MOT-CAM-STATIC-001",
+    "transition": "MOT-TRANS-CUT-001"
+  },
+  "release_gate": "BLOCKED"
+}

@@ -1,0 +1,3845 @@
+[
+  {
+    "document_id": "VINI-MOT-PRODUCTION-DRAFT-001",
+    "version": "1.0",
+    "status": "Plan Only",
+    "brief": {
+      "project_id": "VINI-ANIM-ALPHABET-001-v1.0",
+      "template_id": "TPL-ANIM-ALPHABET-001",
+      "topic": "Alphabet Learning",
+      "audience_age": [
+        4,
+        6
+      ],
+      "language": "bilingual",
+      "duration_seconds": 16,
+      "output_profile": "lite",
+      "items": [
+        {
+          "asset_id": "GFX-ALPHABET-A"
+        },
+        {
+          "asset_id": "GFX-ALPHABET-B"
+        }
+      ]
+    },
+    "fps": 30,
+    "canvas_px": [
+      1920,
+      1080
+    ],
+    "output_size_px": [
+      960,
+      540
+    ],
+    "total_frames": 480,
+    "sample_rate": 48000,
+    "scenes": [
+      {
+        "scene_id": "SCENE-001",
+        "start_frame": 0,
+        "end_frame_exclusive": 240,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-001-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-001-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-ALPHABET-A",
+            "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-a-v1.png",
+            "sha256": "a5e70df51172c76c8c7a96d131ff0132d74e6e26cd3a565fdee69715d65c84a3",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              902,
+              406
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-001-CHARACTER-CLIP",
+            "track_id": "SCENE-001-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 60,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-001-OBJECT-CLIP",
+            "track_id": "SCENE-001-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 30,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      },
+      {
+        "scene_id": "SCENE-002",
+        "start_frame": 240,
+        "end_frame_exclusive": 480,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-002-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-002-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-ALPHABET-B",
+            "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-b-v1.png",
+            "sha256": "cc7b586a44b9a0c20146aab81360c4da85b0f8e84bf73778ea6d26170cd79deb",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              871,
+              430
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-002-CHARACTER-CLIP",
+            "track_id": "SCENE-002-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 240,
+            "end_frame_exclusive": 300,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-002-OBJECT-CLIP",
+            "track_id": "SCENE-002-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 240,
+            "end_frame_exclusive": 270,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      }
+    ],
+    "boundaries": [
+      {
+        "frame": 240,
+        "from_scene_id": "SCENE-001",
+        "to_scene_id": "SCENE-002",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      }
+    ],
+    "audio_cues": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-PRON-ALPHABET-A-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "A",
+        "start_frame": 30,
+        "end_frame_exclusive": 90,
+        "start_sample": 48000,
+        "end_sample_exclusive": 144000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-PRON-ALPHABET-A-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "A",
+        "start_frame": 120,
+        "end_frame_exclusive": 180,
+        "start_sample": 192000,
+        "end_sample_exclusive": 288000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-003",
+        "scene_id": "SCENE-002",
+        "audio_id": "AUD-PRON-ALPHABET-B-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "B",
+        "start_frame": 270,
+        "end_frame_exclusive": 330,
+        "start_sample": 432000,
+        "end_sample_exclusive": 528000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-004",
+        "scene_id": "SCENE-002",
+        "audio_id": "AUD-PRON-ALPHABET-B-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "B",
+        "start_frame": 360,
+        "end_frame_exclusive": 420,
+        "start_sample": 576000,
+        "end_sample_exclusive": 672000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      }
+    ],
+    "narration_requests": [],
+    "subtitle_drafts": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-001",
+        "text": "A",
+        "start_frame": 30,
+        "end_frame_exclusive": 90,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-001",
+        "text": "A",
+        "start_frame": 120,
+        "end_frame_exclusive": 180,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-003",
+        "scene_id": "SCENE-002",
+        "text": "B",
+        "start_frame": 270,
+        "end_frame_exclusive": 330,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-004",
+        "scene_id": "SCENE-002",
+        "text": "B",
+        "start_frame": 360,
+        "end_frame_exclusive": 420,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      }
+    ],
+    "protected_pauses": [],
+    "source_sha256": {
+      "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+      "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+      "12-animation-system/07-motion-timeline/master-motion-index.json": "b1ca250f2eba7ec36215d0dfff19e0bdb84aa26b2dc61df54f5ebc3d5282dc0f"
+    },
+    "audio_enabled": false,
+    "subtitle_enabled": false,
+    "cloud_enabled": false,
+    "actual_outputs": [],
+    "release_gate": "BLOCKED",
+    "engine_compatibility": "STEP11_DRAFT_NOT_STEP9_PILOT_SCHEMA",
+    "counts": {
+      "scenes": 2,
+      "tracks": 8,
+      "motion_clips": 4,
+      "audio_cues": 4,
+      "unbound_narration_requests": 0,
+      "subtitle_drafts": 4,
+      "protected_pauses": 0,
+      "boundaries": 1
+    }
+  },
+  {
+    "document_id": "VINI-MOT-PRODUCTION-DRAFT-001",
+    "version": "1.0",
+    "status": "Plan Only",
+    "brief": {
+      "project_id": "VINI-ANIM-NUMBER-001-v1.0",
+      "template_id": "TPL-ANIM-NUMBER-001",
+      "topic": "Mengenal angka 1–5",
+      "audience_age": [
+        4,
+        6
+      ],
+      "language": "bilingual",
+      "duration_seconds": 60,
+      "output_profile": "lite",
+      "items": [
+        {
+          "asset_id": "GFX-NUMBER-01"
+        },
+        {
+          "asset_id": "GFX-NUMBER-02"
+        },
+        {
+          "asset_id": "GFX-NUMBER-03"
+        },
+        {
+          "asset_id": "GFX-NUMBER-04"
+        },
+        {
+          "asset_id": "GFX-NUMBER-05"
+        }
+      ]
+    },
+    "fps": 30,
+    "canvas_px": [
+      1920,
+      1080
+    ],
+    "output_size_px": [
+      960,
+      540
+    ],
+    "total_frames": 1800,
+    "sample_rate": 48000,
+    "scenes": [
+      {
+        "scene_id": "SCENE-001",
+        "start_frame": 0,
+        "end_frame_exclusive": 360,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-001-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-001-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-NUMBER-01",
+            "repository_path": "02-educational-graphics/numbers/gfx-number-01-v1.png",
+            "sha256": "7906a9c5768e7d19cc8bb72883091434185b915a557e24810c5e8bcb76a58303",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              901,
+              418
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-001-CHARACTER-CLIP",
+            "track_id": "SCENE-001-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 60,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-001-OBJECT-CLIP",
+            "track_id": "SCENE-001-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 30,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      },
+      {
+        "scene_id": "SCENE-002",
+        "start_frame": 360,
+        "end_frame_exclusive": 720,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-002-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-002-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-NUMBER-02",
+            "repository_path": "02-educational-graphics/numbers/gfx-number-02-v1.png",
+            "sha256": "5df844bfaeb5e1875175f217e5685af0812d95220bc24d4b62032befa308d8d0",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              908,
+              418
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-002-CHARACTER-CLIP",
+            "track_id": "SCENE-002-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 360,
+            "end_frame_exclusive": 420,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-002-OBJECT-CLIP",
+            "track_id": "SCENE-002-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 360,
+            "end_frame_exclusive": 390,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      },
+      {
+        "scene_id": "SCENE-003",
+        "start_frame": 720,
+        "end_frame_exclusive": 1080,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-003-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-003-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-003-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-NUMBER-03",
+            "repository_path": "02-educational-graphics/numbers/gfx-number-03-v1.png",
+            "sha256": "09324e37713c65ad08f2492dc5c1ad6ff60a32d88825ea60d33d4bc58c080659",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              908,
+              418
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-003-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-003-CHARACTER-CLIP",
+            "track_id": "SCENE-003-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 720,
+            "end_frame_exclusive": 780,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-003-OBJECT-CLIP",
+            "track_id": "SCENE-003-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 720,
+            "end_frame_exclusive": 750,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      },
+      {
+        "scene_id": "SCENE-004",
+        "start_frame": 1080,
+        "end_frame_exclusive": 1440,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-004-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-004-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-004-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-NUMBER-04",
+            "repository_path": "02-educational-graphics/numbers/gfx-number-04-v1.png",
+            "sha256": "354d3ff4e010031b68ee6d1eef1d8f2150b7332e3e1de8ba7f5383a57ed25a43",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              916,
+              418
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-004-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-004-CHARACTER-CLIP",
+            "track_id": "SCENE-004-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 1080,
+            "end_frame_exclusive": 1140,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-004-OBJECT-CLIP",
+            "track_id": "SCENE-004-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 1080,
+            "end_frame_exclusive": 1110,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      },
+      {
+        "scene_id": "SCENE-005",
+        "start_frame": 1440,
+        "end_frame_exclusive": 1800,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-005-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-005-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-005-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-NUMBER-05",
+            "repository_path": "02-educational-graphics/numbers/gfx-number-05-v1.png",
+            "sha256": "126e981c2c222a5380ca95bc58dbc1cfc843d9600cb506339fb894b445e877ba",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              905,
+              418
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-005-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-005-CHARACTER-CLIP",
+            "track_id": "SCENE-005-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 1440,
+            "end_frame_exclusive": 1500,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-005-OBJECT-CLIP",
+            "track_id": "SCENE-005-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 1440,
+            "end_frame_exclusive": 1470,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      }
+    ],
+    "boundaries": [
+      {
+        "frame": 360,
+        "from_scene_id": "SCENE-001",
+        "to_scene_id": "SCENE-002",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      },
+      {
+        "frame": 720,
+        "from_scene_id": "SCENE-002",
+        "to_scene_id": "SCENE-003",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      },
+      {
+        "frame": 1080,
+        "from_scene_id": "SCENE-003",
+        "to_scene_id": "SCENE-004",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      },
+      {
+        "frame": 1440,
+        "from_scene_id": "SCENE-004",
+        "to_scene_id": "SCENE-005",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      }
+    ],
+    "audio_cues": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-PRON-NUMBER-01-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Satu",
+        "start_frame": 30,
+        "end_frame_exclusive": 90,
+        "start_sample": 48000,
+        "end_sample_exclusive": 144000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-PRON-NUMBER-01-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "One",
+        "start_frame": 120,
+        "end_frame_exclusive": 180,
+        "start_sample": 192000,
+        "end_sample_exclusive": 288000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-003",
+        "scene_id": "SCENE-002",
+        "audio_id": "AUD-PRON-NUMBER-02-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Dua",
+        "start_frame": 390,
+        "end_frame_exclusive": 450,
+        "start_sample": 624000,
+        "end_sample_exclusive": 720000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-004",
+        "scene_id": "SCENE-002",
+        "audio_id": "AUD-PRON-NUMBER-02-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "Two",
+        "start_frame": 480,
+        "end_frame_exclusive": 540,
+        "start_sample": 768000,
+        "end_sample_exclusive": 864000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-005",
+        "scene_id": "SCENE-003",
+        "audio_id": "AUD-PRON-NUMBER-03-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Tiga",
+        "start_frame": 750,
+        "end_frame_exclusive": 810,
+        "start_sample": 1200000,
+        "end_sample_exclusive": 1296000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-006",
+        "scene_id": "SCENE-003",
+        "audio_id": "AUD-PRON-NUMBER-03-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "Three",
+        "start_frame": 840,
+        "end_frame_exclusive": 900,
+        "start_sample": 1344000,
+        "end_sample_exclusive": 1440000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-007",
+        "scene_id": "SCENE-004",
+        "audio_id": "AUD-PRON-NUMBER-04-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Empat",
+        "start_frame": 1110,
+        "end_frame_exclusive": 1170,
+        "start_sample": 1776000,
+        "end_sample_exclusive": 1872000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-008",
+        "scene_id": "SCENE-004",
+        "audio_id": "AUD-PRON-NUMBER-04-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "Four",
+        "start_frame": 1200,
+        "end_frame_exclusive": 1260,
+        "start_sample": 1920000,
+        "end_sample_exclusive": 2016000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-009",
+        "scene_id": "SCENE-005",
+        "audio_id": "AUD-PRON-NUMBER-05-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Lima",
+        "start_frame": 1470,
+        "end_frame_exclusive": 1530,
+        "start_sample": 2352000,
+        "end_sample_exclusive": 2448000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-010",
+        "scene_id": "SCENE-005",
+        "audio_id": "AUD-PRON-NUMBER-05-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "Five",
+        "start_frame": 1560,
+        "end_frame_exclusive": 1620,
+        "start_sample": 2496000,
+        "end_sample_exclusive": 2592000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      }
+    ],
+    "narration_requests": [],
+    "subtitle_drafts": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-001",
+        "text": "Satu",
+        "start_frame": 30,
+        "end_frame_exclusive": 90,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-001",
+        "text": "One",
+        "start_frame": 120,
+        "end_frame_exclusive": 180,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-003",
+        "scene_id": "SCENE-002",
+        "text": "Dua",
+        "start_frame": 390,
+        "end_frame_exclusive": 450,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-004",
+        "scene_id": "SCENE-002",
+        "text": "Two",
+        "start_frame": 480,
+        "end_frame_exclusive": 540,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-005",
+        "scene_id": "SCENE-003",
+        "text": "Tiga",
+        "start_frame": 750,
+        "end_frame_exclusive": 810,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-006",
+        "scene_id": "SCENE-003",
+        "text": "Three",
+        "start_frame": 840,
+        "end_frame_exclusive": 900,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-007",
+        "scene_id": "SCENE-004",
+        "text": "Empat",
+        "start_frame": 1110,
+        "end_frame_exclusive": 1170,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-008",
+        "scene_id": "SCENE-004",
+        "text": "Four",
+        "start_frame": 1200,
+        "end_frame_exclusive": 1260,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-009",
+        "scene_id": "SCENE-005",
+        "text": "Lima",
+        "start_frame": 1470,
+        "end_frame_exclusive": 1530,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-010",
+        "scene_id": "SCENE-005",
+        "text": "Five",
+        "start_frame": 1560,
+        "end_frame_exclusive": 1620,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      }
+    ],
+    "protected_pauses": [],
+    "source_sha256": {
+      "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+      "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+      "12-animation-system/07-motion-timeline/master-motion-index.json": "b1ca250f2eba7ec36215d0dfff19e0bdb84aa26b2dc61df54f5ebc3d5282dc0f"
+    },
+    "audio_enabled": false,
+    "subtitle_enabled": false,
+    "cloud_enabled": false,
+    "actual_outputs": [],
+    "release_gate": "BLOCKED",
+    "engine_compatibility": "STEP11_DRAFT_NOT_STEP9_PILOT_SCHEMA",
+    "counts": {
+      "scenes": 5,
+      "tracks": 20,
+      "motion_clips": 10,
+      "audio_cues": 10,
+      "unbound_narration_requests": 0,
+      "subtitle_drafts": 10,
+      "protected_pauses": 0,
+      "boundaries": 4
+    }
+  },
+  {
+    "document_id": "VINI-MOT-PRODUCTION-DRAFT-001",
+    "version": "1.0",
+    "status": "Plan Only",
+    "brief": {
+      "project_id": "VINI-ANIM-VOCABULARY-001-v1.0",
+      "template_id": "TPL-ANIM-VOCABULARY-001",
+      "topic": "Vocabulary Learning",
+      "audience_age": [
+        4,
+        6
+      ],
+      "language": "bilingual",
+      "duration_seconds": 16,
+      "output_profile": "lite",
+      "items": [
+        {
+          "asset_id": "GFX-FRUIT-APPLE-BILINGUAL"
+        },
+        {
+          "asset_id": "GFX-ANIMAL-CAT-BILINGUAL"
+        }
+      ]
+    },
+    "fps": 30,
+    "canvas_px": [
+      1920,
+      1080
+    ],
+    "output_size_px": [
+      960,
+      540
+    ],
+    "total_frames": 480,
+    "sample_rate": 48000,
+    "scenes": [
+      {
+        "scene_id": "SCENE-001",
+        "start_frame": 0,
+        "end_frame_exclusive": 240,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-001-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-001-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-FRUIT-APPLE-BILINGUAL",
+            "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-bilingual-v1.png",
+            "sha256": "706f785266d78675d78931ae550ab93a7dbd8dd332c4bd4779e96cfa78569753",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              401,
+              697
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-001-CHARACTER-CLIP",
+            "track_id": "SCENE-001-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 60,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-001-OBJECT-CLIP",
+            "track_id": "SCENE-001-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 30,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      },
+      {
+        "scene_id": "SCENE-002",
+        "start_frame": 240,
+        "end_frame_exclusive": 480,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-002-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-002-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-ANIMAL-CAT-BILINGUAL",
+            "repository_path": "02-educational-graphics/animals/gfx-animal-cat-bilingual-v1.png",
+            "sha256": "d46baeb3d26f7720c67cb9a17e1ce1c23bd37a69ac1d746975acc736181744cb",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              434,
+              685
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-002-CHARACTER-CLIP",
+            "track_id": "SCENE-002-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 240,
+            "end_frame_exclusive": 300,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-002-OBJECT-CLIP",
+            "track_id": "SCENE-002-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 240,
+            "end_frame_exclusive": 270,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      }
+    ],
+    "boundaries": [
+      {
+        "frame": 240,
+        "from_scene_id": "SCENE-001",
+        "to_scene_id": "SCENE-002",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      }
+    ],
+    "audio_cues": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-PRON-FRUIT-APPLE-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Apel",
+        "start_frame": 30,
+        "end_frame_exclusive": 90,
+        "start_sample": 48000,
+        "end_sample_exclusive": 144000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-PRON-FRUIT-APPLE-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "Apple",
+        "start_frame": 120,
+        "end_frame_exclusive": 180,
+        "start_sample": 192000,
+        "end_sample_exclusive": 288000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-003",
+        "scene_id": "SCENE-002",
+        "audio_id": "AUD-PRON-ANIMAL-CAT-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Kucing",
+        "start_frame": 270,
+        "end_frame_exclusive": 330,
+        "start_sample": 432000,
+        "end_sample_exclusive": 528000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-004",
+        "scene_id": "SCENE-002",
+        "audio_id": "AUD-PRON-ANIMAL-CAT-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "Cat",
+        "start_frame": 360,
+        "end_frame_exclusive": 420,
+        "start_sample": 576000,
+        "end_sample_exclusive": 672000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      }
+    ],
+    "narration_requests": [],
+    "subtitle_drafts": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-001",
+        "text": "Apel",
+        "start_frame": 30,
+        "end_frame_exclusive": 90,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-001",
+        "text": "Apple",
+        "start_frame": 120,
+        "end_frame_exclusive": 180,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-003",
+        "scene_id": "SCENE-002",
+        "text": "Kucing",
+        "start_frame": 270,
+        "end_frame_exclusive": 330,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-004",
+        "scene_id": "SCENE-002",
+        "text": "Cat",
+        "start_frame": 360,
+        "end_frame_exclusive": 420,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      }
+    ],
+    "protected_pauses": [],
+    "source_sha256": {
+      "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+      "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+      "12-animation-system/07-motion-timeline/master-motion-index.json": "b1ca250f2eba7ec36215d0dfff19e0bdb84aa26b2dc61df54f5ebc3d5282dc0f"
+    },
+    "audio_enabled": false,
+    "subtitle_enabled": false,
+    "cloud_enabled": false,
+    "actual_outputs": [],
+    "release_gate": "BLOCKED",
+    "engine_compatibility": "STEP11_DRAFT_NOT_STEP9_PILOT_SCHEMA",
+    "counts": {
+      "scenes": 2,
+      "tracks": 8,
+      "motion_clips": 4,
+      "audio_cues": 4,
+      "unbound_narration_requests": 0,
+      "subtitle_drafts": 4,
+      "protected_pauses": 0,
+      "boundaries": 1
+    }
+  },
+  {
+    "document_id": "VINI-MOT-PRODUCTION-DRAFT-001",
+    "version": "1.0",
+    "status": "Plan Only",
+    "brief": {
+      "project_id": "VINI-ANIM-COLOR-SHAPE-001-v1.0",
+      "template_id": "TPL-ANIM-COLOR-SHAPE-001",
+      "topic": "Color & Shape Learning",
+      "audience_age": [
+        4,
+        6
+      ],
+      "language": "bilingual",
+      "duration_seconds": 16,
+      "output_profile": "lite",
+      "items": [
+        {
+          "asset_id": "GFX-COLOR-RED"
+        },
+        {
+          "asset_id": "GFX-SHAPE-CIRCLE"
+        }
+      ]
+    },
+    "fps": 30,
+    "canvas_px": [
+      1920,
+      1080
+    ],
+    "output_size_px": [
+      960,
+      540
+    ],
+    "total_frames": 480,
+    "sample_rate": 48000,
+    "scenes": [
+      {
+        "scene_id": "SCENE-001",
+        "start_frame": 0,
+        "end_frame_exclusive": 240,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-001-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-001-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-COLOR-RED",
+            "repository_path": "02-educational-graphics/colors/gfx-color-red-v1.png",
+            "sha256": "4a363fe6bac13f989ba7a530fef9c89f72a83ce91a1cfe640f5598357c30f2bc",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              456,
+              671
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-001-CHARACTER-CLIP",
+            "track_id": "SCENE-001-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 60,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-001-OBJECT-CLIP",
+            "track_id": "SCENE-001-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 30,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      },
+      {
+        "scene_id": "SCENE-002",
+        "start_frame": 240,
+        "end_frame_exclusive": 480,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-002-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-002-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-SHAPE-CIRCLE",
+            "repository_path": "02-educational-graphics/shapes/gfx-shape-circle-v1.png",
+            "sha256": "49639e44598937ded6e5a924838970d0860c6cc7417ade3184254cb815ec6d1f",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              456,
+              673
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar / Let’s learn",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-002-CHARACTER-CLIP",
+            "track_id": "SCENE-002-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 240,
+            "end_frame_exclusive": 300,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-002-OBJECT-CLIP",
+            "track_id": "SCENE-002-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 240,
+            "end_frame_exclusive": 270,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      }
+    ],
+    "boundaries": [
+      {
+        "frame": 240,
+        "from_scene_id": "SCENE-001",
+        "to_scene_id": "SCENE-002",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      }
+    ],
+    "audio_cues": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-PRON-COLOR-RED-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Merah",
+        "start_frame": 30,
+        "end_frame_exclusive": 90,
+        "start_sample": 48000,
+        "end_sample_exclusive": 144000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-PRON-COLOR-RED-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "Red",
+        "start_frame": 120,
+        "end_frame_exclusive": 180,
+        "start_sample": 192000,
+        "end_sample_exclusive": 288000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-003",
+        "scene_id": "SCENE-002",
+        "audio_id": "AUD-PRON-SHAPE-CIRCLE-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Lingkaran",
+        "start_frame": 270,
+        "end_frame_exclusive": 330,
+        "start_sample": 432000,
+        "end_sample_exclusive": 528000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-004",
+        "scene_id": "SCENE-002",
+        "audio_id": "AUD-PRON-SHAPE-CIRCLE-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "Circle",
+        "start_frame": 360,
+        "end_frame_exclusive": 420,
+        "start_sample": 576000,
+        "end_sample_exclusive": 672000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      }
+    ],
+    "narration_requests": [],
+    "subtitle_drafts": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-001",
+        "text": "Merah",
+        "start_frame": 30,
+        "end_frame_exclusive": 90,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-001",
+        "text": "Red",
+        "start_frame": 120,
+        "end_frame_exclusive": 180,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-003",
+        "scene_id": "SCENE-002",
+        "text": "Lingkaran",
+        "start_frame": 270,
+        "end_frame_exclusive": 330,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-004",
+        "scene_id": "SCENE-002",
+        "text": "Circle",
+        "start_frame": 360,
+        "end_frame_exclusive": 420,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      }
+    ],
+    "protected_pauses": [],
+    "source_sha256": {
+      "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+      "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+      "12-animation-system/07-motion-timeline/master-motion-index.json": "b1ca250f2eba7ec36215d0dfff19e0bdb84aa26b2dc61df54f5ebc3d5282dc0f"
+    },
+    "audio_enabled": false,
+    "subtitle_enabled": false,
+    "cloud_enabled": false,
+    "actual_outputs": [],
+    "release_gate": "BLOCKED",
+    "engine_compatibility": "STEP11_DRAFT_NOT_STEP9_PILOT_SCHEMA",
+    "counts": {
+      "scenes": 2,
+      "tracks": 8,
+      "motion_clips": 4,
+      "audio_cues": 4,
+      "unbound_narration_requests": 0,
+      "subtitle_drafts": 4,
+      "protected_pauses": 0,
+      "boundaries": 1
+    }
+  },
+  {
+    "document_id": "VINI-MOT-PRODUCTION-DRAFT-001",
+    "version": "1.0",
+    "status": "Plan Only",
+    "brief": {
+      "project_id": "VINI-ANIM-STORYBOOK-001-v1.0",
+      "template_id": "TPL-ANIM-STORYBOOK-001",
+      "topic": "Animated Storybook",
+      "audience_age": [
+        4,
+        6
+      ],
+      "language": "id-ID",
+      "duration_seconds": 20,
+      "output_profile": "lite",
+      "items": [
+        {
+          "asset_id": "PROP-EDUCATIONAL-BOOK",
+          "text": "Kaysan membuka buku."
+        },
+        {
+          "asset_id": "GFX-FRUIT-APPLE",
+          "text": "Kaysan melihat gambar apel."
+        }
+      ]
+    },
+    "fps": 30,
+    "canvas_px": [
+      1920,
+      1080
+    ],
+    "output_size_px": [
+      960,
+      540
+    ],
+    "total_frames": 600,
+    "sample_rate": 48000,
+    "scenes": [
+      {
+        "scene_id": "SCENE-001",
+        "start_frame": 0,
+        "end_frame_exclusive": 300,
+        "kind": "story",
+        "tracks": [
+          {
+            "track_id": "SCENE-001-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-003",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-reading.png",
+            "sha256": "c207723db27e6b0f1230a03dc185e295cdd1dd36094abdc467b1f7b31770bcd0",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              167,
+              340
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-001-OBJECT",
+            "kind": "object",
+            "asset_id": "PROP-EDUCATIONAL-BOOK",
+            "repository_path": "04-props/educational/prop-educational-book-v1.png",
+            "sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1000,
+              644
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-TITLE",
+            "kind": "screen",
+            "text": "Cerita Kaysan",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          },
+          {
+            "track_id": "SCENE-001-BODY",
+            "kind": "screen",
+            "text": "Kaysan membuka buku.",
+            "slot_xywh": [
+              0.4,
+              0.75,
+              0.51,
+              0.15
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-001-OBJECT-CLIP",
+            "track_id": "SCENE-001-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 30,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      },
+      {
+        "scene_id": "SCENE-002",
+        "start_frame": 300,
+        "end_frame_exclusive": 600,
+        "kind": "story",
+        "tracks": [
+          {
+            "track_id": "SCENE-002-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-003",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-reading.png",
+            "sha256": "c207723db27e6b0f1230a03dc185e295cdd1dd36094abdc467b1f7b31770bcd0",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              167,
+              340
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-002-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-FRUIT-APPLE",
+            "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-v1.png",
+            "sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              561,
+              670
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-TITLE",
+            "kind": "screen",
+            "text": "Cerita Kaysan",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          },
+          {
+            "track_id": "SCENE-002-BODY",
+            "kind": "screen",
+            "text": "Kaysan melihat gambar apel.",
+            "slot_xywh": [
+              0.4,
+              0.75,
+              0.51,
+              0.15
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-002-OBJECT-CLIP",
+            "track_id": "SCENE-002-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 300,
+            "end_frame_exclusive": 330,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      }
+    ],
+    "boundaries": [
+      {
+        "frame": 300,
+        "from_scene_id": "SCENE-001",
+        "to_scene_id": "SCENE-002",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      }
+    ],
+    "audio_cues": [],
+    "narration_requests": [
+      {
+        "request_id": "REQ-001",
+        "scene_id": "SCENE-001",
+        "language": "id-ID",
+        "transcript": "Kaysan membuka buku.",
+        "audio_id": null,
+        "start_frame": 15,
+        "end_frame_exclusive": 270,
+        "enabled": false,
+        "status": "Unbound; review script and duration before registering audio",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "request_id": "REQ-002",
+        "scene_id": "SCENE-002",
+        "language": "id-ID",
+        "transcript": "Kaysan melihat gambar apel.",
+        "audio_id": null,
+        "start_frame": 315,
+        "end_frame_exclusive": 570,
+        "enabled": false,
+        "status": "Unbound; review script and duration before registering audio",
+        "rights_gate": "BLOCKED"
+      }
+    ],
+    "subtitle_drafts": [],
+    "protected_pauses": [],
+    "source_sha256": {
+      "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+      "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+      "12-animation-system/07-motion-timeline/master-motion-index.json": "b1ca250f2eba7ec36215d0dfff19e0bdb84aa26b2dc61df54f5ebc3d5282dc0f"
+    },
+    "audio_enabled": false,
+    "subtitle_enabled": false,
+    "cloud_enabled": false,
+    "actual_outputs": [],
+    "release_gate": "BLOCKED",
+    "engine_compatibility": "STEP11_DRAFT_NOT_STEP9_PILOT_SCHEMA",
+    "counts": {
+      "scenes": 2,
+      "tracks": 10,
+      "motion_clips": 2,
+      "audio_cues": 0,
+      "unbound_narration_requests": 2,
+      "subtitle_drafts": 0,
+      "protected_pauses": 0,
+      "boundaries": 1
+    }
+  },
+  {
+    "document_id": "VINI-MOT-PRODUCTION-DRAFT-001",
+    "version": "1.0",
+    "status": "Plan Only",
+    "brief": {
+      "project_id": "VINI-ANIM-QUIZ-001-v1.0",
+      "template_id": "TPL-ANIM-QUIZ-001",
+      "topic": "Interactive Quiz Video",
+      "audience_age": [
+        4,
+        6
+      ],
+      "language": "id-ID",
+      "duration_seconds": 32,
+      "output_profile": "lite",
+      "items": [
+        {
+          "asset_id": "GFX-ANIMAL-CAT"
+        },
+        {
+          "asset_id": "GFX-ANIMAL-DOG"
+        }
+      ]
+    },
+    "fps": 30,
+    "canvas_px": [
+      1920,
+      1080
+    ],
+    "output_size_px": [
+      960,
+      540
+    ],
+    "total_frames": 960,
+    "sample_rate": 48000,
+    "scenes": [
+      {
+        "scene_id": "SCENE-001",
+        "start_frame": 0,
+        "end_frame_exclusive": 240,
+        "kind": "question",
+        "tracks": [
+          {
+            "track_id": "SCENE-001-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-008",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-thinking.png",
+            "sha256": "cd1346b3437013e57377c7c0b84c0352085985184a4fc31d11329fd0d13a2638",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              148,
+              341
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-001-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-ANIMAL-CAT",
+            "repository_path": "02-educational-graphics/animals/gfx-animal-cat-v1.png",
+            "sha256": "92faf57d1590693a9ccce34d6cf77755c1e1c66c25d7dc8b83586c11cf9ea690",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              543,
+              670
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-TITLE",
+            "kind": "screen",
+            "text": "Apa nama gambar ini?",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": [
+          90,
+          240
+        ]
+      },
+      {
+        "scene_id": "SCENE-002",
+        "start_frame": 240,
+        "end_frame_exclusive": 480,
+        "kind": "answer",
+        "tracks": [
+          {
+            "track_id": "SCENE-002-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-002-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-ANIMAL-CAT",
+            "repository_path": "02-educational-graphics/animals/gfx-animal-cat-v1.png",
+            "sha256": "92faf57d1590693a9ccce34d6cf77755c1e1c66c25d7dc8b83586c11cf9ea690",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              543,
+              670
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-TITLE",
+            "kind": "screen",
+            "text": "Kucing",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-002-CHARACTER-CLIP",
+            "track_id": "SCENE-002-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 240,
+            "end_frame_exclusive": 300,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-002-OBJECT-CLIP",
+            "track_id": "SCENE-002-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 240,
+            "end_frame_exclusive": 270,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      },
+      {
+        "scene_id": "SCENE-003",
+        "start_frame": 480,
+        "end_frame_exclusive": 720,
+        "kind": "question",
+        "tracks": [
+          {
+            "track_id": "SCENE-003-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-003-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-008",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-thinking.png",
+            "sha256": "cd1346b3437013e57377c7c0b84c0352085985184a4fc31d11329fd0d13a2638",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              148,
+              341
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-003-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-ANIMAL-DOG",
+            "repository_path": "02-educational-graphics/animals/gfx-animal-dog-v1.png",
+            "sha256": "f501d0e0e838dc771161fc5437f97787c912c7670af43085160d75d30ccaec88",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              676,
+              670
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-003-TITLE",
+            "kind": "screen",
+            "text": "Apa nama gambar ini?",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": [
+          570,
+          720
+        ]
+      },
+      {
+        "scene_id": "SCENE-004",
+        "start_frame": 720,
+        "end_frame_exclusive": 960,
+        "kind": "answer",
+        "tracks": [
+          {
+            "track_id": "SCENE-004-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-004-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-004-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-ANIMAL-DOG",
+            "repository_path": "02-educational-graphics/animals/gfx-animal-dog-v1.png",
+            "sha256": "f501d0e0e838dc771161fc5437f97787c912c7670af43085160d75d30ccaec88",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              676,
+              670
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-004-TITLE",
+            "kind": "screen",
+            "text": "Anjing",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-004-CHARACTER-CLIP",
+            "track_id": "SCENE-004-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 720,
+            "end_frame_exclusive": 780,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-004-OBJECT-CLIP",
+            "track_id": "SCENE-004-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 720,
+            "end_frame_exclusive": 750,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      }
+    ],
+    "boundaries": [
+      {
+        "frame": 240,
+        "from_scene_id": "SCENE-001",
+        "to_scene_id": "SCENE-002",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      },
+      {
+        "frame": 480,
+        "from_scene_id": "SCENE-002",
+        "to_scene_id": "SCENE-003",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      },
+      {
+        "frame": 720,
+        "from_scene_id": "SCENE-003",
+        "to_scene_id": "SCENE-004",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      }
+    ],
+    "audio_cues": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-002",
+        "audio_id": "AUD-PRON-ANIMAL-CAT-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Kucing",
+        "start_frame": 270,
+        "end_frame_exclusive": 330,
+        "start_sample": 432000,
+        "end_sample_exclusive": 528000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-004",
+        "audio_id": "AUD-PRON-ANIMAL-DOG-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Anjing",
+        "start_frame": 750,
+        "end_frame_exclusive": 810,
+        "start_sample": 1200000,
+        "end_sample_exclusive": 1296000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      }
+    ],
+    "narration_requests": [
+      {
+        "request_id": "REQ-001",
+        "scene_id": "SCENE-001",
+        "language": "id-ID",
+        "transcript": "Apa nama gambar ini?",
+        "audio_id": null,
+        "start_frame": 15,
+        "end_frame_exclusive": 90,
+        "enabled": false,
+        "status": "Unbound; review script and duration before registering audio",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "request_id": "REQ-002",
+        "scene_id": "SCENE-003",
+        "language": "id-ID",
+        "transcript": "Apa nama gambar ini?",
+        "audio_id": null,
+        "start_frame": 495,
+        "end_frame_exclusive": 570,
+        "enabled": false,
+        "status": "Unbound; review script and duration before registering audio",
+        "rights_gate": "BLOCKED"
+      }
+    ],
+    "subtitle_drafts": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-002",
+        "text": "Kucing",
+        "start_frame": 270,
+        "end_frame_exclusive": 330,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-004",
+        "text": "Anjing",
+        "start_frame": 750,
+        "end_frame_exclusive": 810,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      }
+    ],
+    "protected_pauses": [
+      {
+        "scene_id": "SCENE-001",
+        "frames": [
+          90,
+          240
+        ],
+        "samples": [
+          144000,
+          384000
+        ],
+        "policy": "static_silent_no_answer"
+      },
+      {
+        "scene_id": "SCENE-003",
+        "frames": [
+          570,
+          720
+        ],
+        "samples": [
+          912000,
+          1152000
+        ],
+        "policy": "static_silent_no_answer"
+      }
+    ],
+    "source_sha256": {
+      "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+      "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+      "12-animation-system/07-motion-timeline/master-motion-index.json": "b1ca250f2eba7ec36215d0dfff19e0bdb84aa26b2dc61df54f5ebc3d5282dc0f"
+    },
+    "audio_enabled": false,
+    "subtitle_enabled": false,
+    "cloud_enabled": false,
+    "actual_outputs": [],
+    "release_gate": "BLOCKED",
+    "engine_compatibility": "STEP11_DRAFT_NOT_STEP9_PILOT_SCHEMA",
+    "counts": {
+      "scenes": 4,
+      "tracks": 16,
+      "motion_clips": 4,
+      "audio_cues": 2,
+      "unbound_narration_requests": 2,
+      "subtitle_drafts": 2,
+      "protected_pauses": 2,
+      "boundaries": 3
+    }
+  },
+  {
+    "document_id": "VINI-MOT-PRODUCTION-DRAFT-001",
+    "version": "1.0",
+    "status": "Plan Only",
+    "brief": {
+      "project_id": "VINI-ANIM-PRESENTATION-001-v1.0",
+      "template_id": "TPL-ANIM-PRESENTATION-001",
+      "topic": "Educational Presentation",
+      "audience_age": [
+        4,
+        6
+      ],
+      "language": "id-ID",
+      "duration_seconds": 20,
+      "output_profile": "lite",
+      "items": [
+        {
+          "asset_id": "PROP-EDUCATIONAL-BOOK",
+          "text": "Buku digunakan untuk membaca."
+        },
+        {
+          "asset_id": "PROP-EDUCATIONAL-PENCIL",
+          "text": "Pensil digunakan untuk menulis."
+        }
+      ]
+    },
+    "fps": 30,
+    "canvas_px": [
+      1920,
+      1080
+    ],
+    "output_size_px": [
+      960,
+      540
+    ],
+    "total_frames": 600,
+    "sample_rate": 48000,
+    "scenes": [
+      {
+        "scene_id": "SCENE-001",
+        "start_frame": 0,
+        "end_frame_exclusive": 300,
+        "kind": "presentation",
+        "tracks": [
+          {
+            "track_id": "SCENE-001-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-001-OBJECT",
+            "kind": "object",
+            "asset_id": "PROP-EDUCATIONAL-BOOK",
+            "repository_path": "04-props/educational/prop-educational-book-v1.png",
+            "sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1000,
+              644
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          },
+          {
+            "track_id": "SCENE-001-BODY",
+            "kind": "screen",
+            "text": "Buku digunakan untuk membaca.",
+            "slot_xywh": [
+              0.4,
+              0.75,
+              0.51,
+              0.15
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-001-CHARACTER-CLIP",
+            "track_id": "SCENE-001-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 60,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-001-OBJECT-CLIP",
+            "track_id": "SCENE-001-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 30,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      },
+      {
+        "scene_id": "SCENE-002",
+        "start_frame": 300,
+        "end_frame_exclusive": 600,
+        "kind": "presentation",
+        "tracks": [
+          {
+            "track_id": "SCENE-002-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-002-OBJECT",
+            "kind": "object",
+            "asset_id": "PROP-EDUCATIONAL-PENCIL",
+            "repository_path": "04-props/educational/prop-educational-pencil-v1.png",
+            "sha256": "20c14e48203ba5ddbae43c8aee715d519f4fcdf9bb6b60d1bfb1f87e0298d07b",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1000,
+              585
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-002-TITLE",
+            "kind": "screen",
+            "text": "Mari belajar",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          },
+          {
+            "track_id": "SCENE-002-BODY",
+            "kind": "screen",
+            "text": "Pensil digunakan untuk menulis.",
+            "slot_xywh": [
+              0.4,
+              0.75,
+              0.51,
+              0.15
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-002-CHARACTER-CLIP",
+            "track_id": "SCENE-002-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 300,
+            "end_frame_exclusive": 360,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-002-OBJECT-CLIP",
+            "track_id": "SCENE-002-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 300,
+            "end_frame_exclusive": 330,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      }
+    ],
+    "boundaries": [
+      {
+        "frame": 300,
+        "from_scene_id": "SCENE-001",
+        "to_scene_id": "SCENE-002",
+        "motion_id": "MOT-TRANS-CUT-001",
+        "duration_frames": 0
+      }
+    ],
+    "audio_cues": [],
+    "narration_requests": [
+      {
+        "request_id": "REQ-001",
+        "scene_id": "SCENE-001",
+        "language": "id-ID",
+        "transcript": "Buku digunakan untuk membaca.",
+        "audio_id": null,
+        "start_frame": 15,
+        "end_frame_exclusive": 270,
+        "enabled": false,
+        "status": "Unbound; review script and duration before registering audio",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "request_id": "REQ-002",
+        "scene_id": "SCENE-002",
+        "language": "id-ID",
+        "transcript": "Pensil digunakan untuk menulis.",
+        "audio_id": null,
+        "start_frame": 315,
+        "end_frame_exclusive": 570,
+        "enabled": false,
+        "status": "Unbound; review script and duration before registering audio",
+        "rights_gate": "BLOCKED"
+      }
+    ],
+    "subtitle_drafts": [],
+    "protected_pauses": [],
+    "source_sha256": {
+      "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+      "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+      "12-animation-system/07-motion-timeline/master-motion-index.json": "b1ca250f2eba7ec36215d0dfff19e0bdb84aa26b2dc61df54f5ebc3d5282dc0f"
+    },
+    "audio_enabled": false,
+    "subtitle_enabled": false,
+    "cloud_enabled": false,
+    "actual_outputs": [],
+    "release_gate": "BLOCKED",
+    "engine_compatibility": "STEP11_DRAFT_NOT_STEP9_PILOT_SCHEMA",
+    "counts": {
+      "scenes": 2,
+      "tracks": 10,
+      "motion_clips": 4,
+      "audio_cues": 0,
+      "unbound_narration_requests": 2,
+      "subtitle_drafts": 0,
+      "protected_pauses": 0,
+      "boundaries": 1
+    }
+  },
+  {
+    "document_id": "VINI-MOT-PRODUCTION-DRAFT-001",
+    "version": "1.0",
+    "status": "Plan Only",
+    "brief": {
+      "project_id": "VINI-ANIM-SHORT-001-v1.0",
+      "template_id": "TPL-ANIM-SHORT-001",
+      "topic": "Short Educational Video",
+      "audience_age": [
+        4,
+        6
+      ],
+      "language": "bilingual",
+      "duration_seconds": 12,
+      "output_profile": "lite",
+      "items": [
+        {
+          "asset_id": "GFX-FRUIT-APPLE"
+        }
+      ]
+    },
+    "fps": 30,
+    "canvas_px": [
+      1920,
+      1080
+    ],
+    "output_size_px": [
+      960,
+      540
+    ],
+    "total_frames": 360,
+    "sample_rate": 48000,
+    "scenes": [
+      {
+        "scene_id": "SCENE-001",
+        "start_frame": 0,
+        "end_frame_exclusive": 360,
+        "kind": "teach",
+        "tracks": [
+          {
+            "track_id": "SCENE-001-BACKGROUND",
+            "kind": "background",
+            "asset_id": "BG-INDOOR-CLASSROOM",
+            "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+            "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+            "slot_xywh": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "z": 0,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              1920,
+              1080
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-CHARACTER",
+            "kind": "character",
+            "asset_id": "CHAR-001-POSE-009",
+            "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+            "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+            "slot_xywh": [
+              0.08,
+              0.26,
+              0.28,
+              0.6
+            ],
+            "z": 30,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              294,
+              345
+            ],
+            "pivot_uv": [
+              0.5,
+              1
+            ]
+          },
+          {
+            "track_id": "SCENE-001-OBJECT",
+            "kind": "object",
+            "asset_id": "GFX-FRUIT-APPLE",
+            "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-v1.png",
+            "sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4",
+            "slot_xywh": [
+              0.43,
+              0.26,
+              0.46,
+              0.43
+            ],
+            "z": 20,
+            "space": "world",
+            "fit": "contain",
+            "visible_size_px": [
+              561,
+              670
+            ],
+            "pivot_uv": [
+              0.5,
+              0.5
+            ]
+          },
+          {
+            "track_id": "SCENE-001-TITLE",
+            "kind": "screen",
+            "text": "Apel / Apple",
+            "slot_xywh": [
+              0.08,
+              0.06,
+              0.84,
+              0.13
+            ],
+            "space": "screen",
+            "z": 40
+          }
+        ],
+        "motion_clips": [
+          {
+            "clip_id": "SCENE-001-CHARACTER-CLIP",
+            "track_id": "SCENE-001-CHARACTER",
+            "motion_id": "MOT-CHAR-IDLE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 60,
+            "terminal_policy": "identity_after"
+          },
+          {
+            "clip_id": "SCENE-001-OBJECT-CLIP",
+            "track_id": "SCENE-001-OBJECT",
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "version": "1.0",
+            "start_frame": 0,
+            "end_frame_exclusive": 30,
+            "terminal_policy": "hold_terminal"
+          }
+        ],
+        "camera": {
+          "center_xy": [
+            0.5,
+            0.5
+          ],
+          "zoom": 1,
+          "motion_id": "MOT-CAM-STATIC-001"
+        },
+        "protected_pause_frames": null
+      }
+    ],
+    "boundaries": [],
+    "audio_cues": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-PRON-FRUIT-APPLE-ID",
+        "version": "1.0",
+        "language": "id-ID",
+        "transcript": "Apel",
+        "start_frame": 30,
+        "end_frame_exclusive": 90,
+        "start_sample": 48000,
+        "end_sample_exclusive": 144000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-001",
+        "audio_id": "AUD-PRON-FRUIT-APPLE-EN",
+        "version": "1.0",
+        "language": "en-US",
+        "transcript": "Apple",
+        "start_frame": 120,
+        "end_frame_exclusive": 180,
+        "start_sample": 192000,
+        "end_sample_exclusive": 288000,
+        "enabled": false,
+        "actual_file": null,
+        "status": "Planned budget only",
+        "rights_gate": "BLOCKED"
+      }
+    ],
+    "narration_requests": [],
+    "subtitle_drafts": [
+      {
+        "cue_id": "CUE-001",
+        "scene_id": "SCENE-001",
+        "text": "Apel",
+        "start_frame": 30,
+        "end_frame_exclusive": 90,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      },
+      {
+        "cue_id": "CUE-002",
+        "scene_id": "SCENE-001",
+        "text": "Apple",
+        "start_frame": 120,
+        "end_frame_exclusive": 180,
+        "enabled": false,
+        "slot": null,
+        "status": "Draft timing only"
+      }
+    ],
+    "protected_pauses": [],
+    "source_sha256": {
+      "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+      "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+      "12-animation-system/07-motion-timeline/master-motion-index.json": "b1ca250f2eba7ec36215d0dfff19e0bdb84aa26b2dc61df54f5ebc3d5282dc0f"
+    },
+    "audio_enabled": false,
+    "subtitle_enabled": false,
+    "cloud_enabled": false,
+    "actual_outputs": [],
+    "release_gate": "BLOCKED",
+    "engine_compatibility": "STEP11_DRAFT_NOT_STEP9_PILOT_SCHEMA",
+    "counts": {
+      "scenes": 1,
+      "tracks": 4,
+      "motion_clips": 2,
+      "audio_cues": 2,
+      "unbound_narration_requests": 0,
+      "subtitle_drafts": 2,
+      "protected_pauses": 0,
+      "boundaries": 0
+    }
+  }
+]

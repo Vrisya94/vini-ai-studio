@@ -1,0 +1,35 @@
+{
+  "template_id": "TPL-ANIM-STORYBOOK-001",
+  "version": "1.0",
+  "name": "Animated Storybook",
+  "mode": "story",
+  "allowed_collections": [
+    "GFX-FRUITS",
+    "GFX-VEGETABLES",
+    "GFX-ANIMALS",
+    "GFX-PLANTS",
+    "PROP-EDUCATIONAL"
+  ],
+  "min_items": 2,
+  "max_items": 6,
+  "minimum_scene_seconds": 8,
+  "max_project_seconds": 120,
+  "question_pause_seconds": 0,
+  "required_variant": null,
+  "custom_text_required": true,
+  "languages": [
+    "id-ID",
+    "en-US",
+    "bilingual"
+  ],
+  "language_policy": "story/presentation require authored text and unbound narration request; other profiles plan existing pronunciation IDs only; embedded labels preserved",
+  "character_pose": "CHAR-001-POSE-003",
+  "default_background": "BG-INDOOR-CLASSROOM",
+  "motion_candidates": {
+    "character": null,
+    "object": "MOT-OBJ-PULSE-001",
+    "camera": "MOT-CAM-STATIC-001",
+    "transition": "MOT-TRANS-CUT-001"
+  },
+  "release_gate": "BLOCKED"
+}
