@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 27 — STEP 3",
+  "release_gate": "BLOCKED",
+  "document_id": "VINI-VID-AUDIMPORT-CFG-001",
+  "max_file_bytes": 52428800,
+  "max_decoded_seconds": 120,
+  "allowed_sample_rates": [
+    8000,
+    11025,
+    12000,
+    16000,
+    22050,
+    24000,
+    32000,
+    44100,
+    48000,
+    88200,
+    96000
+  ],
+  "allowed_channels": [
+    1,
+    2
+  ],
+  "max_subprocess_seconds": 60,
+  "allowed_source_extensions": [
+    ".wav",
+    ".mp3"
+  ],
+  "production_audio_enabled": false,
+  "external_cloud_enabled": false,
+  "publication_enabled": false,
+  "fixture_namespace": "FIX-AUD-",
+  "speech_master": {
+    "sample_rate": 48000,
+    "bits": 24,
+    "channels": 1,
+    "max_sample_peak_dbfs": -3
+  },
+  "storage": "private workspace outside repository; no audio or consent proof in ZIP/GitHub"
+}

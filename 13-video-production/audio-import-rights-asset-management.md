@@ -1,0 +1,6 @@
+# TAHAP 27 STEP 3 — Audio Import, Rights & Asset Management v1.0
+Document ID VINI-VID-AUDIMPORT-001. Extends v4.0 and STEP 1–2 without overwriting prior files.
+
+Folder `02-audio-import/` contains the 404-entry import register, request schema, empty rights overlay and derivative register, configuration, six-narration intake plan, source snapshot, three Python modules, test, workflow, QC rules and actual QC report. See `audio-import-workflow.md` for the operating sequence. Stage only synthetic fixture inputs; production inspection requires independently reviewed metadata, actual rights and operator authorization, while production staging/approval remain disabled. No real audio or evidence is included. Source paths and checksums are preserved. WAV master target is PCM 24-bit / 48 kHz mono for speech. Other sources may need processing in STEP 4. TEST-006 remains 45 seconds, six narration budgets totaling 33.4 seconds and a protected 35–40 second silence. No timing change or audio generation here.
+
+The package is an additive GitHub delta; upload the contents of `13-video-production/` into the existing folder. No local installation, no cloud activation, no credential handling. Review the actual validation report and keep release gate BLOCKED.

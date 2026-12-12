@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "stage": "TAHAP 27 — STEP 3",
+  "release_gate": "BLOCKED",
+  "document_id": "VINI-VID-RIGHTS-OVERLAY-001",
+  "base_register_sha256": "89c928a25f5c6c41f8d8286b6fed3c655ece7fd5a10e34fadcca854c1e5a6b9f",
+  "records": [],
+  "record_shape": {
+    "metadata": "record from existing audio-license-metadata-template.json",
+    "file_bindings": [
+      {
+        "audio_id": "registered ID",
+        "version": "1.0",
+        "variant": "source/master/distribution",
+        "sha256": "exact file SHA-256"
+      }
+    ]
+  },
+  "notes": "Empty; no clearance. Private evidence outside GitHub. Independent review required."
+}
