@@ -1,0 +1,12 @@
+# Transition composition rules — v1.0
+VINI-MOT-TRANS-COMP-001
+
+Compose each world buffer after character/object transforms and STEP 7 camera. Use opaque, canvas-size buffers in sRGB; max two world buffers plus one overlay pass. No source PNG changes. All normalized rectangles use half-open intervals. Source surfaces must cover [0,0,1,1]. Clip to output canvas. Alpha blend specified in sRGB encoded channel values; reference evaluator returns coefficients, not pixels. No audio mix or implicit triggers.
+
+- Cut: incoming scene starts exactly at boundary, no duration, current screen overlay. No cross-scene camera interpolation.
+- Fade In/Out: blend complete current scene (world and fixed screen overlays) with solid cream using progress p / 1-p. Screen geometry unchanged, opacity may fade. Only in silent scene-edge windows. End of fade-out must be solid cream on last exported frame.
+- Crossfade: world A*(1-p)+world B*p using opaque precomposed sources, NOT two independently alpha-blended transparent layers. A is frozen at preceding scene's last frame; B is live at current project frame.
+- Slide Left/Right: shift A by -p/+p widths and B by 1-p / -(1-p) widths; adjacent half-open rectangles tile canvas, no gaps. Wipe: B occupies left [0,p), A right [p,1]; no rescale. Dip: A → cream for p<=.5, cream → B for p>=.5.
+- Two-world effects run only after the incoming boundary, inside its existing duration, while outgoing A is frozen. Screen layers 40/50 are suppressed during the effect, then restored from current scene only; never translated, duplicated or combined. Require a reviewed silent nonessential head window, no subtitle, no required reading or feedback. Do not hide essential content. Not enabled in TEST-006. Intentional world clipping during slide/wipe is permitted only in reviewed transition windows, not a safe-area pass for learning content.
+- Keyframes use integer frame indices, duration N and endpoint N as in STEP 4–7; timed effects repeat terminal value at N-1 so the last exported frame is complete. Dip holds neutral color at frames 8 and 9. Smoothstep s=u*u*(3-2*u), linear s=u. Zero-duration cut has one terminal keyframe. No frame 1350 output. No auto retiming, no automatic transition selection.
+- Avoid flashes or repeated transitions, high-contrast abrupt color oscillation and unnecessary movement. Visual review required for readability and motion comfort. No final render or release authorization.

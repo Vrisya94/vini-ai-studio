@@ -1,0 +1,37 @@
+{
+  "document_id": "VINI-MOT-TRANS-FADE-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 8",
+  "release_gate": "BLOCKED",
+  "motion_id": "MOT-TRANS-FADE-001",
+  "name": "Fade In",
+  "composition_mode": "fade_in",
+  "scope": "scene_edge",
+  "fps": 30,
+  "duration_frames": 15,
+  "duration_seconds": 0.5,
+  "playback": "once",
+  "end_behavior": "hold_terminal",
+  "keyframes": [
+    {
+      "frame": 0,
+      "progress": 0,
+      "easing_to_next": "smoothstep"
+    },
+    {
+      "frame": 14,
+      "progress": 1,
+      "easing_to_next": "linear"
+    },
+    {
+      "frame": 15,
+      "progress": 1,
+      "easing_to_next": null
+    }
+  ],
+  "color_hex": "#FFF4E0",
+  "screen_policy": "fade_complete_scene",
+  "audio_trigger": false,
+  "approval": "Pending",
+  "rendered": false
+}

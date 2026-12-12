@@ -1,0 +1,47 @@
+{
+  "document_id": "VINI-MOT-TRANS-DIP-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 8",
+  "release_gate": "BLOCKED",
+  "motion_id": "MOT-TRANS-DIP-001",
+  "name": "Dip to Color",
+  "composition_mode": "dip_to_color",
+  "scope": "incoming_head",
+  "fps": 30,
+  "duration_frames": 18,
+  "duration_seconds": 0.6,
+  "playback": "once",
+  "end_behavior": "hold_terminal",
+  "keyframes": [
+    {
+      "frame": 0,
+      "progress": 0,
+      "easing_to_next": "smoothstep"
+    },
+    {
+      "frame": 8,
+      "progress": 0.5,
+      "easing_to_next": "linear"
+    },
+    {
+      "frame": 9,
+      "progress": 0.5,
+      "easing_to_next": "smoothstep"
+    },
+    {
+      "frame": 17,
+      "progress": 1,
+      "easing_to_next": "linear"
+    },
+    {
+      "frame": 18,
+      "progress": 1,
+      "easing_to_next": null
+    }
+  ],
+  "color_hex": "#FFF4E0",
+  "screen_policy": "hide_screen_during_effect",
+  "audio_trigger": false,
+  "approval": "Pending",
+  "rendered": false
+}

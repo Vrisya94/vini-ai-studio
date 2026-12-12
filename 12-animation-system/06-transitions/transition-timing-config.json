@@ -1,0 +1,36 @@
+{
+  "document_id": "VINI-MOT-TRANS-CFG-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 8",
+  "release_gate": "BLOCKED",
+  "fps": 30,
+  "canvas_px": [
+    1920,
+    1080
+  ],
+  "safe_margin": 0.05,
+  "frame_interval": "half_open",
+  "duration_extension_frames": 0,
+  "cut_duration_frames": 0,
+  "timed_range_frames": [
+    15,
+    18
+  ],
+  "terminal_keyframe_at_duration": true,
+  "last_exported_frame_equals_terminal": true,
+  "world_layers": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "screen_layers": [
+    40,
+    50
+  ],
+  "max_world_buffers": 2,
+  "cloud_enabled": false,
+  "local_install_required": false,
+  "automatic_audio": false,
+  "background_color": "#FFF4E0"
+}

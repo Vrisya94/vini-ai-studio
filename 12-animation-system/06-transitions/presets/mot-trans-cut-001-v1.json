@@ -1,0 +1,27 @@
+{
+  "document_id": "VINI-MOT-TRANS-CUT-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 8",
+  "release_gate": "BLOCKED",
+  "motion_id": "MOT-TRANS-CUT-001",
+  "name": "Hard Cut",
+  "composition_mode": "cut",
+  "scope": "boundary",
+  "fps": 30,
+  "duration_frames": 0,
+  "duration_seconds": 0.0,
+  "playback": "once",
+  "end_behavior": "hold_terminal",
+  "keyframes": [
+    {
+      "frame": 0,
+      "progress": 1,
+      "easing_to_next": null
+    }
+  ],
+  "color_hex": null,
+  "screen_policy": "single_current_screen",
+  "audio_trigger": false,
+  "approval": "Pending",
+  "rendered": false
+}
