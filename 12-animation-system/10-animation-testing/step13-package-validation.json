@@ -1,0 +1,29 @@
+{
+  "document_id": "VINI-MOT-QC-PACKAGE-001",
+  "version": "1.0",
+  "status": "PASS_SCOPE",
+  "previous_animation_files_unchanged": 192,
+  "source_checksums_verified": 195,
+  "new_files_including_validation": 16,
+  "new_files_excluding_validation": 15,
+  "report_sha256": "45cb14fb1275550f3397f4b1f16b8d58982dd83b0c589eaf952b250ad773ec79",
+  "package_file_sha256_excluding_validation": {
+    "12-animation-system/09-animation-engine/animation-qc-config.json": "aa347cea51680ca0d2d1133dbebe4c96a27ed11ee938778138be07607f1a22b8",
+    "12-animation-system/09-animation-engine/animation-qc-rules.md": "7a2f47d5f6442a11ea2a2c67463b99392c2e77e11868a3285b8307a0cc0effff",
+    "12-animation-system/09-animation-engine/animation_qc.py": "cb67cc5d0aa99e7111fe7652bcfeac496af41f7a61b68af6d561948a4f2a7863",
+    "12-animation-system/09-animation-engine/educational-content-panel-rules.md": "92fc82ea7f4b6bcf1df832437fde5396c0db9a641badcac37f63628ef76311a7",
+    "12-animation-system/09-animation-engine/educational-content-panel.json": "1c1d94728c81d44853b3fa7d0149498aec3c94b5dd9b6bf7ef4c13d0c55e21cc",
+    "12-animation-system/09-animation-engine/qc-rights-release-gate.md": "9b696c34fb1fe1469951d36c52ccd52a23ff75563e1f6ad5aac3565ac880e8b3",
+    "12-animation-system/09-animation-engine/qc-source-snapshot.json": "9c25855258aaec7c517fecc0a29e80f970e3854641933ec28f41007c7926c985",
+    "12-animation-system/09-animation-engine/qc_renderer.py": "fe89acfb543448d648050835f9856844b53f6c3bb8310e0d36c90d77466540dc",
+    "12-animation-system/09-animation-engine/requirements-qc.txt": "3299f6b06b01e64b885fd4a0dd293e23a026557f32a1b428d95de982488875a4",
+    "12-animation-system/10-animation-testing/animation-qc-dashboard.html": "ebbfba085cfead148dc27b97b373b2ed38f714d83f03bf7bcfb18106e6cbfb6a",
+    "12-animation-system/10-animation-testing/animation-qc-register.json": "5fd744c30f54beaa38709ab2f2e3613d7a8984cd525ae53ca5f2e22dae51f99f",
+    "12-animation-system/10-animation-testing/animation-qc-report.json": "45cb14fb1275550f3397f4b1f16b8d58982dd83b0c589eaf952b250ad773ec79",
+    "12-animation-system/10-animation-testing/step13-animation-qc-test-plan.md": "0c3067918da2bb059a18f94aaedca18f64f58651a4be6b3d43ff50577ea82ab7",
+    "12-animation-system/10-animation-testing/test-animation-qc.py": "f889cae94bcc014e1c8426d37abcf9b487e1c7c85c0a79262d0a55d86664f049",
+    "12-animation-system/animation-quality-control.md": "bbb2f4f4a4d8a49675d7253fdb15ef601297eabb4ffda2d0a6a1715ea0be2caf"
+  },
+  "zip_crc_verified_after_build": true,
+  "release_gate": "BLOCKED"
+}

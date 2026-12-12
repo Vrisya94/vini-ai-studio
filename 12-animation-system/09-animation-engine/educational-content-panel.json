@@ -1,0 +1,20 @@
+{
+  "document_id": "VINI-MOT-QC-PANEL-001",
+  "version": "1.0",
+  "template_id": "TPL-ANIM-NUMBER-001",
+  "z": 10,
+  "space": "world",
+  "slot_ltrb": [
+    0.41,
+    0.23,
+    0.91,
+    0.72
+  ],
+  "fill_hex": "#FFF4E0",
+  "outline_hex": "#BCA77D",
+  "min_dark_core_contrast_p10": 4.5,
+  "dark_core_max_relative_luminance": 0.15,
+  "min_alpha": 250,
+  "pilot_enabled": false,
+  "release_gate": "BLOCKED"
+}

@@ -1,0 +1,477 @@
+{
+  "document_id": "VINI-MOT-QC-REPORT-001",
+  "version": "1.0",
+  "status": "PASS_SCOPE",
+  "scope": "All planned frame geometry, sampled raster QC, number panel contrast; not full pixel sequence approval",
+  "counts": {
+    "source_checksums": 195,
+    "previous_animation_files": 192,
+    "original_png": 282,
+    "audio_ids": 404,
+    "motion_ids": 36,
+    "plans": 9,
+    "scenes": 26,
+    "numerical_frames": 7110,
+    "foreground_samples": 14490,
+    "protected_numeric_frames": 450,
+    "protected_pixel_samples": 15,
+    "actual_render_calls": 75,
+    "unchanged_non_number_scene_samples": 21,
+    "png_integrity_checks": 13,
+    "transition_fixture_samples": 116,
+    "number_contrast_samples": 17,
+    "invalid_cases_rejected": 14
+  },
+  "metrics": {
+    "max_corner_step_design_px": 6.2048456010601996,
+    "max_zoom_step": 0.0014994444444444976,
+    "text_palette_contrast": 9.576025331932952,
+    "peak_decoded_cache_bytes": 51531636,
+    "process_peak_rss_linux_kib": 426660,
+    "elapsed_seconds": 9.033,
+    "font_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+    "python": "3.13.5",
+    "pillow": "12.3.0",
+    "numpy": "2.3.5"
+  },
+  "number_contrast": [
+    {
+      "frame": 0,
+      "asset_id": "GFX-NUMBER-01",
+      "dark_core_pixels": 4128,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 2.7062428467869184,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.36627906976744184,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 15,
+      "asset_id": "GFX-NUMBER-01",
+      "dark_core_pixels": 4601,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 2.7062428467869184,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.3673114540317322,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 359,
+      "asset_id": "GFX-NUMBER-01",
+      "dark_core_pixels": 4128,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 2.7062428467869184,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.36627906976744184,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 360,
+      "asset_id": "GFX-NUMBER-02",
+      "dark_core_pixels": 6258,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.5394694790667945,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 375,
+      "asset_id": "GFX-NUMBER-02",
+      "dark_core_pixels": 6806,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.5296796943873053,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 719,
+      "asset_id": "GFX-NUMBER-02",
+      "dark_core_pixels": 6258,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.5394694790667945,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 720,
+      "asset_id": "GFX-NUMBER-03",
+      "dark_core_pixels": 6823,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.5614832185255753,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 735,
+      "asset_id": "GFX-NUMBER-03",
+      "dark_core_pixels": 7371,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.555691222357889,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 1079,
+      "asset_id": "GFX-NUMBER-03",
+      "dark_core_pixels": 6823,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.5614832185255753,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 1080,
+      "asset_id": "GFX-NUMBER-04",
+      "dark_core_pixels": 7262,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.6342605342880749,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 1095,
+      "asset_id": "GFX-NUMBER-04",
+      "dark_core_pixels": 7837,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.6350644379226745,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 1439,
+      "asset_id": "GFX-NUMBER-04",
+      "dark_core_pixels": 7262,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.6342605342880749,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 1440,
+      "asset_id": "GFX-NUMBER-05",
+      "dark_core_pixels": 8115,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.6004929143561306,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 1455,
+      "asset_id": "GFX-NUMBER-05",
+      "dark_core_pixels": 8808,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.5980926430517711,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 1799,
+      "asset_id": "GFX-NUMBER-05",
+      "dark_core_pixels": 8115,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 4.8590406994746065,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.6004929143561306,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "lite"
+    },
+    {
+      "frame": 15,
+      "asset_id": "GFX-NUMBER-01",
+      "dark_core_pixels": 8061,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 2.6180917840636595,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.3627341520903114,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "standard"
+    },
+    {
+      "frame": 15,
+      "asset_id": "GFX-NUMBER-01",
+      "dark_core_pixels": 17882,
+      "before_p10": 1.524277813485084,
+      "after_p10": 5.2911708431125035,
+      "before_median": 2.6180917840636595,
+      "after_median": 5.2911708431125035,
+      "before_fraction_ge_4_5": 0.36349401632926964,
+      "after_fraction_ge_4_5": 1.0,
+      "profile": "full_hd"
+    }
+  ],
+  "negative_cases": [
+    "wrong PNG SHA",
+    "wrong pixel SHA",
+    "wrong dimensions",
+    "invalid PNG bytes",
+    "pause audio cue",
+    "release",
+    "camera zoom",
+    "camera coverage",
+    "safe area",
+    "pause opacity",
+    "panel overflow",
+    "frame out of range",
+    "unauthorized audio",
+    "bad text layout"
+  ],
+  "comparison_pngs": [
+    {
+      "file": "pilot-final.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "a2fc7d04a30fbaaed2322911b36560bae351aac8bd0c3dc07061dc996c0298a3",
+      "pixel_sha256": "6b6ccf0af0f6f27c0d398e7cc82cc2add055d39aaa03a097429ce52c40cca1e7",
+      "bytes": 8024
+    },
+    {
+      "file": "GFX-NUMBER-01-before.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "15fe7ea7b7f8c98a2544be41c625245f62e28d52e9d3a8061e02263e0841cd99",
+      "pixel_sha256": "9cc3599d41572274e85726e4292d37209515bb3ecf51891e250b22e92fd6e7d6",
+      "bytes": 146197
+    },
+    {
+      "file": "GFX-NUMBER-01-after.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "317fcced6fba2d0f25e6118a60521d86d6d6fd6fc4900a6a24a4d475fa07dd0e",
+      "pixel_sha256": "63ea426bda6429926e15cc69ca19c7b44a95ac8d5c275c8a4afd311340de564d",
+      "bytes": 136192
+    },
+    {
+      "file": "GFX-NUMBER-02-before.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "34125b0e18284b899228ce49d527cf99ad36b38d4dd07fe660cb977d1f28c4c3",
+      "pixel_sha256": "116d64d290fff44710383746e51153676717f531293483442dac00fa175f2bf4",
+      "bytes": 149057
+    },
+    {
+      "file": "GFX-NUMBER-02-after.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "a8e53d08098bb253651b7d42443bfbbe0c72a34d34fa366ab8a2d4685e5f4896",
+      "pixel_sha256": "989cec8acb8d515eb0ca6232ec9871c8308f5d864c74b8ba5884adedd9f56cbd",
+      "bytes": 139548
+    },
+    {
+      "file": "GFX-NUMBER-03-before.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "d5f1fc22c0214217e881fe5b94bb450a811f7815c58c12f276ea4a51792a87d8",
+      "pixel_sha256": "0bb2d97c49e39ee782d9d7a344bde9746445ee169a0e49247309ea592cd6f62b",
+      "bytes": 151406
+    },
+    {
+      "file": "GFX-NUMBER-03-after.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "8b9a1b63bcf1c36df2cba4131ea803d94d5a2a46507484640cc81ed70f2b9050",
+      "pixel_sha256": "8e1318e2914a013dbe672f8028aa1cb54a1757a60ac293346bc9f7b7a703307b",
+      "bytes": 141799
+    },
+    {
+      "file": "GFX-NUMBER-04-before.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "a9fe74b70994ad30bd223fb656bffd4734c1fd4569708849e992a1bc60e3cbee",
+      "pixel_sha256": "b51b21dbdcbfc5d146cb10d459a2f7828d948e982e969aa77b0cd295ca4c6eae",
+      "bytes": 149127
+    },
+    {
+      "file": "GFX-NUMBER-04-after.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "6ab182e0b9ab367cca2e7caa53295883b9b20fc68879cecd3478f6887fd3f4af",
+      "pixel_sha256": "613860a90205b172b9507d4f84cd8c810edf866b6862e816ca41f9199e1dbdc1",
+      "bytes": 139174
+    },
+    {
+      "file": "GFX-NUMBER-05-before.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "51e8e9f0046b0336fd6710d1821d6b19590f5ccabc2974f35ea4bb56b88180b9",
+      "pixel_sha256": "50dc6f19846c57dcc41ac00aa136ebe4484508e09e44cfcd9eb1c4f5f24137c7",
+      "bytes": 151767
+    },
+    {
+      "file": "GFX-NUMBER-05-after.png",
+      "size_px": [
+        960,
+        540
+      ],
+      "sha256": "ca36cf4d97f18c57a47723cdf9181ca948297870e042728b7d48ea84a0a4cb8b",
+      "pixel_sha256": "ad94a926f465add722489093cb3e2ce7639fbce2e7e57f11be8f4fffab8a6630",
+      "bytes": 141899
+    },
+    {
+      "file": "number-standard.png",
+      "size_px": [
+        1280,
+        720
+      ],
+      "sha256": "cd0cb3f02a1b99c306e478fac35797e114ef7eee90c222e5e6039af2eb2e83c9",
+      "pixel_sha256": "fefa400324484b9b958da28bda7f15dc4b4e28fd7a1e6887447644a9b9510f9e",
+      "bytes": 220234
+    },
+    {
+      "file": "number-full_hd.png",
+      "size_px": [
+        1920,
+        1080
+      ],
+      "sha256": "a070c828d4843566c910ddec5c62d81b20f07195b43903ed408d429c628536b8",
+      "pixel_sha256": "1d2fb3620c9cfc8458cbc54bf6353fdb7ccaf5fd5e53afb6e7b5bd7c4d7bc203",
+      "bytes": 385982
+    }
+  ],
+  "release": {
+    "status": "BLOCKED",
+    "actual_audio": "NOT_RUN",
+    "final_subtitle": "NOT_RUN",
+    "font_rights": "PENDING",
+    "asset_and_output_rights": "PENDING",
+    "human_visual_review": "PENDING",
+    "full_sequence_pixel_qc": "NOT_RUN",
+    "cloud_deployment": "NOT_RUN",
+    "mp4": "NOT_RUN",
+    "automatic_approval": false
+  },
+  "checks": [
+    {
+      "qc_id": "QC-001",
+      "name": "Source integrity",
+      "status": "PASS_SCOPE",
+      "evidence": "195 source checksums, 282 PNG hashes; 192 prior animation files unchanged"
+    },
+    {
+      "qc_id": "QC-002",
+      "name": "Visual geometry",
+      "status": "PASS_SCOPE",
+      "evidence": "7110 numerical frames; safe area, foreground/title bounds, camera coverage; not universal visual inspection"
+    },
+    {
+      "qc_id": "QC-003",
+      "name": "Frame integrity",
+      "status": "PASS_SCOPE",
+      "evidence": "13 exported PNG format/size/file and pixel SHA checks"
+    },
+    {
+      "qc_id": "QC-004",
+      "name": "Motion continuity",
+      "status": "PASS_SCOPE",
+      "evidence": "Persistent visible sprite corner steps and camera zoom within scene; cuts/reveal excluded from step threshold"
+    },
+    {
+      "qc_id": "QC-005",
+      "name": "Camera and transition",
+      "status": "PASS_SCOPE",
+      "evidence": "Pilot geometry and final cream; 116 synthetic transition raster samples; no two-scene production scheduling"
+    },
+    {
+      "qc_id": "QC-006",
+      "name": "Text readability",
+      "status": "PASS_SCOPE",
+      "evidence": "Sampled text fitting metadata and nominal palette contrast; no OCR or full human glyph review"
+    },
+    {
+      "qc_id": "QC-007",
+      "name": "Number content panel",
+      "status": "PASS_SCOPE",
+      "evidence": "17 dark-core contrast samples; 5 pixel-diff pairs outside panel unchanged"
+    },
+    {
+      "qc_id": "QC-008",
+      "name": "Protected pause",
+      "status": "PASS_SCOPE",
+      "evidence": "450 numerical frames and 15 pixel samples within three pauses; no final audio mix"
+    },
+    {
+      "qc_id": "QC-009",
+      "name": "Runtime resources",
+      "status": "PASS_SCOPE",
+      "evidence": "Decoded cache cap; Linux RSS/time measured; not a MacBook benchmark"
+    },
+    {
+      "qc_id": "QC-010",
+      "name": "Human visual/educational review",
+      "status": "PENDING",
+      "evidence": "Full sequence, original identity, all labels, glyph legibility, motion comfort and educational accuracy"
+    },
+    {
+      "qc_id": "QC-011",
+      "name": "Audio and subtitles",
+      "status": "NOT_RUN",
+      "evidence": "Actual audio, rights, silence measurement, final subtitle and mixing absent"
+    },
+    {
+      "qc_id": "QC-012",
+      "name": "Final release and external deployment",
+      "status": "BLOCKED",
+      "evidence": "Independent review and release approvals missing; MP4/cloud not executed"
+    }
+  ]
+}

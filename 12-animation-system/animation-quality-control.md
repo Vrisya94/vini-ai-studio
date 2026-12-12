@@ -1,0 +1,6 @@
+# TAHAP 26 — STEP 13 | Animation Quality Control v1.0
+VINI-MOT-QC-001
+
+This additive release preserves all 192 prior animation files and 282 original PNGs. Build on STEP12 Engine; QCSession adds a cream content panel to generated Number Learning only. It does not change pilot TEST-006 or other generated plan output. The standalone HTML dashboard displays actual bounded test results. It performs no rendering and requires no network or install. Open the HTML in a browser from the extracted package. The number comparison JPG is distributed separately, not part of repository delta.
+
+Reference entry points (compatible authorized environment only): `09-animation-engine/qc_renderer.py` (QCSession and verify_snapshot), `09-animation-engine/animation_qc.py` (QC functions), `10-animation-testing/test-animation-qc.py` (actual integration suite, explicit runtime font and fresh external output directory). No execution on owner MacBook necessary. Dependencies in requirements-qc.txt are for the execution environment only. Source snapshots must match exactly. Keep output outside repository. See QC register, report, rules and test plan. No cloud deployment or MP4, no actual audio. PASS_SCOPE is limited test success; release BLOCKED.

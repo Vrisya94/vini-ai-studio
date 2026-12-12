@@ -1,0 +1,86 @@
+{
+  "document_id": "VINI-MOT-QC-REG-001",
+  "version": "1.0",
+  "checks": [
+    {
+      "qc_id": "QC-001",
+      "name": "Source integrity",
+      "status": "PASS_SCOPE",
+      "evidence": "195 source checksums, 282 PNG hashes; 192 prior animation files unchanged"
+    },
+    {
+      "qc_id": "QC-002",
+      "name": "Visual geometry",
+      "status": "PASS_SCOPE",
+      "evidence": "7110 numerical frames; safe area, foreground/title bounds, camera coverage; not universal visual inspection"
+    },
+    {
+      "qc_id": "QC-003",
+      "name": "Frame integrity",
+      "status": "PASS_SCOPE",
+      "evidence": "13 exported PNG format/size/file and pixel SHA checks"
+    },
+    {
+      "qc_id": "QC-004",
+      "name": "Motion continuity",
+      "status": "PASS_SCOPE",
+      "evidence": "Persistent visible sprite corner steps and camera zoom within scene; cuts/reveal excluded from step threshold"
+    },
+    {
+      "qc_id": "QC-005",
+      "name": "Camera and transition",
+      "status": "PASS_SCOPE",
+      "evidence": "Pilot geometry and final cream; 116 synthetic transition raster samples; no two-scene production scheduling"
+    },
+    {
+      "qc_id": "QC-006",
+      "name": "Text readability",
+      "status": "PASS_SCOPE",
+      "evidence": "Sampled text fitting metadata and nominal palette contrast; no OCR or full human glyph review"
+    },
+    {
+      "qc_id": "QC-007",
+      "name": "Number content panel",
+      "status": "PASS_SCOPE",
+      "evidence": "17 dark-core contrast samples; 5 pixel-diff pairs outside panel unchanged"
+    },
+    {
+      "qc_id": "QC-008",
+      "name": "Protected pause",
+      "status": "PASS_SCOPE",
+      "evidence": "450 numerical frames and 15 pixel samples within three pauses; no final audio mix"
+    },
+    {
+      "qc_id": "QC-009",
+      "name": "Runtime resources",
+      "status": "PASS_SCOPE",
+      "evidence": "Decoded cache cap; Linux RSS/time measured; not a MacBook benchmark"
+    },
+    {
+      "qc_id": "QC-010",
+      "name": "Human visual/educational review",
+      "status": "PENDING",
+      "evidence": "Full sequence, original identity, all labels, glyph legibility, motion comfort and educational accuracy"
+    },
+    {
+      "qc_id": "QC-011",
+      "name": "Audio and subtitles",
+      "status": "NOT_RUN",
+      "evidence": "Actual audio, rights, silence measurement, final subtitle and mixing absent"
+    },
+    {
+      "qc_id": "QC-012",
+      "name": "Final release and external deployment",
+      "status": "BLOCKED",
+      "evidence": "Independent review and release approvals missing; MP4/cloud not executed"
+    }
+  ],
+  "counts": {
+    "total": 12,
+    "pass_scope": 9,
+    "pending": 1,
+    "not_run": 1,
+    "blocked": 1
+  },
+  "release_gate": "BLOCKED"
+}
