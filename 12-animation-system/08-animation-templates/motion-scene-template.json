@@ -1,0 +1,130 @@
+{
+  "document_id": "VINI-MOT-SCENE-TPL-001",
+  "version": "1.0",
+  "template_only": true,
+  "status": "Plan Only",
+  "source_project": "TEST-006",
+  "scene_id": "SCENE-001",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "start_frame": 0,
+  "end_frame_exclusive": 150,
+  "tracks": [
+    {
+      "track_id": "TRK-001",
+      "asset_id": "BG-INDOOR-CLASSROOM",
+      "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+      "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+      "role": "background",
+      "z": 0,
+      "space": "world",
+      "slot_xywh": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "fit": "contain",
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_status": "provisional",
+      "start_frame": 0,
+      "end_frame_exclusive": 150,
+      "transform": {
+        "translate_xy": [
+          0,
+          0
+        ],
+        "scale": 1,
+        "rotation_deg": 0,
+        "opacity": 1
+      },
+      "keyframes": []
+    },
+    {
+      "track_id": "TRK-002",
+      "asset_id": "CHAR-001-POSE-001",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-waving.png",
+      "sha256": "8e7fed4ec32d01efad41fd5a46575971fb36437eac2449291492164173c556a0",
+      "role": "character",
+      "z": 30,
+      "space": "world",
+      "slot_xywh": [
+        0.08,
+        0.25,
+        0.4,
+        0.65
+      ],
+      "fit": "contain",
+      "pivot_uv": [
+        0.5,
+        1
+      ],
+      "pivot_status": "provisional",
+      "start_frame": 0,
+      "end_frame_exclusive": 150,
+      "transform": {
+        "translate_xy": [
+          0,
+          0
+        ],
+        "scale": 1,
+        "rotation_deg": 0,
+        "opacity": 1
+      },
+      "keyframes": []
+    },
+    {
+      "track_id": "TRK-003",
+      "asset_id": "PROP-EDUCATIONAL-BOOK",
+      "repository_path": "04-props/educational/prop-educational-book-v1.png",
+      "sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2",
+      "role": "object",
+      "z": 20,
+      "space": "world",
+      "slot_xywh": [
+        0.56,
+        0.31,
+        0.34,
+        0.45
+      ],
+      "fit": "contain",
+      "pivot_uv": [
+        0.5,
+        0.5
+      ],
+      "pivot_status": "provisional",
+      "start_frame": 0,
+      "end_frame_exclusive": 150,
+      "transform": {
+        "translate_xy": [
+          0,
+          0
+        ],
+        "scale": 1,
+        "rotation_deg": 0,
+        "opacity": 1
+      },
+      "keyframes": []
+    }
+  ],
+  "audio_cues": [
+    {
+      "audio_id": "AUD-NAR-002-SC01-ID",
+      "start_frame": 12,
+      "end_frame_exclusive": 138,
+      "enabled": false,
+      "actual_file": null,
+      "status": "Planned"
+    }
+  ],
+  "protected_pauses": [],
+  "actual_outputs": [],
+  "release_gate": "BLOCKED",
+  "note": "Draft static slots and pivots, not checked by rendering. No keyframes or animation generated. Required narration is planned and not playable."
+}

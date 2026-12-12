@@ -1,0 +1,100 @@
+{
+  "document_id": "VINI-MOT-VALID-002",
+  "version": "1.0",
+  "status": "PASS",
+  "scope": "Local v3 ZIP and STEP 1 ZIP; static validation only, not live GitHub",
+  "new_file_count": 18,
+  "source_step01_file_count": 4,
+  "expected_combined_file_count": 22,
+  "checks": [
+    {
+      "check": "282 unique original visual IDs and source hashes",
+      "status": "PASS",
+      "detail": 282
+    },
+    {
+      "check": "404 unique audio IDs; planned only",
+      "status": "PASS",
+      "detail": {
+        "voice": 24,
+        "narration": 34,
+        "pronunciation": 324,
+        "sfx": 16,
+        "music": 6
+      }
+    },
+    {
+      "check": "pilot references resolve",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "source document hashes",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "pilot frame boundaries",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "protected pause and disabled optional cues",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "scene template refs and coordinates",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "scene template timing",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "10 initialized directories",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "18 new files and no path collision",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "JSON parse and no runtime activation",
+      "status": "PASS",
+      "detail": null
+    }
+  ],
+  "runtime": {
+    "macbook": "NOT_RUN",
+    "cloud": "NOT_RUN",
+    "renderer": "NOT_RUN",
+    "actual_audio": "NOT_RUN",
+    "visual_scene_review": "NOT_RUN"
+  },
+  "release_gate": "BLOCKED",
+  "file_sha256": {
+    "01-motion-assets/README.md": "d102e1884387dea69f05173194f94d7ed200e0466e88e6f4cb1e221010fe11f8",
+    "02-character-motion/README.md": "6c9bcae4c80b095c1631bee2d7230ed1a8bc4a15fab78aaf704764e39fd1e373",
+    "03-expression-system/README.md": "931660d43285a758fd1f9ff69c4f501abb4186cb0d73065166a97a2e5e6ff48d",
+    "04-object-motion/README.md": "0c9990dfdbad41d646fa2307392b1ccbbd0fb708665903ce20fc82f3e2b7044e",
+    "05-camera-motion/README.md": "5497e1b1445540d6aef7f9628e6d6d985d24d4012d4b154976d287154c7d1060",
+    "06-transitions/README.md": "23a01a2e6fee074a1831ab09327ea9e2c4264fb9c5a91a8a6b3e4576405173e3",
+    "07-motion-timeline/README.md": "99014556bd36c488309c8641a58a9ba2a60d554f5ef7bb6bbbaeda93fa7681cb",
+    "08-animation-templates/README.md": "6e930c83b3f2b80a7c84b705fa5095f89dd43b166f7b4efe00e395a5a7bd7ccd",
+    "08-animation-templates/motion-scene-template.json": "94f9fa8007f66e3a4e1c34bf0da60d4681348d3c64dc23d0b9797951b355ad11",
+    "09-animation-engine/README.md": "d3d1d0aa2754c47c1fc8f5cb2b2e1d5db61d4b48ad2bde86a3cd6057c66c9a85",
+    "10-animation-testing/README.md": "2b8ef280054ddb9da54d8e0e3c5c20517ba5559f49c6a80a3373a3dd3eaeb255",
+    "10-animation-testing/step02-standards-test-plan.md": "7f9212ee1a460932fa3a1e59b2a2b4b741a654ae87f4ac03dca3da550a392da6",
+    "README.md": "c9b1a4631f9437b5316f7046cb70fbe9df691f395aa2fad6851e2bebc382cdd8",
+    "animation-config.json": "f55304b46b7c4505a30fe31bc5a62b70d6778df4979987cb71998afcb2a4b872",
+    "animation-roadmap-v1.1.md": "b508fc227eea044c50fbea28e32904392b1aa8b71a1e32b099b0dc1badf611df",
+    "animation-standards.md": "fe79dd1995c951815a5c54e74f0d823664fe58c883002e0299693da16f5677ed",
+    "motion-cloud-architecture.md": "db560822e5e8626987796a0fc794b804e471b7c26727b1bdc58ed4d85308f187"
+  },
+  "note": "Report excludes its own checksum; ZIP integrity verified separately after creation."
+}
