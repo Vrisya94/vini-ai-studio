@@ -1,0 +1,26 @@
+{
+  "job_id": "PROC-FIX-PCM16",
+  "import_request": {
+    "import_id": "IMP-FIX-PCM16",
+    "audio_id": "FIX-AUD-PCM16",
+    "version": "1.0",
+    "variant": "source",
+    "mode": "fixture",
+    "expected_sha256": "da9e92953d4f8a7c973aa13264b895cb985d7e4d72768c1260bcfd60dcc51688",
+    "expected_bytes": 176444,
+    "source_type": "original_synthesis",
+    "source_reference": "SRC-FIX-PCM16",
+    "rights_id": null,
+    "project_id": "FIXTURE",
+    "release_gate": "BLOCKED"
+  },
+  "trim_source_samples": [
+    8820,
+    35280
+  ],
+  "target_channels": 1,
+  "gain_mode": "normalize_peak",
+  "target_peak_dbfs": -6,
+  "budget_samples": 28800,
+  "release_gate": "BLOCKED"
+}

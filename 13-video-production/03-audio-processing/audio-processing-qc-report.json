@@ -1,0 +1,852 @@
+{
+  "document_id": "VINI-VID-AUDPROC-QC-001",
+  "status": "PASS",
+  "source_hashes_verified": 57,
+  "source_fixtures": 8,
+  "masters_written": 9,
+  "repeat_checksum_match": true,
+  "checks": [
+    "8 distinct source conversions",
+    "explicit silence trim",
+    "stereo average and stereo preservation",
+    "positive and negative gain",
+    "reduce_only identity",
+    "resampling count tolerance",
+    "round-trip PCM24 inspection",
+    "deterministic repeat checksum",
+    "source SHA preserved",
+    "isolated fixture lineage",
+    "JSON Schema Draft2020-12",
+    "failure cleanup; completed jobs untouched",
+    "source snapshot verified again"
+  ],
+  "invalid_cases_rejected": 25,
+  "negative_cases": [
+    "duplicate job",
+    "path traversal job ID",
+    "wrong mode",
+    "release open",
+    "wrong variant",
+    "invalid channels bool",
+    "invalid target peak",
+    "nonfinite gain",
+    "invalid gain mode",
+    "negative trim",
+    "zero budget",
+    "wrong source hash",
+    "wrong source bytes",
+    "out of bounds trim",
+    "trim active signal",
+    "duration budget overflow",
+    "workspace inside repo",
+    "artificial upmix",
+    "SILENT",
+    "CLIP",
+    "ANTI",
+    "QUIET",
+    "corrupt source",
+    "source over processing duration limit",
+    "symlink source"
+  ],
+  "fixture_results": {
+    "PCM8": {
+      "source": {
+        "format": "WAV",
+        "codec": "pcm_u8",
+        "bytes": 5556,
+        "sha256": "81e0d252772bd7d1b5277360153c44dbe00d672fc1e99a5677b52f314f16a9f2",
+        "sample_rate": 22050,
+        "channels": 1,
+        "bit_depth": 8,
+        "decoded_sample_frames": 5512,
+        "decoded_duration_seconds": 0.24997732426303854,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -18.06179973983887,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "trim": {
+        "start_sample": 0,
+        "end_sample_exclusive": 5512,
+        "removed_leading_samples": 0,
+        "removed_trailing_samples": 0,
+        "threshold_dbfs": -50,
+        "automatic_trim": false
+      },
+      "channel": {
+        "method": "identity",
+        "input_channels": 1,
+        "output_channels": 1,
+        "peak_ratio": 1.0
+      },
+      "resample": {
+        "input_rate": 22050,
+        "output_rate": 48000,
+        "expected_nearest_samples": 11999,
+        "actual_samples": 11999,
+        "delta_samples": 0,
+        "method": "FFmpeg swresample",
+        "time_stretch": false
+      },
+      "gain": {
+        "mode": "reduce_only",
+        "input_peak_dbfs": -17.937961744605598,
+        "target_peak_dbfs": -6,
+        "applied_gain_db": 0,
+        "output_peak_dbfs": -17.937961744605598,
+        "limiter": false,
+        "compression": false
+      },
+      "writer": {
+        "quantization": "round-to-nearest, ties-to-even",
+        "dither": false,
+        "sample_frames": 11999,
+        "channels": 1,
+        "payload_bytes": 35997
+      },
+      "master": {
+        "format": "WAV",
+        "codec": "pcm_s24le",
+        "bytes": 36041,
+        "sha256": "9ec37f26e2510bf1441d7c6f2f1c089fc0847f9a05e27468452c0d8544cc566b",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "decoded_sample_frames": 11999,
+        "decoded_duration_seconds": 0.24997916666666667,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -17.93796194191405,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "lineage": {
+        "record_type": "FIXTURE_LINEAGE_ONLY",
+        "audio_id": "FIX-AUD-PCM8",
+        "version": "1.0",
+        "parent_sha256": "81e0d252772bd7d1b5277360153c44dbe00d672fc1e99a5677b52f314f16a9f2",
+        "child_sha256": "9ec37f26e2510bf1441d7c6f2f1c089fc0847f9a05e27468452c0d8544cc566b",
+        "operations": [
+          "explicit_boundary_trim",
+          "channel_conversion",
+          "sample_rate_conversion",
+          "peak_level_adjustment",
+          "pcm24_write"
+        ],
+        "rights_id": null,
+        "production_derivative_registered": false,
+        "release_gate": "BLOCKED"
+      }
+    },
+    "PCM16": {
+      "source": {
+        "format": "WAV",
+        "codec": "pcm_s16le",
+        "bytes": 176444,
+        "sha256": "da9e92953d4f8a7c973aa13264b895cb985d7e4d72768c1260bcfd60dcc51688",
+        "sample_rate": 44100,
+        "channels": 2,
+        "bit_depth": 16,
+        "decoded_sample_frames": 44100,
+        "decoded_duration_seconds": 1.0,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -13.97886995826722,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "trim": {
+        "start_sample": 8820,
+        "end_sample_exclusive": 35280,
+        "removed_leading_samples": 8820,
+        "removed_trailing_samples": 8820,
+        "threshold_dbfs": -50,
+        "automatic_trim": false
+      },
+      "channel": {
+        "method": "equal-weight stereo average",
+        "input_channels": 2,
+        "output_channels": 1,
+        "peak_ratio": 0.8999847421422033
+      },
+      "resample": {
+        "input_rate": 44100,
+        "output_rate": 48000,
+        "expected_nearest_samples": 28800,
+        "actual_samples": 28800,
+        "delta_samples": 0,
+        "method": "FFmpeg swresample",
+        "time_stretch": false
+      },
+      "gain": {
+        "mode": "normalize_peak",
+        "input_peak_dbfs": -14.894418826220566,
+        "target_peak_dbfs": -6,
+        "applied_gain_db": 8.894418826220566,
+        "output_peak_dbfs": -5.999999999999998,
+        "limiter": false,
+        "compression": false
+      },
+      "writer": {
+        "quantization": "round-to-nearest, ties-to-even",
+        "dither": false,
+        "sample_frames": 28800,
+        "channels": 1,
+        "payload_bytes": 86400
+      },
+      "master": {
+        "format": "WAV",
+        "codec": "pcm_s24le",
+        "bytes": 86444,
+        "sha256": "a8b1b67de14d8d42a0d617cbe4aff2ddc38fb82c72667dc01bb87d83763cbe27",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "decoded_sample_frames": 28800,
+        "decoded_duration_seconds": 0.6,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -6.0000004906757844,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "lineage": {
+        "record_type": "FIXTURE_LINEAGE_ONLY",
+        "audio_id": "FIX-AUD-PCM16",
+        "version": "1.0",
+        "parent_sha256": "da9e92953d4f8a7c973aa13264b895cb985d7e4d72768c1260bcfd60dcc51688",
+        "child_sha256": "a8b1b67de14d8d42a0d617cbe4aff2ddc38fb82c72667dc01bb87d83763cbe27",
+        "operations": [
+          "explicit_boundary_trim",
+          "channel_conversion",
+          "sample_rate_conversion",
+          "peak_level_adjustment",
+          "pcm24_write"
+        ],
+        "rights_id": null,
+        "production_derivative_registered": false,
+        "release_gate": "BLOCKED"
+      }
+    },
+    "PCM24": {
+      "source": {
+        "format": "WAV",
+        "codec": "pcm_s24le",
+        "bytes": 36044,
+        "sha256": "b2fc40400c8775974a36f4470b1e07a4d13dc89c60dfaf24caf84365467d9e21",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "decoded_sample_frames": 12000,
+        "decoded_duration_seconds": 0.25,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -18.06179973983887,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "trim": {
+        "start_sample": 0,
+        "end_sample_exclusive": 12000,
+        "removed_leading_samples": 0,
+        "removed_trailing_samples": 0,
+        "threshold_dbfs": -50,
+        "automatic_trim": false
+      },
+      "channel": {
+        "method": "identity",
+        "input_channels": 1,
+        "output_channels": 1,
+        "peak_ratio": 1.0
+      },
+      "resample": {
+        "input_rate": 48000,
+        "output_rate": 48000,
+        "expected_nearest_samples": 12000,
+        "actual_samples": 12000,
+        "delta_samples": 0,
+        "method": "identity",
+        "time_stretch": false
+      },
+      "gain": {
+        "mode": "reduce_only",
+        "input_peak_dbfs": -18.06179973983887,
+        "target_peak_dbfs": -6,
+        "applied_gain_db": 0,
+        "output_peak_dbfs": -18.06179973983887,
+        "limiter": false,
+        "compression": false
+      },
+      "writer": {
+        "quantization": "round-to-nearest, ties-to-even",
+        "dither": false,
+        "sample_frames": 12000,
+        "channels": 1,
+        "payload_bytes": 36000
+      },
+      "master": {
+        "format": "WAV",
+        "codec": "pcm_s24le",
+        "bytes": 36044,
+        "sha256": "b2fc40400c8775974a36f4470b1e07a4d13dc89c60dfaf24caf84365467d9e21",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "decoded_sample_frames": 12000,
+        "decoded_duration_seconds": 0.25,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -18.06179973983887,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "lineage": {
+        "record_type": "FIXTURE_LINEAGE_ONLY",
+        "audio_id": "FIX-AUD-PCM24",
+        "version": "1.0",
+        "parent_sha256": "b2fc40400c8775974a36f4470b1e07a4d13dc89c60dfaf24caf84365467d9e21",
+        "child_sha256": "b2fc40400c8775974a36f4470b1e07a4d13dc89c60dfaf24caf84365467d9e21",
+        "operations": [
+          "explicit_boundary_trim",
+          "channel_conversion",
+          "sample_rate_conversion",
+          "peak_level_adjustment",
+          "pcm24_write"
+        ],
+        "rights_id": null,
+        "production_derivative_registered": false,
+        "release_gate": "BLOCKED"
+      }
+    },
+    "PCM32": {
+      "source": {
+        "format": "WAV",
+        "codec": "pcm_s32le",
+        "bytes": 192044,
+        "sha256": "2238437b692e3fd5b79093cc415f4be7e6c83d1a49f04a30226ded2587edd052",
+        "sample_rate": 96000,
+        "channels": 2,
+        "bit_depth": 32,
+        "decoded_sample_frames": 24000,
+        "decoded_duration_seconds": 0.25,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -18.06179973983887,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "trim": {
+        "start_sample": 0,
+        "end_sample_exclusive": 24000,
+        "removed_leading_samples": 0,
+        "removed_trailing_samples": 0,
+        "threshold_dbfs": -50,
+        "automatic_trim": false
+      },
+      "channel": {
+        "method": "identity",
+        "input_channels": 2,
+        "output_channels": 2,
+        "peak_ratio": 1.0
+      },
+      "resample": {
+        "input_rate": 96000,
+        "output_rate": 48000,
+        "expected_nearest_samples": 12000,
+        "actual_samples": 12000,
+        "delta_samples": 0,
+        "method": "FFmpeg swresample",
+        "time_stretch": false
+      },
+      "gain": {
+        "mode": "reduce_only",
+        "input_peak_dbfs": -18.061776921313985,
+        "target_peak_dbfs": -6,
+        "applied_gain_db": 0,
+        "output_peak_dbfs": -18.061776921313985,
+        "limiter": false,
+        "compression": false
+      },
+      "writer": {
+        "quantization": "round-to-nearest, ties-to-even",
+        "dither": false,
+        "sample_frames": 12000,
+        "channels": 2,
+        "payload_bytes": 72000
+      },
+      "master": {
+        "format": "WAV",
+        "codec": "pcm_s24le",
+        "bytes": 72044,
+        "sha256": "264f9b06916e05419b0a0fc922e96cc01affc8dc4c5a1367d092d45c86b49a1f",
+        "sample_rate": 48000,
+        "channels": 2,
+        "bit_depth": 24,
+        "decoded_sample_frames": 12000,
+        "decoded_duration_seconds": 0.25,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -18.061774889344832,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "lineage": {
+        "record_type": "FIXTURE_LINEAGE_ONLY",
+        "audio_id": "FIX-AUD-PCM32",
+        "version": "1.0",
+        "parent_sha256": "2238437b692e3fd5b79093cc415f4be7e6c83d1a49f04a30226ded2587edd052",
+        "child_sha256": "264f9b06916e05419b0a0fc922e96cc01affc8dc4c5a1367d092d45c86b49a1f",
+        "operations": [
+          "explicit_boundary_trim",
+          "channel_conversion",
+          "sample_rate_conversion",
+          "peak_level_adjustment",
+          "pcm24_write"
+        ],
+        "rights_id": null,
+        "production_derivative_registered": false,
+        "release_gate": "BLOCKED"
+      }
+    },
+    "ATTENUATE": {
+      "source": {
+        "format": "WAV",
+        "codec": "pcm_s24le",
+        "bytes": 36044,
+        "sha256": "6569420e1b049297dbf6499ea46efb4886510d412d0f274e083b1facc036fcd6",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "decoded_sample_frames": 12000,
+        "decoded_duration_seconds": 0.25,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -0.9151500413110016,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "trim": {
+        "start_sample": 0,
+        "end_sample_exclusive": 12000,
+        "removed_leading_samples": 0,
+        "removed_trailing_samples": 0,
+        "threshold_dbfs": -50,
+        "automatic_trim": false
+      },
+      "channel": {
+        "method": "identity",
+        "input_channels": 1,
+        "output_channels": 1,
+        "peak_ratio": 1.0
+      },
+      "resample": {
+        "input_rate": 48000,
+        "output_rate": 48000,
+        "expected_nearest_samples": 12000,
+        "actual_samples": 12000,
+        "delta_samples": 0,
+        "method": "identity",
+        "time_stretch": false
+      },
+      "gain": {
+        "mode": "reduce_only",
+        "input_peak_dbfs": -0.9151500413110016,
+        "target_peak_dbfs": -6,
+        "applied_gain_db": -5.084849958688999,
+        "output_peak_dbfs": -6.000000000000001,
+        "limiter": false,
+        "compression": false
+      },
+      "writer": {
+        "quantization": "round-to-nearest, ties-to-even",
+        "dither": false,
+        "sample_frames": 12000,
+        "channels": 1,
+        "payload_bytes": 36000
+      },
+      "master": {
+        "format": "WAV",
+        "codec": "pcm_s24le",
+        "bytes": 36044,
+        "sha256": "5519a85692d26e67c1c96aa03ff9750e1246788a3ab42a88b7bdd0c179d2a358",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "decoded_sample_frames": 12000,
+        "decoded_duration_seconds": 0.25,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -6.0000004906757844,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "lineage": {
+        "record_type": "FIXTURE_LINEAGE_ONLY",
+        "audio_id": "FIX-AUD-ATTENUATE",
+        "version": "1.0",
+        "parent_sha256": "6569420e1b049297dbf6499ea46efb4886510d412d0f274e083b1facc036fcd6",
+        "child_sha256": "5519a85692d26e67c1c96aa03ff9750e1246788a3ab42a88b7bdd0c179d2a358",
+        "operations": [
+          "explicit_boundary_trim",
+          "channel_conversion",
+          "sample_rate_conversion",
+          "peak_level_adjustment",
+          "pcm24_write"
+        ],
+        "rights_id": null,
+        "production_derivative_registered": false,
+        "release_gate": "BLOCKED"
+      }
+    },
+    "AWKWARD": {
+      "source": {
+        "format": "WAV",
+        "codec": "pcm_s16le",
+        "bytes": 24734,
+        "sha256": "8a2efeb4bd5610662c0c8c457c46d1ca072aaa3831252efce2869f0b25d7c96b",
+        "sample_rate": 44100,
+        "channels": 1,
+        "bit_depth": 16,
+        "decoded_sample_frames": 12345,
+        "decoded_duration_seconds": 0.27993197278911564,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -18.06179973983887,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "trim": {
+        "start_sample": 0,
+        "end_sample_exclusive": 12345,
+        "removed_leading_samples": 0,
+        "removed_trailing_samples": 0,
+        "threshold_dbfs": -50,
+        "automatic_trim": false
+      },
+      "channel": {
+        "method": "identity",
+        "input_channels": 1,
+        "output_channels": 1,
+        "peak_ratio": 1.0
+      },
+      "resample": {
+        "input_rate": 44100,
+        "output_rate": 48000,
+        "expected_nearest_samples": 13437,
+        "actual_samples": 13437,
+        "delta_samples": 0,
+        "method": "FFmpeg swresample",
+        "time_stretch": false
+      },
+      "gain": {
+        "mode": "reduce_only",
+        "input_peak_dbfs": -18.06123130933852,
+        "target_peak_dbfs": -6,
+        "applied_gain_db": 0,
+        "output_peak_dbfs": -18.06123130933852,
+        "limiter": false,
+        "compression": false
+      },
+      "writer": {
+        "quantization": "round-to-nearest, ties-to-even",
+        "dither": false,
+        "sample_frames": 13437,
+        "channels": 1,
+        "payload_bytes": 40311
+      },
+      "master": {
+        "format": "WAV",
+        "codec": "pcm_s24le",
+        "bytes": 40355,
+        "sha256": "84824bf03498e0c43ec2fd3bf7630e6d0f2b49489d47ad3c2746bc9638118e87",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "decoded_sample_frames": 13437,
+        "decoded_duration_seconds": 0.2799375,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -18.061228196462906,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "lineage": {
+        "record_type": "FIXTURE_LINEAGE_ONLY",
+        "audio_id": "FIX-AUD-AWKWARD",
+        "version": "1.0",
+        "parent_sha256": "8a2efeb4bd5610662c0c8c457c46d1ca072aaa3831252efce2869f0b25d7c96b",
+        "child_sha256": "84824bf03498e0c43ec2fd3bf7630e6d0f2b49489d47ad3c2746bc9638118e87",
+        "operations": [
+          "explicit_boundary_trim",
+          "channel_conversion",
+          "sample_rate_conversion",
+          "peak_level_adjustment",
+          "pcm24_write"
+        ],
+        "rights_id": null,
+        "production_derivative_registered": false,
+        "release_gate": "BLOCKED"
+      }
+    },
+    "LOWRATE": {
+      "source": {
+        "format": "WAV",
+        "codec": "pcm_s16le",
+        "bytes": 4044,
+        "sha256": "6bb8e7bcfea811a63149d44fa51583197b449859a94128697d6a86e6b14b5189",
+        "sample_rate": 8000,
+        "channels": 1,
+        "bit_depth": 16,
+        "decoded_sample_frames": 2000,
+        "decoded_duration_seconds": 0.25,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -18.06179973983887,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "trim": {
+        "start_sample": 0,
+        "end_sample_exclusive": 2000,
+        "removed_leading_samples": 0,
+        "removed_trailing_samples": 0,
+        "threshold_dbfs": -50,
+        "automatic_trim": false
+      },
+      "channel": {
+        "method": "identity",
+        "input_channels": 1,
+        "output_channels": 1,
+        "peak_ratio": 1.0
+      },
+      "resample": {
+        "input_rate": 8000,
+        "output_rate": 48000,
+        "expected_nearest_samples": 12000,
+        "actual_samples": 12000,
+        "delta_samples": 0,
+        "method": "FFmpeg swresample",
+        "time_stretch": false
+      },
+      "gain": {
+        "mode": "reduce_only",
+        "input_peak_dbfs": -18.045923097840785,
+        "target_peak_dbfs": -6,
+        "applied_gain_db": 0,
+        "output_peak_dbfs": -18.045923097840785,
+        "limiter": false,
+        "compression": false
+      },
+      "writer": {
+        "quantization": "round-to-nearest, ties-to-even",
+        "dither": false,
+        "sample_frames": 12000,
+        "channels": 1,
+        "payload_bytes": 36000
+      },
+      "master": {
+        "format": "WAV",
+        "codec": "pcm_s24le",
+        "bytes": 36044,
+        "sha256": "0809c9041f3831dffa741d9a6d5386a2e5906e933d6971d0015d420464157f46",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "decoded_sample_frames": 12000,
+        "decoded_duration_seconds": 0.25,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -18.045926480764848,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "lineage": {
+        "record_type": "FIXTURE_LINEAGE_ONLY",
+        "audio_id": "FIX-AUD-LOWRATE",
+        "version": "1.0",
+        "parent_sha256": "6bb8e7bcfea811a63149d44fa51583197b449859a94128697d6a86e6b14b5189",
+        "child_sha256": "0809c9041f3831dffa741d9a6d5386a2e5906e933d6971d0015d420464157f46",
+        "operations": [
+          "explicit_boundary_trim",
+          "channel_conversion",
+          "sample_rate_conversion",
+          "peak_level_adjustment",
+          "pcm24_write"
+        ],
+        "rights_id": null,
+        "production_derivative_registered": false,
+        "release_gate": "BLOCKED"
+      }
+    },
+    "MP3": {
+      "source": {
+        "format": "MP3",
+        "codec": "mp3",
+        "bytes": 5036,
+        "sha256": "0e4abcebf58d41a33d3aac6fdb5536a2512b2985761a011af6f03606bbcd9956",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": null,
+        "decoded_sample_frames": 12000,
+        "decoded_duration_seconds": 0.25,
+        "sample_count_basis": "decoder output; MP3 delay/padding may vary",
+        "sample_peak_dbfs": -18.501813874839527,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "trim": {
+        "start_sample": 0,
+        "end_sample_exclusive": 12000,
+        "removed_leading_samples": 0,
+        "removed_trailing_samples": 0,
+        "threshold_dbfs": -50,
+        "automatic_trim": false
+      },
+      "channel": {
+        "method": "identity",
+        "input_channels": 1,
+        "output_channels": 1,
+        "peak_ratio": 1.0
+      },
+      "resample": {
+        "input_rate": 48000,
+        "output_rate": 48000,
+        "expected_nearest_samples": 12000,
+        "actual_samples": 12000,
+        "delta_samples": 0,
+        "method": "identity",
+        "time_stretch": false
+      },
+      "gain": {
+        "mode": "reduce_only",
+        "input_peak_dbfs": -18.501813874839527,
+        "target_peak_dbfs": -6,
+        "applied_gain_db": 0,
+        "output_peak_dbfs": -18.501813874839527,
+        "limiter": false,
+        "compression": false
+      },
+      "writer": {
+        "quantization": "round-to-nearest, ties-to-even",
+        "dither": false,
+        "sample_frames": 12000,
+        "channels": 1,
+        "payload_bytes": 36000
+      },
+      "master": {
+        "format": "WAV",
+        "codec": "pcm_s24le",
+        "bytes": 36044,
+        "sha256": "5df5755fc9879a102b1cdd15feb3666e6b5ad3616769d2c3a85ead2a35da962e",
+        "sample_rate": 48000,
+        "channels": 1,
+        "bit_depth": 24,
+        "decoded_sample_frames": 12000,
+        "decoded_duration_seconds": 0.25,
+        "sample_count_basis": "exact PCM",
+        "sample_peak_dbfs": -18.501811696352114,
+        "full_scale_samples": 0,
+        "silent": false,
+        "technical_decode": "PASS",
+        "listening_qc": "NOT_RUN",
+        "true_peak": "NOT_RUN",
+        "loudness": "NOT_RUN",
+        "release_gate": "BLOCKED"
+      },
+      "lineage": {
+        "record_type": "FIXTURE_LINEAGE_ONLY",
+        "audio_id": "FIX-AUD-MP3",
+        "version": "1.0",
+        "parent_sha256": "0e4abcebf58d41a33d3aac6fdb5536a2512b2985761a011af6f03606bbcd9956",
+        "child_sha256": "5df5755fc9879a102b1cdd15feb3666e6b5ad3616769d2c3a85ead2a35da962e",
+        "operations": [
+          "explicit_boundary_trim",
+          "channel_conversion",
+          "sample_rate_conversion",
+          "peak_level_adjustment",
+          "pcm24_write"
+        ],
+        "rights_id": null,
+        "production_derivative_registered": false,
+        "release_gate": "BLOCKED"
+      }
+    }
+  },
+  "production_audio_imported": 0,
+  "production_masters": 0,
+  "actual_rights_records": 0,
+  "approved": 0,
+  "release_gate": "BLOCKED",
+  "runtime": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "os": "Linux"
+  },
+  "true_peak": "NOT_RUN",
+  "integrated_loudness": "NOT_RUN",
+  "human_listening": "NOT_RUN",
+  "actual_production": "BLOCKED"
+}

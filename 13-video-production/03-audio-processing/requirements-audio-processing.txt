@@ -1,0 +1,5 @@
+# Reference versions used in development; not an instruction to install locally.
+numpy==2.3.5
+# jsonschema is needed only to run the schema regression test.
+jsonschema>=4.18,<5
+# External dependencies: Python 3.13.5 tested, FFmpeg/ffprobe 7.1.5 tested.

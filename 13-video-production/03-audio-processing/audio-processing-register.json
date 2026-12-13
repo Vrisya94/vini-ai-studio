@@ -1,0 +1,51 @@
+{
+  "document_id": "VINI-VID-AUDPROC-REG-001",
+  "version": "1.0",
+  "release_gate": "BLOCKED",
+  "operations": [
+    {
+      "id": "APROC-01",
+      "name": "Verified decode"
+    },
+    {
+      "id": "APROC-02",
+      "name": "PCM float64 processing"
+    },
+    {
+      "id": "APROC-03",
+      "name": "Waveform and silence analysis"
+    },
+    {
+      "id": "APROC-04",
+      "name": "Explicit boundary trim"
+    },
+    {
+      "id": "APROC-05",
+      "name": "Channel conversion"
+    },
+    {
+      "id": "APROC-06",
+      "name": "Sample rate conversion"
+    },
+    {
+      "id": "APROC-07",
+      "name": "Peak level adjustment"
+    },
+    {
+      "id": "APROC-08",
+      "name": "PCM24 master write"
+    },
+    {
+      "id": "APROC-09",
+      "name": "Master validation"
+    },
+    {
+      "id": "APROC-10",
+      "name": "Fixture derivative lineage"
+    }
+  ],
+  "records": [],
+  "production_masters": 0,
+  "approved": 0,
+  "fixture_records": 0
+}

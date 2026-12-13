@@ -1,0 +1,32 @@
+{
+  "document_id": "VINI-VID-AUDPROC-CFG-001",
+  "version": "1.0",
+  "stage": "TAHAP 27 — STEP 4",
+  "release_gate": "BLOCKED",
+  "mode": "fixture_only",
+  "production_audio_enabled": false,
+  "external_cloud_enabled": false,
+  "publication_enabled": false,
+  "sample_rate": 48000,
+  "master_bits": 24,
+  "max_source_seconds": 30,
+  "max_source_bytes": 52428800,
+  "max_subprocess_seconds": 60,
+  "min_free_disk_bytes": 536870912,
+  "silence_threshold_dbfs": -50,
+  "silence_window_ms": 20,
+  "minimum_silence_ms": 100,
+  "max_gain_db": 12,
+  "default_target_peak_dbfs": -6,
+  "max_target_peak_dbfs": -3,
+  "min_target_peak_dbfs": -30,
+  "downmix_min_peak_ratio": 0.1,
+  "resample_count_tolerance": 1,
+  "allowed_channels": [
+    1,
+    2
+  ],
+  "dither": false,
+  "max_waveform_bins": 100,
+  "memory_note": "bounded 30 second fixture, no OS-enforced RAM limit"
+}

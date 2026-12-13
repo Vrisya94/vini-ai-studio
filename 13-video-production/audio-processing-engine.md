@@ -1,0 +1,5 @@
+# TAHAP 27 STEP 4 — Audio Processing Engine v1.0
+
+Fixture-only offline processing of verified WAV/MP3 to PCM24 WAV at 48 kHz. Reuses STEP 3 validation and pins all 47 prior Video Production files plus ten v4 source files. Source PCM analysis → explicit trim → channel conversion → sample-rate conversion → level adjustment → WAV writer → independent decode/peak/count check → fixture lineage. Original 404 Audio IDs and rights registers remain unchanged; no production audio or approval. See 03-audio-processing for configuration, schema, code, actual test report and rules.
+
+To install: upload the `03-audio-processing` folder and the two new root files into the existing `13-video-production` GitHub folder. Do not overwrite old files. No local installation or cloud activation is necessary to store these files. The code runs in a compatible authorized development runtime only. STEP 5 is the authorized narration intake milestone, contingent on source and rights evidence. Release remains BLOCKED.
