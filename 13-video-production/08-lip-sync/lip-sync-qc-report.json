@@ -1,0 +1,186 @@
+{
+  "project": "TEST-006",
+  "step": 9,
+  "version": "1.0",
+  "mode": "FIXTURE_ONLY",
+  "release_authorized": false,
+  "engine_tests": [
+    {
+      "name": "1350 frames, 30 fps, 45s",
+      "status": "PASS"
+    },
+    {
+      "name": "Continuous exact sample intervals",
+      "status": "PASS"
+    },
+    {
+      "name": "180 active frames, six 30-frame clips",
+      "status": "PASS"
+    },
+    {
+      "name": "150 pause frames neutral",
+      "status": "PASS"
+    },
+    {
+      "name": "Non-narration regions neutral even with mixed audio",
+      "status": "PASS"
+    },
+    {
+      "name": "Pose mapping six registered IDs",
+      "status": "PASS"
+    },
+    {
+      "name": "Fixture not phonetic",
+      "status": "PASS"
+    },
+    {
+      "name": "Release and actual rig blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong master SHA rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong narration SHA rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Changed timeline rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Private without operator rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Fixture alignment refused",
+      "status": "PASS"
+    },
+    {
+      "name": "Reviewed alignment mapping unit mock",
+      "status": "PASS"
+    },
+    {
+      "name": "Overlapping alignment rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Unrecognized phoneme rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong alignment hash rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong PNG rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "QC preserves release blocker",
+      "status": "PASS"
+    }
+  ],
+  "browser_tests": [
+    {
+      "name": "HTML loaded in Chromium (set_content)",
+      "status": "PASS"
+    },
+    {
+      "name": "Built-in fixture generates 1350 frames",
+      "status": "PASS"
+    },
+    {
+      "name": "Six rows",
+      "status": "PASS"
+    },
+    {
+      "name": "Audio preview 45s",
+      "status": "PASS"
+    },
+    {
+      "name": "Pause scrub REST",
+      "status": "PASS"
+    },
+    {
+      "name": "Timeline export",
+      "status": "PASS"
+    },
+    {
+      "name": "QC export",
+      "status": "PASS"
+    },
+    {
+      "name": "Reset disables export",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing files rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Four-file fixture integration",
+      "status": "PASS"
+    },
+    {
+      "name": "No browser JS exceptions",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "active_frames": 180,
+    "frame_count": 1350,
+    "pause": {
+      "start_seconds": 35,
+      "end_seconds": 40,
+      "rest_verified": true
+    },
+    "scene_summary": [
+      {
+        "scene_id": "SCENE-001",
+        "pose_asset_id": "CHAR-001-POSE-001",
+        "active_frames": 30
+      },
+      {
+        "scene_id": "SCENE-002",
+        "pose_asset_id": "CHAR-001-POSE-009",
+        "active_frames": 30
+      },
+      {
+        "scene_id": "SCENE-003",
+        "pose_asset_id": "CHAR-001-POSE-003",
+        "active_frames": 30
+      },
+      {
+        "scene_id": "SCENE-004",
+        "pose_asset_id": "CHAR-001-POSE-002",
+        "active_frames": 30
+      },
+      {
+        "scene_id": "SCENE-005",
+        "pose_asset_id": "CHAR-001-POSE-008",
+        "active_frames": 30
+      },
+      {
+        "scene_id": "SCENE-006",
+        "pose_asset_id": "CHAR-001-POSE-007",
+        "active_frames": 30
+      }
+    ],
+    "source_sha256": {
+      "narration": "d2d0e65af59407f6561b36dbe19754802e112e9949f0731782d04804ad39850e",
+      "mixed_master": "f31a83f1ad2f663f344cd757b14e2c946af07267364924d6bd0f02d7a1a9b3d1"
+    }
+  },
+  "actual_narration": "PENDING",
+  "actual_phonetic_alignment": "PENDING",
+  "mouth_rig": "UNVERIFIED",
+  "actual_pose_bytes": "UNAVAILABLE",
+  "browser_method": "Chromium set_content; file:// blocked by environment",
+  "operator_macbook_test": "PENDING",
+  "actual_integration": "NOT_TESTED",
+  "mock_alignment_test": "Unit test only; does not establish actual speech alignment",
+  "test_count": 30,
+  "passed": 30
+}

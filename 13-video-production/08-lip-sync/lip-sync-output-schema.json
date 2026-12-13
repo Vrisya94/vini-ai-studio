@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "project",
+    "step",
+    "mode",
+    "release_authorized",
+    "frame_count",
+    "fps",
+    "frames",
+    "source_sha256",
+    "alignment_status",
+    "asset_bindings"
+  ],
+  "properties": {
+    "project": {
+      "const": "TEST-006"
+    },
+    "step": {
+      "const": 9
+    },
+    "mode": {
+      "enum": [
+        "FIXTURE_ONLY",
+        "PRIVATE_OPERATOR_REVIEW"
+      ]
+    },
+    "release_authorized": {
+      "const": false
+    },
+    "frame_count": {
+      "const": 1350
+    },
+    "fps": {
+      "const": 30
+    },
+    "frames": {
+      "type": "array",
+      "minItems": 1350,
+      "maxItems": 1350,
+      "items": {
+        "type": "object",
+        "required": [
+          "frame_index",
+          "start_sample",
+          "end_sample",
+          "scene_id",
+          "pose_asset_id",
+          "activity",
+          "mouth_shape",
+          "openness"
+        ],
+        "properties": {
+          "frame_index": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1349
+          },
+          "mouth_shape": {
+            "enum": [
+              "REST",
+              "A",
+              "I",
+              "U",
+              "E",
+              "O",
+              "MBP",
+              "FV",
+              "LTD",
+              "SC",
+              "R",
+              "OPEN_GENERIC"
+            ]
+          },
+          "openness": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    }
+  }
+}

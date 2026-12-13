@@ -1,0 +1,105 @@
+{
+  "character_id": "CHAR-001",
+  "source": "Library ASSET-REGISTRY.md and TEST-006-runtime.html; older copy-paste-skill-animasi-2d.txt",
+  "registry_references": {
+    "primary_png": 6,
+    "expressions": 5,
+    "poses": 9
+  },
+  "scene_poses": [
+    {
+      "scene_id": "SCENE-001",
+      "asset_id": "CHAR-001-POSE-001",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-waving.png",
+      "expected_sha256": "8e7fed4ec32d01efad41fd5a46575971fb36437eac2449291492164173c556a0",
+      "box": [
+        0.08,
+        0.25,
+        0.32,
+        0.64
+      ],
+      "z": 30,
+      "fit": "contain",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "scene_id": "SCENE-002",
+      "asset_id": "CHAR-001-POSE-009",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+      "expected_sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+      "box": [
+        0.08,
+        0.25,
+        0.32,
+        0.64
+      ],
+      "z": 30,
+      "fit": "contain",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "scene_id": "SCENE-003",
+      "asset_id": "CHAR-001-POSE-003",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-reading.png",
+      "expected_sha256": "c207723db27e6b0f1230a03dc185e295cdd1dd36094abdc467b1f7b31770bcd0",
+      "box": [
+        0.08,
+        0.25,
+        0.32,
+        0.64
+      ],
+      "z": 30,
+      "fit": "contain",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "scene_id": "SCENE-004",
+      "asset_id": "CHAR-001-POSE-002",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-pointing.png",
+      "expected_sha256": "d8ef9259e89d2514eb9345657d0390b35500cad94ee5417bb52689f7cc7c4b92",
+      "box": [
+        0.08,
+        0.25,
+        0.32,
+        0.64
+      ],
+      "z": 30,
+      "fit": "contain",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "scene_id": "SCENE-005",
+      "asset_id": "CHAR-001-POSE-008",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-thinking.png",
+      "expected_sha256": "cd1346b3437013e57377c7c0b84c0352085985184a4fc31d11329fd0d13a2638",
+      "box": [
+        0.08,
+        0.25,
+        0.32,
+        0.64
+      ],
+      "z": 30,
+      "fit": "contain",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "scene_id": "SCENE-006",
+      "asset_id": "CHAR-001-POSE-007",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-celebrating.png",
+      "expected_sha256": "daf36420fc00fae89192862c7a23db1b26aa0e625202bbe0b5d9150e7a4b04d2",
+      "box": [
+        0.08,
+        0.25,
+        0.32,
+        0.64
+      ],
+      "z": 30,
+      "fit": "contain",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    }
+  ],
+  "mouth_sprites_status": "NOT_VERIFIED",
+  "clean_face_base_status": "NOT_VERIFIED",
+  "original_png_bytes_available": false,
+  "note": "Registry is not physical verification; no new character assets included."
+}

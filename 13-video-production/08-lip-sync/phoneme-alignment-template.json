@@ -1,0 +1,14 @@
+{
+  "project": "TEST-006",
+  "character_id": "CHAR-001",
+  "narration_sha256": null,
+  "operator_reviewed": false,
+  "segments": [],
+  "example_only": {
+    "scene_id": "SCENE-001",
+    "start_sample": 19200,
+    "end_sample": 20800,
+    "phoneme": "a"
+  },
+  "note": "Example is not aligned audio. Delete example_only when preparing actual file; fill segments with reviewed absolute sample intervals, sorted, no overlap."
+}

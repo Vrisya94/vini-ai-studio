@@ -1,0 +1,8 @@
+# STEP 9 installation — GitHub + Chrome
+1. Download ZIP and double-click in Finder Downloads. Open extracted `13-video-production`.
+2. In GitHub repo `vini-ai-studio`, open existing `13-video-production`. Add file > Upload files. Drag `08-lip-sync`, `STEP-09-installation-guide.md`, `step09-package-validation.json` (not parent). Check 19 files. Commit `Add STEP 9 lip sync and character audio integration v1.0`.
+3. Target if STEP 8 totals verified: 37 top-level items, 157 files in Video Production; 17 files in 08-lip-sync. Preserve 138 old files, 237 Animation System files and originals.
+4. Open extracted `08-lip-sync/lip-sync-workbench.html` in Chrome. No Terminal, install or service purchase. Built-in fixture: click Jalankan fixture lip sync; 6/6 scene, 1350 frames, 180 active, 45s, 30fps, rest at 35–40s. Audio selector: narration then mixed master. Diagram mouth is abstract only.
+5. Reset; open import 4 files. Choose TEST-006-FIXTURE-timeline.json, TEST-006-FIXTURE-timeline.wav, TEST-006-FIXTURE-mixing-report.json, TEST-006-FIXTURE-mixed-master.wav in matching fields. Leave actual rights and alignment empty. Click Periksa dan sinkronkan 4 file. If mismatch, report exact status; do not bypass checks.
+6. Export TEST-006-FIXTURE-lip-sync-timeline.json and TEST-006-FIXTURE-lip-sync-qc.json; retain privately in Downloads. Optional original six pose PNGs can be selected and verified if available; no originals included. Reset and try empty import; expected blocked.
+7. Keep RELEASE BLOCKED. Actual audio, mouth rig, phonetic alignment and publication are not approved. STEP 10 consumes timeline + QC + mixed master / report and existing scene assets; static fallback where rig missing.

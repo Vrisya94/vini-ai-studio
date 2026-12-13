@@ -1,0 +1,9 @@
+{
+  "source": "Exact STEP 6/7/8 engines from ZIPs",
+  "mode": "FIXTURE_ONLY",
+  "description": "Six non-speech tone clips; optional mixed master generated for listening only",
+  "expected_frame_count": 1350,
+  "expected_active_frames": 180,
+  "pause_rest_frames": 150,
+  "phoneme_alignment_allowed": false
+}

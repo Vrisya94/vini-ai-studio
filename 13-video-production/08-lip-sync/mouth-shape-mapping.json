@@ -1,0 +1,124 @@
+{
+  "mapping": {
+    "REST": [
+      "sil",
+      "sp"
+    ],
+    "A": [
+      "a"
+    ],
+    "I": [
+      "i",
+      "ɪ"
+    ],
+    "U": [
+      "u",
+      "ʊ",
+      "w"
+    ],
+    "E": [
+      "e",
+      "ɛ",
+      "ə"
+    ],
+    "O": [
+      "o",
+      "ɔ"
+    ],
+    "MBP": [
+      "m",
+      "b",
+      "p"
+    ],
+    "FV": [
+      "f",
+      "v"
+    ],
+    "LTD": [
+      "l",
+      "t",
+      "d",
+      "n"
+    ],
+    "SC": [
+      "s",
+      "z",
+      "ʃ",
+      "tʃ",
+      "dʒ"
+    ],
+    "R": [
+      "r",
+      "ɾ"
+    ],
+    "OPEN_GENERIC": [
+      "k",
+      "g",
+      "h",
+      "ŋ",
+      "ɲ",
+      "j",
+      "x",
+      "ʔ"
+    ]
+  },
+  "production_shapes": [
+    {
+      "id": "REST",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "A",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "I",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "U",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "E",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "O",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "MBP",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "FV",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "LTD",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "SC",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "R",
+      "sprite_path": null,
+      "status": "UNVERIFIED"
+    }
+  ],
+  "generic_preview": "Abstract geometry only, not CHAR-001 art",
+  "phoneme_mapping_status": "PROVISIONAL_OPERATOR_REVIEW"
+}

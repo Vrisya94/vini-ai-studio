@@ -1,0 +1,22 @@
+{
+  "project": "TEST-006",
+  "character_id": "CHAR-001",
+  "voice_id": "VOICE-001",
+  "fps": 30,
+  "duration_seconds": 45,
+  "sample_rate": 48000,
+  "bit_depth": 24,
+  "channels": 1,
+  "frame_count": 1350,
+  "samples_per_frame": 1600,
+  "activity_threshold_dbfs": -45,
+  "pause": [
+    35,
+    40
+  ],
+  "canvas": [
+    1920,
+    1080
+  ],
+  "release_authorized": false
+}

@@ -1,0 +1,104 @@
+{
+  "step": 9,
+  "version": "1.0",
+  "expected_files": 19,
+  "folder_files": 17,
+  "manifest_self_excluded": true,
+  "release_authorized": false,
+  "tests": {
+    "passed": 30,
+    "total": 30
+  },
+  "files": [
+    {
+      "path": "13-video-production/08-lip-sync/README.md",
+      "bytes": 714,
+      "sha256": "0ea672b0987efeaf12cf366c2929dc1444dcc09e123e1f6f92978744faa74628"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/character-asset-inventory.json",
+      "bytes": 2982,
+      "sha256": "1fb4743f6597759ce4642efd3cecc1375ee6b453735ee6fe03479950148b6e71"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/character-integration-guide.md",
+      "bytes": 852,
+      "sha256": "6adcae5d0bfef69724d51787e84147b9145531204470fc38ea8bad56dbf05899"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/fixture-specification.json",
+      "bytes": 308,
+      "sha256": "a6c65e570cd07f499e9acce8fdbc796ba184891f73346929641c18d0c2a40f11"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/lip-sync-engine-tests.js",
+      "bytes": 4382,
+      "sha256": "aaeea6b686f9d80de5107582926638228f2bd64f53f6cbc44f8fa8695336eb26"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/lip-sync-engine.js",
+      "bytes": 8240,
+      "sha256": "c83038e65ae9e92e4487d1f0890b2a8fc054b81910b750d96e2afb19f0f1f237"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/lip-sync-output-schema.json",
+      "bytes": 1604,
+      "sha256": "50a99ae48edc27934936aff26a8a62e267651205fdef7b37826ea243d5835ab0"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/lip-sync-qc-report.json",
+      "bytes": 4147,
+      "sha256": "94f350247f6d2ba9b2195c95e34cb4bd79f361780041b985a1d26e2d82fdc3fc"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/lip-sync-register.json",
+      "bytes": 5725,
+      "sha256": "98254038b53772f09aa852a4775ae82152509ec7db81ac098edb7a60a4e1ea3d"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/lip-sync-runtime-configuration.json",
+      "bytes": 372,
+      "sha256": "b2ad3158d7cbd7ae34c71aec16d7269e1155e4864e05172c6948c3993c89de04"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/lip-sync-workbench.html",
+      "bytes": 44272,
+      "sha256": "c9ae2fc494056d7fdfbd3a3d9552e7d282504851d9da8cdc6a1eacc1bccaaf56"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/mouth-shape-mapping.json",
+      "bytes": 1778,
+      "sha256": "1a8d348a9fb266c2207a48ee0afe0de1fbc37045788c466f3f95722c1532791b"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/phoneme-alignment-template.json",
+      "bytes": 425,
+      "sha256": "a22e8213ced8643ac1308c827858e2c618c592c9047c3e6532449bf492284bc5"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/phoneme-viseme-guide.md",
+      "bytes": 826,
+      "sha256": "90ec3265a2b62a92fb872c1458c423d688d1c91a6a5e18118e33d761de4bc7db"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/source-snapshot.json",
+      "bytes": 1950,
+      "sha256": "2b567fd36a5b6295695011d33c7ca4f1215c70a8dbc877f228f0cbb90d6baae9"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/test-plan.md",
+      "bytes": 858,
+      "sha256": "4f1f429dbc998448da6d1ea908b3e6cfabe4112101987674c90f6d29d4a536ec"
+    },
+    {
+      "path": "13-video-production/08-lip-sync/upstream-engines.js",
+      "bytes": 26539,
+      "sha256": "a38faeff3da63ad1af9ed9937370d73daf9895115d81ca24e27105c17c3d58af"
+    },
+    {
+      "path": "13-video-production/STEP-09-installation-guide.md",
+      "bytes": 1707,
+      "sha256": "44eb1c9b4dc3aafc544da2046df28aa9dfc09ef630d44d0d25f01303b1f2ab41"
+    }
+  ]
+}
