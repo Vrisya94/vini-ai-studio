@@ -1,0 +1,126 @@
+{
+  "document_id": "VINI-MOT-QC-REG-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 13",
+  "release_gate": "BLOCKED",
+  "status_values": [
+    "PASS",
+    "FAIL",
+    "REVIEW",
+    "NOT_RUN",
+    "BLOCKED"
+  ],
+  "counts": {
+    "total": 13,
+    "pass": 10,
+    "review": 1,
+    "not_run": 1,
+    "blocked": 1
+  },
+  "checks": [
+    {
+      "id": "AQC-01",
+      "details": "192 previous animation files, 3 source documents, 282 PNG checksums",
+      "status": "PASS",
+      "name": "Source and asset integrity",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-02",
+      "details": "All numeric frames: safe area, screen separation, background coverage; foreground overlaps counted separately",
+      "status": "PASS",
+      "name": "Visual geometry and camera",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-03",
+      "details": "Adjacent same-scene numeric motion continuity; planned reveal at frame 690 exempt",
+      "status": "PASS",
+      "name": "Motion continuity",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-04",
+      "details": "All protected states equal within each interval; three pixel samples per interval",
+      "status": "PASS",
+      "name": "Protected pause",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-05",
+      "details": "Synthetic transition raster samples and actual final cream frame",
+      "status": "PASS",
+      "name": "Transition raster",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-06",
+      "details": "Sample PNG encode, verify, decode, pixel hash and minimum text font",
+      "status": "PASS",
+      "name": "Frame integrity and text fit",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-07",
+      "details": "Screen text palette contrast 9.58:1; not full glyph review",
+      "status": "PASS",
+      "name": "Text palette contrast",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-08",
+      "details": "Five dark-core contrast samples at pulse peak; >=95% pixels at ratio >=4.5 and p10 improves; proxy only",
+      "status": "PASS",
+      "name": "Number contrast panel",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-09",
+      "details": "Decoded cache within 64 MiB",
+      "status": "PASS",
+      "name": "Runtime cache",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-10",
+      "details": "Invalid inputs rejected",
+      "status": "PASS",
+      "name": "Invalid input rejection",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-11",
+      "details": "Human visual review, font rights, educational review and final subtitle pending",
+      "status": "REVIEW",
+      "name": "Human visual / education review",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-12",
+      "details": "Full contiguous pixel render, actual audio/mix/silence, external cloud, MP4 and MacBook benchmark not run",
+      "status": "NOT_RUN",
+      "name": "Full render and audio checks",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    },
+    {
+      "id": "AQC-13",
+      "details": "Independent rights, visual and audio QC required",
+      "status": "BLOCKED",
+      "name": "Rights and release",
+      "evidence": "animation-qc-report.json",
+      "scope": "development sample/numeric only"
+    }
+  ]
+}

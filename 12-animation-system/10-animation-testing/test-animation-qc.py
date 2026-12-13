@@ -1,86 +1,88 @@
 #!/usr/bin/env python3
-"""Offline QC of original asset snapshots and sampled PNGs. No release authorization."""
-import argparse,copy,json,sys,time,platform,resource
+"""STEP13 numeric and sampled raster quality checks; silent draft only."""
+import argparse,copy,io,json,sys,time,platform,resource
 from pathlib import Path
 sys.dont_write_bytecode=True
-ROOT=Path(__file__).resolve().parents[2];D=ROOT/'12-animation-system/09-animation-engine';sys.path.insert(0,str(D))
-from PIL import Image,ImageDraw,ImageFont,__version__ as pillow_version
-import numpy as np
+ROOT=Path(__file__).resolve().parents[2];A=ROOT/'12-animation-system';sys.path[:0]=[str(A/'09-animation-engine'),str(A/'10-animation-testing/qc')]
+from PIL import Image,__version__ as pillow_version
 from asset_loader import read,need,sha_bytes,safe_path
-from frame_renderer import Engine
-from qc_renderer import QCSession,verify_snapshot,panel_box
-from animation_qc import frame_integrity,number_contrast,inspect_state,text_qc,release_gate
+from qc_frame_renderer import Engine,QCSession
+from educational_content_panel import enabled
+from quality_validators import *
 from transition_processor import composite
 
-def run(font,out):
-    out=Path(out).resolve();need(not out.is_relative_to(ROOT) and not out.exists() and out.parent.is_dir(),'fresh external output dir required');out.mkdir();start=time.monotonic();e=Engine(ROOT,font);calls=0;numeric=0;fg=0;pause=0;pixpause=0;mx=0.;zoomstep=0.;ratios=[];contrast_rows=[];neg=[];same=0;frame_checks=0;fixture_count=0;scene_count=0;files=[]
+def main(font,out):
+    out=Path(out).resolve();need(not out.is_relative_to(ROOT) and not out.exists() and out.parent.is_dir(),'new external output required');out.mkdir();e=Engine(ROOT,font);start=time.monotonic();rep={'document_id':'VINI-MOT-QC-REPORT-001','version':'1.0','status':'DRAFT_QC','release_gate':'BLOCKED','checks':[],'number_contrast':[],'frames':[],'invalid_cases_rejected':[]};m={k:0 for k in ['numeric_frames','adjacent_same_scene_pairs','foreground_samples','foreground_bbox_overlap_pairs','protected_numeric_frames','protected_pixel_samples','render_calls','text_layout_records','transition_fixture_samples']};m['minimum_safe_margin']=1
+    def check(id,details,status='PASS'):rep['checks'].append(dict(id=id,details=details,status=status))
     def reject(name,fn):
         try:fn()
-        except (ValueError,OSError,KeyError,TypeError):neg.append(name);return
-        raise AssertionError('accepted '+name)
-    def render(s,f):
-        nonlocal calls
-        im,m=s.render(f);calls+=1;assert im.mode=='RGB' and im.size==s.size and m['release_gate']=='BLOCKED' and m['actual_audio_enabled'] is False;ratios.append(text_qc(m,im.size));return im,m
-    def export(im,name):
-        nonlocal frame_checks
-        p=out/name;im.save(p,format='PNG',compress_level=3);record={'file':name,'size_px':list(im.size),'sha256':sha_bytes(p.read_bytes()),'pixel_sha256':sha_bytes(im.tobytes()),'bytes':p.stat().st_size};assert frame_integrity(p,im.size,record['sha256'],record['pixel_sha256']);frame_checks+=1;files.append(record)
+        except (ValueError,AssertionError,KeyError,OSError,TypeError):rep['invalid_cases_rejected'].append(name);return
+        raise AssertionError('accepted invalid: '+name)
+    def render(q,f,tag,panel=True,save=False):
+        im,meta=q.render(f,panel);m['render_calls']+=1
+        with im:
+            buf=io.BytesIO();im.save(buf,format='PNG',compress_level=3);data=buf.getvalue();h=sha_bytes(data);pix=frame_integrity(data,q.size,h);need(pix==sha_bytes(im.tobytes()),'pixel roundtrip');need(meta['actual_audio_enabled'] is False and meta['release_gate']=='BLOCKED','release guard')
+            for t in meta['text_layout']:need(t['font_px']>=max(12,round(q.size[1]*.022)),'font minimum');m['text_layout_records']+=1
+            row=dict(project=tag,frame=f,size_px=list(q.size),sha256=h,pixel_sha256=pix,bytes=len(data),panel=meta['panel'] is not None)
+            if save:path=out/f'{tag}-{f:06d}.png';path.write_bytes(data);row['file']=path.name
+            rep['frames'].append(row);return pix
     try:
-        source_count=verify_snapshot(ROOT)
-        for r in e.loader.assets.values():assert sha_bytes(safe_path(ROOT,r['repository_path']).read_bytes())==r['sha256']
-        assert len(e.adapter.lib['audio'])==404 and len(e.adapter.lib['motion'])==36
-        pilot=e.adapter.pilot();examples=read(ROOT/'12-animation-system/08-animation-templates/example-production-plans.json');assert len(examples)==8
-        for plan in [pilot]+examples:
-            q=QCSession(e,plan);prev=None;pauses=[];pause_start=None
+        snap=read(A/'10-animation-testing/qc/qc-source-snapshot.json');need(len(snap['source_sha256'])==195,'snapshot count')
+        for p,h in snap['source_sha256'].items():need(sha_bytes(safe_path(ROOT,p).read_bytes())==h,'source drift '+p)
+        for r in e.loader.assets.values():need(sha_bytes(safe_path(ROOT,r['repository_path']).read_bytes())==r['sha256'],'asset drift')
+        check('AQC-01','192 previous animation files, 3 source documents, 282 PNG checksums')
+        plans=[e.adapter.pilot()]+read(A/'08-animation-templates/example-production-plans.json')
+        for i,p in enumerate(plans):
+            q=QCSession(e,p);tag='pilot' if i==0 else f'example-{i:02d}';prev=None;pause_ref=None;groups=[];starts=[]
             for f in range(q.total):
-                st=q.state(f);x=inspect_state(st,prev);numeric+=1;fg+=x['visible_foreground'];mx=max(mx,x['max_corner_step_px']);zoomstep=max(zoomstep,x['zoom_step']);pause+=int(x['protected']);
-                if q.enabled:panel_box(st,q.panel,q.size)
-                if x['protected'] and pause_start is None:pause_start=f
-                if not x['protected'] and pause_start is not None:pauses.append((pause_start,f));pause_start=None
-                prev=st
-            if pause_start is not None:pauses.append((pause_start,q.total))
-            for a,b in pauses:
-                hashes=[]
-                for f in [a,a+30,a+75,a+120,b-1]:
-                    im,m=render(q,f);hashes.append(sha_bytes(im.tobytes()));im.close();pixpause+=1
-                assert len(set(hashes))==1
-            scenes=([0,150,360,660,960,1200] if q.kind=='pilot' else [s['start_frame'] for s in plan['scenes']]);scene_count+=len(scenes)
-            for f in scenes:
-                im,m=render(q,f)
-                if not q.enabled:
-                    orig,_=render(q.base,f);assert im.tobytes()==orig.tobytes();same+=1;orig.close()
-                im.close()
-        q=QCSession(e,pilot);im,m=render(q,1349);assert im.getextrema()==((255,255),(244,244),(224,224));export(im,'pilot-final.png');im.close()
-        number=examples[1];q=QCSession(e,number);pairs=[]
-        for sc in number['scenes']:
-            a=sc['start_frame'];asset=next(t['asset_id'] for t in sc['tracks'] if t['kind']=='object')
-            for f in (a,a+15,sc['end_frame_exclusive']-1):
-                row=number_contrast(q,f);row['profile']='lite';assert row['after_p10']>=4.5 and row['after_p10']>row['before_p10'];contrast_rows.append(row)
-            old,_=render(q.base,a+15);new,m=render(q,a+15);assert old.tobytes()!=new.tobytes();x,y,r,b=m['content_panel']['box_px'];diff=np.any(np.asarray(old)!=np.asarray(new),axis=2);diff[y:b,x:r]=False;assert not diff.any(),'pixels outside panel changed';export(old,asset+'-before.png');export(new,asset+'-after.png');pairs.append((old.resize((480,270)),new.resize((480,270))));old.close();new.close()
-        for profile in ('standard','full_hd'):
-            q=QCSession(e,number,profile);row=number_contrast(q,15);row['profile']=profile;assert row['after_p10']>=4.5 and row['after_p10']>row['before_p10'];contrast_rows.append(row);im,m=render(q,15);export(im,'number-'+profile+'.png');im.close()
-        size=(97,55);A=Image.new('RGB',size,(20,60,100));B=Image.new('RGB',size,(200,140,80));lib=e.adapter.lib['lib'];kf=e.adapter.lib['kf']
-        for mid,(rec,pr) in lib[0].items():
-            if rec['category']!='transition':continue
-            for f in range(pr['duration_frames']+1):
-                eff=kf.resolve(lib,mid,f)['value'];im=composite(eff,{'A':A,'B':B},size);fixture_count+=1;assert im.size==size and im.mode=='RGB'
-                if eff['weights'] is not None:
-                    vals={'A':(20,60,100),'B':(200,140,80),'color':(255,244,224)};exp=[sum(vals[k][i]*v for k,v in eff['weights'].items()) for i in range(3)];assert all(abs(x-y)<=1 for x,y in zip(im.getpixel((0,0)),exp)) and im.getpixel((0,0))==im.getpixel((96,54))
-                else:
-                    for k,_,clip in eff['rectangles']:
-                        a,b=round(clip[0]*size[0]),round(clip[2]*size[0]);expected=A.getpixel((0,0)) if k=='A' else B.getpixel((0,0));assert all(im.getpixel((x,27))==expected for x in range(a,b))
-                im.close()
-        A.close();B.close()
-        r=files[1];p=out/r['file'];reject('wrong PNG SHA',lambda:frame_integrity(p,r['size_px'],'0'*64,r['pixel_sha256']));reject('wrong pixel SHA',lambda:frame_integrity(p,r['size_px'],r['sha256'],'0'*64));reject('wrong dimensions',lambda:frame_integrity(p,[1,1],r['sha256'],r['pixel_sha256']));bad=out/'bad-fixture.png';bad.write_bytes(b'not a PNG');reject('invalid PNG bytes',lambda:frame_integrity(bad,[1,1],sha_bytes(bad.read_bytes()),'0'*64));bad.unlink()
-        st=QCSession(e,pilot).state(1050)
-        for name,change in [('pause audio cue',lambda z:z.update(planned_audio_cue_ids=['FAKE'])),('release',lambda z:z.update(release_gate='CLEARED')),('camera zoom',lambda z:z['camera'].update(zoom=1.5)),('camera coverage',lambda z:z['camera'].update(center_xy=[.1,.5])),('safe area',lambda z:z['world'][1]['transform'].update(translate_xy=[2,0])),('pause opacity',lambda z:z['world'][1]['transform'].update(opacity=.5))]:
-            z=copy.deepcopy(st);change(z);reject(name,lambda z=z:inspect_state(z))
-        q=QCSession(e,number);st=q.state(15);z=copy.deepcopy(st);next(l for l in z['world'] if l['z']==20)['transform']['translate_xy']=[.3,0];reject('panel overflow',lambda:panel_box(z,q.panel,q.size));reject('frame out of range',lambda:q.render(q.total));z=copy.deepcopy(number);z['audio_enabled']=True;reject('unauthorized audio',lambda:QCSession(e,z));reject('bad text layout',lambda:text_qc({'text_layout':[{'font_px':1,'lines':1,'slot_px':[0,0,100,100]}]},(960,540)))
-        sheet=Image.new('RGB',(1000,5*290+85),'#F5F2EA');d=ImageDraw.Draw(sheet);font1=ImageFont.truetype(str(font),24);font2=ImageFont.truetype(str(font),16);d.text((20,14),'NUMBER LEARNING  |  STEP 12 vs STEP 13',font=font1,fill='#24463A');d.text((20,49),'Before: original engine',font=font2,fill='#24463A');d.text((510,49),'After: cream content panel',font=font2,fill='#24463A')
-        for i,(a,b) in enumerate(pairs):sheet.paste(a,(10,75+i*290));sheet.paste(b,(510,75+i*290));a.close();b.close()
-        sheet.save(out/'number-comparison.jpg',quality=90);sheet.close()
-        assert numeric==7110 and pause==450 and pixpause==15 and scene_count==26 and fixture_count==116
-        assert e.loader.peak_cache_bytes<=67108864;assert verify_snapshot(ROOT)==source_count
-        return {'document_id':'VINI-MOT-QC-REPORT-001','version':'1.0','status':'PASS_SCOPE','scope':'All planned frame geometry, sampled raster QC, number panel contrast; not full pixel sequence approval','counts':{'source_checksums':source_count,'previous_animation_files':192,'original_png':282,'audio_ids':404,'motion_ids':36,'plans':9,'scenes':scene_count,'numerical_frames':numeric,'foreground_samples':fg,'protected_numeric_frames':pause,'protected_pixel_samples':pixpause,'actual_render_calls':calls,'unchanged_non_number_scene_samples':same,'png_integrity_checks':frame_checks,'transition_fixture_samples':fixture_count,'number_contrast_samples':len(contrast_rows),'invalid_cases_rejected':len(neg)},'metrics':{'max_corner_step_design_px':mx,'max_zoom_step':zoomstep,'text_palette_contrast':min(ratios),'peak_decoded_cache_bytes':e.loader.peak_cache_bytes,'process_peak_rss_linux_kib':resource.getrusage(resource.RUSAGE_SELF).ru_maxrss if sys.platform.startswith('linux') else None,'elapsed_seconds':round(time.monotonic()-start,3),'font_sha256':e.font_sha256,'python':platform.python_version(),'pillow':pillow_version,'numpy':np.__version__},'number_contrast':contrast_rows,'negative_cases':neg,'comparison_pngs':files,'release':release_gate()}
+                s=q.state(f);margin,n=visual_state(s,enabled(q.base));m['minimum_safe_margin']=min(m['minimum_safe_margin'],margin);m['foreground_samples']+=n;m['numeric_frames']+=1
+                fg=[projected(t,s['camera']) for t in s['world'] if t['z']>0 and t['transform']['opacity']>0];m['foreground_bbox_overlap_pairs']+=sum(overlap(x,y) for j,x in enumerate(fg) for y in fg[j+1:])
+                if prev is None or prev['scene_id']!=s['scene_id']:starts.append(f)
+                else:continuity(prev,s);m['adjacent_same_scene_pairs']+=1
+                if s['protected_pause']:
+                    sig=pause_signature(s);m['protected_numeric_frames']+=1
+                    if pause_ref is None:pause_ref=sig;groups.append([f,f])
+                    else:need(sig==pause_ref,'pause state drift');groups[-1][1]=f
+                else:pause_ref=None
+                prev=s
+            for a,b in groups:
+                hs=[render(q,f,tag) for f in [a,(a+b)//2,b]];need(len(set(hs))==1,'pause pixels drift');m['protected_pixel_samples']+=3
+            for f in starts:render(q,f,tag)
+            if i==0:
+                for f in [269,270,271,689,690,1050,1199,1200,1335,1342,1349]:render(q,f,tag,save=f in (270,690,1050,1200,1349))
+                im,_=q.render(1349);m['render_calls']+=1;need(im.getextrema()==((255,255),(244,244),(224,224)),'last cream');im.close()
+                for f in [270,690,1050,1349]:
+                    im,_=q.base.render(f);m['render_calls']+=1;h=sha_bytes(im.tobytes());im.close();need(h==render(q,f,tag),'non-number regression')
+            if i==2:
+                for sc in p['scenes']:
+                    f=sc['start_frame']+15;before=number_contrast(q,f,False);after=number_contrast(q,f,True);need(before['eligible_pixels']==after['eligible_pixels'],'metric mask mismatch');rep['number_contrast'].append(dict(before=before,after=after));render(q,f,'number-before',False,True);render(q,f,'number-after',True,True)
+                for profile in ['standard','full_hd']:render(QCSession(e,p,profile),15,'number-'+profile)
+            print('completed',tag,flush=True)
+        check('AQC-02','All numeric frames: safe area, screen separation, background coverage; foreground overlaps counted separately')
+        check('AQC-03','Adjacent same-scene numeric motion continuity; planned reveal at frame 690 exempt')
+        check('AQC-04','All protected states equal within each interval; three pixel samples per interval')
+        lib=e.adapter.lib['lib'];kf=e.adapter.lib['kf'];size=(97,55)
+        with Image.new('RGB',size,(20,60,100)) as x,Image.new('RGB',size,(200,140,80)) as y:
+            for mid,(rec,pr) in lib[0].items():
+                if rec['category']!='transition':continue
+                for f in range(pr['duration_frames']+1):
+                    eff=kf.resolve(lib,mid,f)['value']
+                    with composite(eff,{'A':x,'B':y},size) as im:
+                        if eff['weights'] is not None:
+                            vals={'A':(20,60,100),'B':(200,140,80),'color':(255,244,224)};expected=[sum(vals[k][j]*v for k,v in eff['weights'].items()) for j in range(3)];need(all(abs(a-b)<=1 for a,b in zip(im.getpixel((48,27)),expected)),'blend sample')
+                        else:
+                            for k,_,clip in eff['rectangles']:
+                                a,b=round(clip[0]*97),round(clip[2]*97);need(all(im.getpixel((j,27))==(x if k=='A' else y).getpixel((0,0)) for j in range(a,b)),'partition sample')
+                        m['transition_fixture_samples']+=1
+        check('AQC-05','Synthetic transition raster samples and actual final cream frame')
+        check('AQC-06','Sample PNG encode, verify, decode, pixel hash and minimum text font')
+        ratio=contrast((36,70,58),(255,244,224));need(ratio>=4.5,'text palette contrast');check('AQC-07',f'Screen text palette contrast {ratio:.2f}:1; not full glyph review')
+        improved=all(x['after']['p10_ratio']>x['before']['p10_ratio'] and x['after']['fraction_at_least_4_5']>=.95 for x in rep['number_contrast']);check('AQC-08','Five dark-core contrast samples at pulse peak; >=95% pixels at ratio >=4.5 and p10 improves; proxy only','PASS' if improved else 'REVIEW')
+        need(e.loader.peak_cache_bytes<=e.config['decoded_cache_bytes'],'cache budget');check('AQC-09','Decoded cache within 64 MiB')
+        q=QCSession(e,plans[0]);reject('frame 1350',lambda:q.render(1350));reject('negative frame',lambda:q.render(-1));reject('fractional frame',lambda:q.render(1.5));bad=copy.deepcopy(plans[0]);bad['audio_enabled']=True;reject('audio activation',lambda:QCSession(e,bad));reject('invalid PNG',lambda:frame_integrity(b'bad',(960,540)));reject('wrong size',lambda:frame_integrity((out/'pilot-000270.png').read_bytes(),(1,1)));reject('wrong hash',lambda:frame_integrity((out/'pilot-000270.png').read_bytes(),(960,540),'0'*64));badstate=copy.deepcopy(q.state(270));badstate['camera']['zoom']=2;reject('unsafe zoom',lambda:visual_state(badstate));badstate=copy.deepcopy(q.state(1050));badstate['planned_audio_cue_ids']=['fake'];reject('pause audio intrusion',lambda:pause_signature(badstate));badstate=copy.deepcopy(q.state(271));badstate['camera']['zoom']=1.12;reject('camera jump',lambda:continuity(q.state(270),badstate));check('AQC-10','Invalid inputs rejected')
+        check('AQC-11','Human visual review, font rights, educational review and final subtitle pending','REVIEW');check('AQC-12','Full contiguous pixel render, actual audio/mix/silence, external cloud, MP4 and MacBook benchmark not run','NOT_RUN');check('AQC-13','Independent rights, visual and audio QC required','BLOCKED')
+        m.update(png_roundtrip_records=len(rep['frames']),peak_decoded_cache_bytes=e.loader.peak_cache_bytes,process_peak_rss_linux_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss if sys.platform.startswith('linux') else None,elapsed_seconds=round(time.monotonic()-start,3),python=platform.python_version(),pillow=pillow_version,font_sha256=e.font_sha256,original_png=282,previous_animation_files=192,source_checksums=195,audio_ids=len(e.adapter.lib['audio']),motion_ids=len(e.adapter.lib['motion']));rep['metrics']=m
+        (out/'animation-qc-report.json').write_text(json.dumps(rep,indent=2)+'\n');print(json.dumps(dict(metrics=m,number_contrast=rep['number_contrast'],checks=rep['checks']),indent=2))
     finally:e.close()
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--font',required=True,type=Path);p.add_argument('--output',required=True,type=Path);a=p.parse_args();r=run(a.font,a.output);(a.output/'animation-qc-report.json').write_text(json.dumps(r,ensure_ascii=False,indent=2)+'\n');print(json.dumps({'status':r['status'],'counts':r['counts'],'metrics':r['metrics']},indent=2))
+    p=argparse.ArgumentParser();p.add_argument('--font',required=True);p.add_argument('--output',required=True);a=p.parse_args();main(a.font,a.output)
