@@ -1,0 +1,24 @@
+{
+  "project": "TEST-006",
+  "step": 10,
+  "components": [
+    "scene layer manager",
+    "asset loader",
+    "frame-state engine",
+    "audio/lip input verification",
+    "draft subtitle overlay",
+    "canvas preview",
+    "composition manifest and QC"
+  ],
+  "scene_ids": [
+    "SCENE-001",
+    "SCENE-002",
+    "SCENE-003",
+    "SCENE-004",
+    "SCENE-005",
+    "SCENE-006"
+  ],
+  "release_authorized": false,
+  "actual_audio": "PENDING",
+  "actual_mouth_rig": "PENDING"
+}

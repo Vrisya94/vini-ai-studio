@@ -1,0 +1,115 @@
+{
+  "step": 10,
+  "version": "1.0",
+  "file_count": 21,
+  "folder_file_count": 19,
+  "previous_video_files_reported": 157,
+  "expected_video_files": 178,
+  "expected_direct_items": 40,
+  "animation_files_reported": 237,
+  "original_files_overwritten": 0,
+  "self_hash_excluded": true,
+  "tests_passed": 38,
+  "files": [
+    {
+      "path": "13-video-production/09-video-composition/README.md",
+      "bytes": 803,
+      "sha256": "e41331c97f6c3805efa54c43f4d1ded0e59cdaacc3ad2ac019266cd5f41736cf"
+    },
+    {
+      "path": "13-video-production/09-video-composition/TEST-006-composition-manifest.json",
+      "bytes": 18383,
+      "sha256": "51eec530d4fd47e2495038510ff4db8b44f1afb84a6d42cd98f777b1f555c6c5"
+    },
+    {
+      "path": "13-video-production/09-video-composition/animation-timeline-integration.md",
+      "bytes": 645,
+      "sha256": "d12307560f7cf3a66ba4e71dc1cd3fe545469e98e1ce2c02ef3a0386838347f7"
+    },
+    {
+      "path": "13-video-production/09-video-composition/audio-lip-integration.md",
+      "bytes": 781,
+      "sha256": "bd136c6ad7b19becca1961b77a0ed434050393a2511614da94eff8d2719abbe6"
+    },
+    {
+      "path": "13-video-production/09-video-composition/composition-engine-tests.js",
+      "bytes": 4221,
+      "sha256": "eb7cf2d8470dddbf5ac9eb6f763bf8cc0e5c6e525c69668ffde520004886f48c"
+    },
+    {
+      "path": "13-video-production/09-video-composition/composition-engine.js",
+      "bytes": 19611,
+      "sha256": "e30f6fc8813e2784da40f1fe37c1a7a7864647e6106f4bbc0deeb7326c06ecfc"
+    },
+    {
+      "path": "13-video-production/09-video-composition/composition-output-schema.json",
+      "bytes": 1194,
+      "sha256": "8c962a9bad262f78bfdf5605e9db978f2fc4cc557b98d9eced1b6d45cb0b74b1"
+    },
+    {
+      "path": "13-video-production/09-video-composition/composition-preview-workbench.html",
+      "bytes": 67293,
+      "sha256": "e4dd4da3a5e5dfd184284a13e90a314a93b399aa7be3e52beef7f721f440ba2f"
+    },
+    {
+      "path": "13-video-production/09-video-composition/composition-qc-report.json",
+      "bytes": 3751,
+      "sha256": "602657c5fee0b457bd310919599de4f80a68163b0bd8401c23923e47ff4d968b"
+    },
+    {
+      "path": "13-video-production/09-video-composition/composition-runtime-configuration.json",
+      "bytes": 476,
+      "sha256": "a761380de989921036f00460a1b0b02cbdb5c35aa912cc73bc164be13bf93ad2"
+    },
+    {
+      "path": "13-video-production/09-video-composition/fixture-specification.json",
+      "bytes": 357,
+      "sha256": "97411bbea7770a3006d6de203e2c089339173c7be222381af299ca1b6946425d"
+    },
+    {
+      "path": "13-video-production/09-video-composition/scene-layer-manager.md",
+      "bytes": 624,
+      "sha256": "bc8337bb9d30f1338fe5167e25405ccc6d11f52a397ef6446329713bc18a0602"
+    },
+    {
+      "path": "13-video-production/09-video-composition/source-snapshot.json",
+      "bytes": 2153,
+      "sha256": "ec0734cbd84722fc17aa23c01454bcd5211f84bf533a303464f38447dbdf93d1"
+    },
+    {
+      "path": "13-video-production/09-video-composition/subtitle-overlay-guide.md",
+      "bytes": 436,
+      "sha256": "bd99aaba5ef3f5d9b33ca6f2f9336448f0a0310c72514bed8a01d5228b58195f"
+    },
+    {
+      "path": "13-video-production/09-video-composition/test-plan.md",
+      "bytes": 652,
+      "sha256": "59dde2ecbcf9c7975dccb2418bc46fb9113ceeaab863098c39900e6b4cbc2ea2"
+    },
+    {
+      "path": "13-video-production/09-video-composition/upstream-engines.js",
+      "bytes": 34780,
+      "sha256": "f0f9e2ba4649e5a8e098b59010dafea9e51bae0b79c3ab454e1f2f0a0934ecdd"
+    },
+    {
+      "path": "13-video-production/09-video-composition/video-composition-register.json",
+      "bytes": 476,
+      "sha256": "f8670846efb8f642844c0929a1cdfd44f12b7aabe9df72887154c624d92b5307"
+    },
+    {
+      "path": "13-video-production/09-video-composition/visual-asset-inventory.json",
+      "bytes": 4161,
+      "sha256": "3ec071eb3710ee874eaaaff5c722bf88a78b297f342d3bc772c6f8fa9395b233"
+    },
+    {
+      "path": "13-video-production/09-video-composition/visual-asset-loader-guide.md",
+      "bytes": 541,
+      "sha256": "682184235aaf1df48d36d3dbb2cf23a6069a900996070a74b5509ca82d6280d9"
+    },
+    {
+      "path": "13-video-production/STEP-10-installation-guide.md",
+      "bytes": 1260,
+      "sha256": "4cbdaef4f7c87ed158e269e908171a01c1627977da87166e0743937c7e277b40"
+    }
+  ]
+}

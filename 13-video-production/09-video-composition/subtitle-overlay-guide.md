@@ -1,0 +1,2 @@
+# Subtitle overlay
+Six draft cues based on exact STEP 6 clips and scripts. Display only within [start_sample,end_sample). Fixture clip length 1s is deliberately unsuitable for reading; subtitles are timing diagnostics, not accessibility-final. No text during response pause; scene question stays visible, answer only scene 6. Fit text inside bottom safe region, review readability. A future actual aligned caption workflow is required.

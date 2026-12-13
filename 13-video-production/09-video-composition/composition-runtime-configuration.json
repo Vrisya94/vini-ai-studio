@@ -1,0 +1,24 @@
+{
+  "project": "TEST-006",
+  "step": 10,
+  "version": "1.0",
+  "canvas": {
+    "width": 1920,
+    "height": 1080
+  },
+  "fps": 30,
+  "duration_seconds": 45,
+  "frame_count": 1350,
+  "sample_rate": 48000,
+  "bit_depth": 24,
+  "channels": 1,
+  "pause": [
+    35,
+    40
+  ],
+  "character_id": "CHAR-001",
+  "mouth_render": "STATIC_FALLBACK",
+  "release_authorized": false,
+  "subtitle_status": "DRAFT_CLIP_TIMING",
+  "motion_profile": "LOCAL_PREVIEW_V1_NOT_ANIMATION_RUNTIME"
+}

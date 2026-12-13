@@ -1,0 +1,173 @@
+{
+  "project": "TEST-006",
+  "step": 10,
+  "version": "1.0",
+  "scope": "Node and headless Chromium with HTML set_content; six-file fixture integration uses previous STEP 6/8/9 fixture outputs and STEP 9 QC reconstructed identically from original engine",
+  "node_tests": [
+    {
+      "name": "Six scenes, 12 assets",
+      "status": "PASS"
+    },
+    {
+      "name": "45s 1350 frames 30fps",
+      "status": "PASS"
+    },
+    {
+      "name": "Frame boundaries contiguous",
+      "status": "PASS"
+    },
+    {
+      "name": "Frame to pose mapping",
+      "status": "PASS"
+    },
+    {
+      "name": "Layer z order and tie order",
+      "status": "PASS"
+    },
+    {
+      "name": "180 active frames",
+      "status": "PASS"
+    },
+    {
+      "name": "150 neutral pause frames and no subtitle",
+      "status": "PASS"
+    },
+    {
+      "name": "Answer appears only in scene 6 after pause",
+      "status": "PASS"
+    },
+    {
+      "name": "Subtitle bounds exact",
+      "status": "PASS"
+    },
+    {
+      "name": "Preview object fade",
+      "status": "PASS"
+    },
+    {
+      "name": "Scene 4 second object delayed",
+      "status": "PASS"
+    },
+    {
+      "name": "Final fade to cream",
+      "status": "PASS"
+    },
+    {
+      "name": "Out-of-range rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Fixture missing PNG stays placeholder",
+      "status": "PASS"
+    },
+    {
+      "name": "Asset status partial and all distinct",
+      "status": "PASS"
+    },
+    {
+      "name": "PNG hash mismatch rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Corrupt PNG rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Tampered lip frame rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Tampered QC rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Tampered audio hash rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual without attestation rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Release always blocked",
+      "status": "PASS"
+    }
+  ],
+  "browser_tests": [
+    {
+      "name": "HTML loads, default gate blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "Fixture composition complete",
+      "status": "PASS"
+    },
+    {
+      "name": "Six scenes and twelve placeholders",
+      "status": "PASS"
+    },
+    {
+      "name": "Audio preview duration",
+      "status": "PASS"
+    },
+    {
+      "name": "Subtitle and active mouth indicator",
+      "status": "PASS"
+    },
+    {
+      "name": "Pause at 37s, REST and subtitle off",
+      "status": "PASS"
+    },
+    {
+      "name": "Scene 6 preview",
+      "status": "PASS"
+    },
+    {
+      "name": "Manifest JSON export",
+      "status": "PASS"
+    },
+    {
+      "name": "QC JSON export",
+      "status": "PASS"
+    },
+    {
+      "name": "PNG frame export 1920x1080",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong PNG rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Reset disables export and clears input",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing input rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Six-file STEP 6/8/9 integration",
+      "status": "PASS"
+    },
+    {
+      "name": "No JS exceptions",
+      "status": "PASS"
+    },
+    {
+      "name": "Audio playback advances preview clock",
+      "status": "PASS"
+    }
+  ],
+  "total_tests": 38,
+  "passed": 38,
+  "failed": 0,
+  "not_tested": [
+    "MacBook file:// (blocked by administrator in test environment)",
+    "positive original PNG hash + decode (original bytes unavailable)",
+    "actual licensed audio and reviewed alignment",
+    "full 237-file Animation System native runtime",
+    "actual mouth rig and video encoding"
+  ],
+  "release_authorized": false
+}

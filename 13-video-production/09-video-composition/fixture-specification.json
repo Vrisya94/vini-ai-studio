@@ -1,0 +1,13 @@
+{
+  "mode": "FIXTURE_ONLY",
+  "audio": "Exact upstream STEP 6/7/8/9 engine; six tone clips, not speech",
+  "visual": "Labeled geometry only unless 12 matching original PNGs imported",
+  "expected": {
+    "frames": 1350,
+    "active_frames": 180,
+    "pause_rest_frames": 150,
+    "scene_count": 6,
+    "asset_count": 12
+  },
+  "release_authorized": false
+}

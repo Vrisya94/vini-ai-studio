@@ -1,0 +1,2 @@
+# Visual asset loader
+12 PNG from visual-asset-inventory.json. Select individual files or a folder in Chrome. Match basename and SHA-256, check PNG signature and decode via createImageBitmap; unknown filenames ignored in folder mode; mismatched bytes rejected and never displayed. No auto-download. Existing original paths read-only. Missing assets stay placeholders. Use raw download from GitHub; screenshots/resaved PNG fail. Verification means byte match, not publication permission. 12/12 verifies preview inventory, not rig or license.
