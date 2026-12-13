@@ -1,0 +1,59 @@
+{
+  "archives": [
+    {
+      "archive": "vini-tahap27-step05-v1.0.zip",
+      "sha256": "4f8bfbfaf93a930a62f91a47512512f22aec99044e36cda22568856c1af19a6b",
+      "scope": "archive present; indirect dependency from STEP10 bundle, not independently re-run"
+    },
+    {
+      "archive": "vini-tahap27-step06-v1.0.zip",
+      "sha256": "e0512620cb78bda8afbb95c11e4a7fe59b2ad91a3b2ba444b1acac7b80cc3f4b",
+      "scope": "archive present; indirect dependency from STEP10 bundle, not independently re-run"
+    },
+    {
+      "archive": "vini-tahap27-step07-v1.0.zip",
+      "sha256": "99cc7a6940411d873955a647a6c3e5fec06379e9a9a540589b73d2d42d526a2d",
+      "scope": "archive present; indirect dependency from STEP10 bundle, not independently re-run"
+    },
+    {
+      "archive": "vini-tahap27-step08-v1.0.zip",
+      "sha256": "791a75aca7c7d16f85ee8140183ba729c33a2b3b96c551fbc2ded8b2a170f8ef",
+      "scope": "archive present; indirect dependency from STEP10 bundle, not independently re-run"
+    },
+    {
+      "archive": "vini-tahap27-step09-v1.0.zip",
+      "sha256": "b35ff25b294272c54158c7be0c9f61f6a99b89c3f33f37021fd5659285d940f4",
+      "scope": "archive present; indirect dependency from STEP10 bundle, not independently re-run"
+    },
+    {
+      "archive": "vini-tahap27-step10-v1.0.zip",
+      "sha256": "9473830d062a199e1c53bb1e0f2e0c7f0c29b8dd9c9a29fb90f14dea95d95733",
+      "scope": "STEP10 engine reviewed and reused"
+    }
+  ],
+  "direct_sources": [
+    {
+      "path": "13-video-production/09-video-composition/composition-engine.js",
+      "sha256": "e30f6fc8813e2784da40f1fe37c1a7a7864647e6106f4bbc0deeb7326c06ecfc"
+    },
+    {
+      "path": "13-video-production/09-video-composition/upstream-engines.js",
+      "sha256": "f0f9e2ba4649e5a8e098b59010dafea9e51bae0b79c3ab454e1f2f0a0934ecdd"
+    },
+    {
+      "path": "13-video-production/09-video-composition/TEST-006-composition-manifest.json",
+      "sha256": "51eec530d4fd47e2495038510ff4db8b44f1afb84a6d42cd98f777b1f555c6c5"
+    },
+    {
+      "path": "13-video-production/09-video-composition/composition-preview-workbench.html",
+      "sha256": "e4dd4da3a5e5dfd184284a13e90a314a93b399aa7be3e52beef7f721f440ba2f"
+    },
+    {
+      "path": "13-video-production/09-video-composition/composition-qc-report.json",
+      "sha256": "602657c5fee0b457bd310919599de4f80a68163b0bd8401c23923e47ff4d968b"
+    }
+  ],
+  "bundle_sha256": "338f583b64485730990851cb5b947162700c35f87e9fe89f551053156a5fa34a",
+  "animation_runtime": "NOT_EXECUTED; previous STEP10 local preview only",
+  "original_assets": "not bundled; reference hashes from STEP10"
+}

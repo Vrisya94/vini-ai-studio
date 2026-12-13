@@ -1,0 +1,204 @@
+{
+  "project": "TEST-006",
+  "step": 11,
+  "version": "1.0",
+  "scope": "Development runtime; no live GitHub or MacBook/cloud deployment",
+  "node_tests": [
+    {
+      "name": "Fixture source validation",
+      "status": "PASS"
+    },
+    {
+      "name": "1350 sequence entries and contiguous sample ranges",
+      "status": "PASS"
+    },
+    {
+      "name": "Clock edges",
+      "status": "PASS"
+    },
+    {
+      "name": "WAV length/header/pause",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid RIFF rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Pause nonzero rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Master hash mismatch rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Altered layer rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "QC mismatch rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual without authorization rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Lip pause change rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Container header detection",
+      "status": "PASS"
+    }
+  ],
+  "browser_tests": [
+    {
+      "name": "Capability probe",
+      "status": "PASS"
+    },
+    {
+      "name": "Prepare fixture",
+      "status": "PASS"
+    },
+    {
+      "name": "Real-time WebM render",
+      "status": "PASS"
+    },
+    {
+      "name": "Browser video metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "Video download and SHA-256 match",
+      "status": "PASS"
+    },
+    {
+      "name": "QC JSON download",
+      "status": "PASS"
+    },
+    {
+      "name": "Frame sequence JSON download",
+      "status": "PASS"
+    },
+    {
+      "name": "Frame PNG download",
+      "status": "PASS"
+    },
+    {
+      "name": "Reset and empty import rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "No browser page errors",
+      "status": "PASS"
+    }
+  ],
+  "browser_render": {
+    "project": "TEST-006",
+    "step": 11,
+    "version": "1.0",
+    "format": "webm",
+    "mime": "video/webm;codecs=vp9,opus",
+    "sha256": "d3fdb4ce4ca17b75773409740cdfa731ccfa1edcd5e6ab82a1cf674abe6662ba",
+    "bytes": 3965457,
+    "submitted_distinct_frames": 1347,
+    "planned_frames": 1350,
+    "clock_elapsed_seconds": 45.00266666666666,
+    "wall_seconds": 45.34890000000037,
+    "visual_status": "PLACEHOLDER_ONLY",
+    "verified_assets": [],
+    "subtitles": true,
+    "source_manifest_sha256": "33b7c80c7fdb9b08122684a2a60ea4af4e2a5074644c6c00860160deef8c0154",
+    "source_qc_sha256": "4f654a19067144ab298f629883ff5cfb095862883c7d0fd4e3fdde693ce02455",
+    "master_sha256": "f31a83f1ad2f663f344cd757b14e2c946af07267364924d6bd0f02d7a1a9b3d1",
+    "mode": "FIXTURE_ONLY",
+    "release_authorized": false,
+    "metadata": {
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 45.045,
+      "browser_metadata_pass": true,
+      "encoded_frames": null,
+      "audio_track_verified": null,
+      "note": "Browser metadata is not frame count, codec stream or A/V sync verification; use cloud probe."
+    },
+    "operator_playback_review": "PENDING",
+    "encoded_frame_count": "UNVERIFIED",
+    "audio_stream_verification": "UNVERIFIED",
+    "av_sync": "PENDING",
+    "status": "DRAFT_BROWSER_METADATA_PASS"
+  },
+  "independent_probe": {
+    "capability": {
+      "ffmpeg": true,
+      "ffprobe": true,
+      "cloud_connected": false,
+      "h264_libx264": true,
+      "aac": true,
+      "webm_vp9": true
+    },
+    "release_authorized": false,
+    "input": {
+      "filename": "TEST-006-FIXTURE-render-draft.webm",
+      "sha256": "d3fdb4ce4ca17b75773409740cdfa731ccfa1edcd5e6ab82a1cf674abe6662ba",
+      "bytes": 3965457,
+      "format": "matroska,webm",
+      "duration_seconds": 45.105000000000004,
+      "duration_method": "last packet end estimate",
+      "video_codec": "vp9",
+      "audio_codec": "opus",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "0/0",
+      "encoded_frames": 1193,
+      "audio_sample_rate": "48000",
+      "audio_channels": 2,
+      "decode_pass": true,
+      "pause_center_peak_dbfs": -91.0,
+      "pause_center_pass": true,
+      "duration_pass": true,
+      "resolution_pass": true,
+      "exact_1350_frames": false,
+      "av_sync": "PENDING_OPERATOR_REVIEW",
+      "release_authorized": false
+    },
+    "derivative": {
+      "filename": "TEST-006-FIXTURE-render-derivative.mp4",
+      "sha256": "8b4e731ad6a2c696b4a7210448a3b4b5135047284a88bfcade9054be00cac09f",
+      "bytes": 1676633,
+      "format": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration_seconds": 45.104333,
+      "duration_method": "format metadata",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "width": 1920,
+      "height": 1080,
+      "avg_frame_rate": "17895/677",
+      "encoded_frames": 1193,
+      "audio_sample_rate": "48000",
+      "audio_channels": 2,
+      "decode_pass": true,
+      "pause_center_peak_dbfs": -91.0,
+      "pause_center_pass": true,
+      "duration_pass": true,
+      "resolution_pass": true,
+      "exact_1350_frames": false,
+      "av_sync": "PENDING_OPERATOR_REVIEW",
+      "release_authorized": false,
+      "parent_sha256": "d3fdb4ce4ca17b75773409740cdfa731ccfa1edcd5e6ab82a1cf674abe6662ba"
+    }
+  },
+  "browser_test_method": "Chromium / set_content; test-only Python SHA-256 bridge due to navigation restriction. Node tests use native Web Crypto. MacBook file:// untested.",
+  "remaining": [
+    "Three-file UI import and cancellation not independently exercised in browser in this run; Node validation tested",
+    "Original PNG and actual narration unavailable",
+    "Exact encoded frame count failed (1193 vs 1350); review performance and use deterministic renderer for production",
+    "A/V sync and human playback QC pending",
+    "Native Animation System not executed",
+    "Browser MP4 recording not tested; MP4 is verified FFmpeg derivative only",
+    "Cloud connection not configured"
+  ],
+  "release_authorized": false
+}

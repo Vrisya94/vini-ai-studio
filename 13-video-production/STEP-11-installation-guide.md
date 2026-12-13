@@ -1,0 +1,7 @@
+# STEP 11 installation
+1. Download ZIP and double-click in Finder. Open extracted `13-video-production`.
+2. In GitHub open vini-ai-studio / 13-video-production. Add file → Upload files. Drag only `10-video-rendering` and the two STEP11 root documents. Never drag parent folder. Commit `Add STEP 11 video rendering and export engine v1.0`.
+3. Open extracted `10-video-rendering/rendering-workbench.html` in Chrome. Keep both JS files alongside it. Press Periksa kemampuan browser; choose supported WebM. Press Siapkan fixture rendering. READY TO RENDER indicates input validated.
+4. For real integration use import 3 files: STEP10 composition manifest/QC and STEP8 mixed master WAV; keep actual checkbox unchecked for fixture. If correct, READY TO RENDER. Optional PNG verification: select extracted repository folder or 12 individual PNG. Without original assets placeholder is expected.
+5. Click Mulai render video 45 detik, keep tab foreground and Mac awake. Playback after completion; check 6 scenes, audible synthetic audio, pause at 35–40, answer at 40, video metadata. If failed, retry with supported VP8 WebM; never rename extension. Export video, QC, planned sequence and sample PNG. Keep downloads private. Reset and try empty import; must be blocked. Cancel must not export partial output. No need to upload exports to GitHub.
+6. Cloud probe optional in authorized pre-provisioned runtime; no connection configured. See browser-cloud-capability-guide.md. All outputs RELEASE BLOCKED. Do not treat planned 1350 frames as measured encoded count.

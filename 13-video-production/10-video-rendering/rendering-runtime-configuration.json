@@ -1,0 +1,26 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps_target": 30,
+  "planned_frames": 1350,
+  "duration_target_seconds": 45,
+  "browser_duration_tolerance_seconds": 1,
+  "audio_input": {
+    "sample_rate": 48000,
+    "bit_depth": 24,
+    "channels": 1,
+    "duration_seconds": 45
+  },
+  "video_bitrate_request": 4000000,
+  "audio_bitrate_request": 128000,
+  "audio_clock": "AudioContext.currentTime",
+  "capture_mode": "real-time; frame count not guaranteed",
+  "interactive_pause_seconds": [
+    35,
+    40
+  ],
+  "subtitle": "DRAFT optional",
+  "release_authorized": false,
+  "visual": "STATIC_FALLBACK / PLACEHOLDER",
+  "cloud": "NOT_CONNECTED"
+}

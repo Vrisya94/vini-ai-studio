@@ -1,0 +1,66 @@
+{
+  "type": "object",
+  "required": [
+    "project",
+    "step",
+    "version",
+    "format",
+    "mime",
+    "sha256",
+    "bytes",
+    "planned_frames",
+    "submitted_distinct_frames",
+    "mode",
+    "metadata",
+    "release_authorized"
+  ],
+  "properties": {
+    "project": {
+      "const": "TEST-006"
+    },
+    "step": {
+      "const": 11
+    },
+    "format": {
+      "enum": [
+        "webm",
+        "mp4"
+      ]
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "planned_frames": {
+      "const": 1350
+    },
+    "submitted_distinct_frames": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1350
+    },
+    "release_authorized": {
+      "const": false
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "width",
+        "height",
+        "duration_seconds",
+        "browser_metadata_pass"
+      ],
+      "properties": {
+        "duration_seconds": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "browser_metadata_pass": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

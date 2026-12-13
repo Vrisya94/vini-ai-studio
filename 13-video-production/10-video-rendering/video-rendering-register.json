@@ -1,0 +1,23 @@
+{
+  "project": "TEST-006",
+  "step": 11,
+  "version": "1.0",
+  "engine": "Browser MediaRecorder / optional cloud probe",
+  "status": "DRAFT_ONLY",
+  "mode": [
+    "FIXTURE_ONLY",
+    "PRIVATE_OPERATOR_REVIEW"
+  ],
+  "release_authorized": false,
+  "input": [
+    "STEP10 composition manifest",
+    "STEP10 composition QC",
+    "STEP8 master WAV"
+  ],
+  "outputs": [
+    "draft video WebM or MP4 if supported",
+    "rendering QC JSON",
+    "planned frame sequence JSON",
+    "sample PNG frame 1110"
+  ]
+}

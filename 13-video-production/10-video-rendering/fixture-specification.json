@@ -1,0 +1,10 @@
+{
+  "project": "TEST-006",
+  "source": "Comp10.fixture() using bundled originals from STEP10",
+  "visual": "PLACEHOLDER_ONLY unless original PNG reverified",
+  "audio": "synthetic tones, music, noise; not actual narration",
+  "duration_seconds": 45,
+  "planned_frames": 1350,
+  "frame_1110": "37 seconds, SCENE-005, neutral, pause",
+  "release_authorized": false
+}

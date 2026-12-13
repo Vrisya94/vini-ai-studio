@@ -1,0 +1,117 @@
+{
+  "project": "TEST-006",
+  "step": 11,
+  "version": "1.0",
+  "package_status": "PASS_ADD_ONLY",
+  "scope": "package structure and hash manifest; not final video QC",
+  "new_files": 21,
+  "folder_files": 19,
+  "target_total_video_production_files": 199,
+  "target_direct_items": 43,
+  "previous_files_overwritten": 0,
+  "node_tests_passed": 12,
+  "browser_checks_passed": 10,
+  "render_status": "DRAFT_VALID_DECODABLE_FRAME_COUNT_REVIEW",
+  "manifest": [
+    {
+      "path": "13-video-production/10-video-rendering/README.md",
+      "bytes": 738,
+      "sha256": "3e9d8607df504b895d4b3435e9b5c183f61daf3a5a39222312deabfb365dcfc3"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/TEST-006-rendering-package.json",
+      "bytes": 18383,
+      "sha256": "51eec530d4fd47e2495038510ff4db8b44f1afb84a6d42cd98f777b1f555c6c5"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/audio-video-muxing-guide.md",
+      "bytes": 678,
+      "sha256": "b1e1970d6102dc9284161c47e7054fad72bef89044d0e0babb9f2b9370e67c16"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/browser-cloud-capability-guide.md",
+      "bytes": 961,
+      "sha256": "921f37f6ef425d9a42232b63c8dcb0e2f62a62aec372962b42a4351604e95156"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/cloud-video-probe.py",
+      "bytes": 4197,
+      "sha256": "11bd45b008e5884ccacbece085f730edc4a8112e022d94d272cdd4fe887c8a20"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/fixture-specification.json",
+      "bytes": 365,
+      "sha256": "2020ccb091007d6c904a1f001fc9e86f0df114baf9c017accb07adfca220e199"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/frame-sequence-manager.md",
+      "bytes": 673,
+      "sha256": "fcdc3272a6a72e2f154288b7ee0f2e8677c28368379231d9706be8f2634a8211"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/render-engine-tests.js",
+      "bytes": 2318,
+      "sha256": "06fbdce9c5a14be8dec4d64b28db5530b9c8ee27965a969ac2f348be04787c00"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/render-engine.js",
+      "bytes": 9056,
+      "sha256": "59a5403173a5e2c0ed86a0fe2cbec1b949562549543f58067f8e55f2855460ce"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/rendering-input-manifest.json",
+      "bytes": 900,
+      "sha256": "d677a722ae7139cba008d6c97d932c68c674e8217c345ed311ee226cc7ae49fe"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/rendering-output-schema.json",
+      "bytes": 1122,
+      "sha256": "22cb31396de31f350e091cfa970fd540c8471d05e1ca09bbdd33527cd370216b"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/rendering-qc-report.json",
+      "bytes": 5957,
+      "sha256": "d17b09a656c9c5bccf80a706f0966d25887016ca4430604d2755d6679649a7cd"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/rendering-runtime-configuration.json",
+      "bytes": 641,
+      "sha256": "191faca6668f6b7ebb7221ca5ae6991efd7661f7e7e412b1f0215fdaa096f614"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/rendering-workbench.html",
+      "bytes": 9669,
+      "sha256": "57326b7da0ee7e5c79ea31480b83e866cbc23e4de98360b0673457c92838cf8f"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/source-snapshot.json",
+      "bytes": 2608,
+      "sha256": "8413486a1191ec3a7fff9e8233d742589fc16aac5ea372a16792de17c0098ede"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/test-plan.md",
+      "bytes": 689,
+      "sha256": "4ca54cf26e41810d1f9095b294bfca58e3f767a03a36e56378d5f1abf1980abd"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/upstream-engines.js",
+      "bytes": 54392,
+      "sha256": "338f583b64485730990851cb5b947162700c35f87e9fe89f551053156a5fa34a"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/video-encoding-guide.md",
+      "bytes": 646,
+      "sha256": "3f1cf57afe8d96332f457f5abb3fab11d2e3c8fb5e9bc37f02d4c2d60516502f"
+    },
+    {
+      "path": "13-video-production/10-video-rendering/video-rendering-register.json",
+      "bytes": 503,
+      "sha256": "00e4ffb15031c72f2dba56367b99db2537094202abfeba32215b79b5272f0e94"
+    },
+    {
+      "path": "13-video-production/STEP-11-installation-guide.md",
+      "bytes": 1558,
+      "sha256": "5defaa1c96813c968ec784c4790b21198f7aad460e1421c32a33115b84c86c7c"
+    }
+  ]
+}

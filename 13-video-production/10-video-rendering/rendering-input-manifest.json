@@ -1,0 +1,32 @@
+{
+  "project": "TEST-006",
+  "step": 11,
+  "inputs": [
+    {
+      "slot": "manifest",
+      "file": "TEST-006-FIXTURE-composition-manifest.json",
+      "source_step": 10
+    },
+    {
+      "slot": "qc",
+      "file": "TEST-006-FIXTURE-composition-qc.json",
+      "source_step": 10
+    },
+    {
+      "slot": "master",
+      "file": "TEST-006-FIXTURE-mixed-master.wav",
+      "source_step": 8
+    }
+  ],
+  "fixture_builtin": true,
+  "optional_original_assets": "12 reference PNG; reload and reverify hash at runtime",
+  "actual_operator_confirmation_required": true,
+  "checks": [
+    "canonical scene/layer config",
+    "QC equality",
+    "master WAV header and SHA-256",
+    "1350 frame structure",
+    "pause and subtitle windows"
+  ],
+  "limitation": "Does not rerun all STEP6/8/9 actual sources. Matching hashes are not signatures. Manifest and QC self-consistency only. No permission claim."
+}
