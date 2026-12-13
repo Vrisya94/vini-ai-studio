@@ -1,0 +1,246 @@
+{
+  "document_id": "VINI-MOT-OBJ-PILOT-001",
+  "version": "1.0",
+  "stage": "TAHAP 26 — STEP 6",
+  "release_gate": "BLOCKED",
+  "test_id": "TEST-006",
+  "status": "Plan Only",
+  "fps": 30,
+  "total_frames": 1350,
+  "protected_pause_frames": [
+    1050,
+    1200
+  ],
+  "source_sha256": {
+    "10-asset-index/master-asset-index.json": "3a474d1df47200cc0d5d7340b54ac57f2116a3eddb8a65d8162929e526744232",
+    "05-audio/audio-asset-index.json": "501162d7a177b4a882896ecfbb5c8748121104abce1f6183640d391993a879d7",
+    "12-animation-system/animation-standards.md": "fe79dd1995c951815a5c54e74f0d823664fe58c883002e0299693da16f5677ed",
+    "12-animation-system/01-motion-assets/motion-asset-register.json": "2adcf5103e0141a10b9f280a56cff30c7e616033b3cbc53f27918c2c487a1c40",
+    "12-animation-system/01-motion-assets/motion-eligibility.json": "8dd45d7875506b6a5a7b160012b976227180669ee77dfb3509ecf746ec92a67c",
+    "12-animation-system/01-motion-assets/anchor-pivot-mapping.json": "125b0dccd94e790c745da7750e8df98002cd170e85b1b10263c46fff9b1e243d",
+    "12-animation-system/01-motion-assets/alpha-bounds-index.json": "d9a772e04f15ce8fef735bdc421598a5182c1c8839d6d650477417807f31622e",
+    "12-animation-system/02-character-motion/sample-character-motion.py": "b7aebcc6d08ac657b11932328c54e1828d3846fb84b412b4139be2bf7c023945",
+    "12-animation-system/02-character-motion/TEST-006-character-motion-plan.json": "fe9a686acd16cd712b6f65a5aba0fcf5ca638f07ed6f93f404ea65c76a5e876c",
+    "12-animation-system/03-expression-system/TEST-006-character-state-plan.json": "4bc8478c1dded258ac86f8e250e6b0801e2071cd2a1a35ce17b29633996807db",
+    "05-audio/06-audio-production/templates/TEST-006-unified-production-plan.json": "5176d140754cfae5ba204ef1d98ee1f6990dd8b738fbe750bbba75065a340c24"
+  },
+  "storyboard_source": {
+    "archive": "vini-tahap24-test-006-v1.0.zip",
+    "member": "VINI-TEST-006/storyboard-plan.json",
+    "sha256": "7bfec00885c51967743fc5fe62067687bf6467c67dfe36e0204cc042c640840d"
+  },
+  "scenes": [
+    {
+      "scene_id": "SCENE-001",
+      "start_frame": 0,
+      "end_frame_exclusive": 150,
+      "narration_audio_id": "AUD-NAR-002-SC01-ID",
+      "narration_window_frames": [
+        12,
+        138
+      ],
+      "tracks": [
+        {
+          "track_id": "SCENE-001-OBJECT",
+          "source_slot_id": "object",
+          "asset_id": "PROP-EDUCATIONAL-BOOK",
+          "repository_path": "04-props/educational/prop-educational-book-v1.png",
+          "source_sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2",
+          "slot_xywh": [
+            0.46,
+            0.25,
+            0.46,
+            0.58
+          ],
+          "z": 20,
+          "fit": "contain",
+          "motion_clip": null
+        }
+      ],
+      "reveal_groups": []
+    },
+    {
+      "scene_id": "SCENE-002",
+      "start_frame": 150,
+      "end_frame_exclusive": 360,
+      "narration_audio_id": "AUD-NAR-002-SC02-ID",
+      "narration_window_frames": [
+        162,
+        345
+      ],
+      "tracks": [
+        {
+          "track_id": "SCENE-002-OBJECT",
+          "source_slot_id": "object",
+          "asset_id": "PROP-EDUCATIONAL-BOOK",
+          "repository_path": "04-props/educational/prop-educational-book-v1.png",
+          "source_sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2",
+          "slot_xywh": [
+            0.46,
+            0.25,
+            0.46,
+            0.58
+          ],
+          "z": 20,
+          "fit": "contain",
+          "motion_clip": {
+            "motion_id": "MOT-OBJ-PULSE-001",
+            "start_frame": 180,
+            "end_frame_exclusive": 210
+          }
+        }
+      ],
+      "reveal_groups": []
+    },
+    {
+      "scene_id": "SCENE-003",
+      "start_frame": 360,
+      "end_frame_exclusive": 660,
+      "narration_audio_id": "AUD-NAR-002-SC03-ID",
+      "narration_window_frames": [
+        375,
+        615
+      ],
+      "tracks": [
+        {
+          "track_id": "SCENE-003-OBJECT",
+          "source_slot_id": "object",
+          "asset_id": "PROP-EDUCATIONAL-BOOK",
+          "repository_path": "04-props/educational/prop-educational-book-v1.png",
+          "source_sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2",
+          "slot_xywh": [
+            0.46,
+            0.25,
+            0.46,
+            0.58
+          ],
+          "z": 20,
+          "fit": "contain",
+          "motion_clip": null
+        }
+      ],
+      "reveal_groups": []
+    },
+    {
+      "scene_id": "SCENE-004",
+      "start_frame": 660,
+      "end_frame_exclusive": 960,
+      "narration_audio_id": "AUD-NAR-002-SC04-ID",
+      "narration_window_frames": [
+        672,
+        915
+      ],
+      "tracks": [
+        {
+          "track_id": "SCENE-004-OBJECT",
+          "source_slot_id": "object",
+          "asset_id": "GFX-ALPHABET-A",
+          "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-a-v1.png",
+          "source_sha256": "a5e70df51172c76c8c7a96d131ff0132d74e6e26cd3a565fdee69715d65c84a3",
+          "slot_xywh": [
+            0.47,
+            0.28,
+            0.24,
+            0.45
+          ],
+          "z": 20,
+          "fit": "contain",
+          "motion_clip": null
+        },
+        {
+          "track_id": "SCENE-004-OBJECT-EXTRA",
+          "source_slot_id": "object-extra",
+          "asset_id": "GFX-FRUIT-APPLE",
+          "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-v1.png",
+          "source_sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4",
+          "slot_xywh": [
+            0.72,
+            0.28,
+            0.19,
+            0.45
+          ],
+          "z": 20,
+          "fit": "contain",
+          "motion_clip": null
+        }
+      ],
+      "reveal_groups": [
+        {
+          "group_id": "REVEAL-001",
+          "motion_id": "MOT-OBJ-REVEAL-001",
+          "start_frame": 660,
+          "end_frame_exclusive": 720,
+          "ordered_track_ids": [
+            "SCENE-004-OBJECT",
+            "SCENE-004-OBJECT-EXTRA"
+          ],
+          "step_frames": 30,
+          "timing_review": "Pending"
+        }
+      ]
+    },
+    {
+      "scene_id": "SCENE-005",
+      "start_frame": 960,
+      "end_frame_exclusive": 1200,
+      "narration_audio_id": "AUD-NAR-002-SC05-ID",
+      "narration_window_frames": [
+        969,
+        1050
+      ],
+      "tracks": [
+        {
+          "track_id": "SCENE-005-OBJECT",
+          "source_slot_id": "object",
+          "asset_id": "GFX-FRUIT-APPLE",
+          "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-v1.png",
+          "source_sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4",
+          "slot_xywh": [
+            0.46,
+            0.25,
+            0.46,
+            0.58
+          ],
+          "z": 20,
+          "fit": "contain",
+          "motion_clip": null
+        }
+      ],
+      "reveal_groups": []
+    },
+    {
+      "scene_id": "SCENE-006",
+      "start_frame": 1200,
+      "end_frame_exclusive": 1350,
+      "narration_audio_id": "AUD-NAR-002-SC06-ID",
+      "narration_window_frames": [
+        1206,
+        1335
+      ],
+      "tracks": [
+        {
+          "track_id": "SCENE-006-OBJECT",
+          "source_slot_id": "object",
+          "asset_id": "GFX-ALPHABET-A",
+          "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-a-v1.png",
+          "source_sha256": "a5e70df51172c76c8c7a96d131ff0132d74e6e26cd3a565fdee69715d65c84a3",
+          "slot_xywh": [
+            0.46,
+            0.25,
+            0.46,
+            0.58
+          ],
+          "z": 20,
+          "fit": "contain",
+          "motion_clip": null
+        }
+      ],
+      "reveal_groups": []
+    }
+  ],
+  "audio_enabled": false,
+  "optional_sfx_enabled": false,
+  "music_enabled": false,
+  "actual_outputs": [],
+  "note": "Original 7 object layer occurrences, 3 unique PNG, slots and narration windows retained. Pulse in SCENE-002 6–7s; SCENE-004 letter visible at 22s, apple at 23s, group ends at 24s and both hold. Proposal only: timing is not measured speech alignment. Original title already states A untuk apel; sequence is a visual teaching emphasis, not a hidden-answer exercise. SCENE-005 stays static, apple only; no answer disclosure during pause."
+}
