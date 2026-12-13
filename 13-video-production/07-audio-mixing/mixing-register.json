@@ -1,0 +1,24 @@
+{
+  "project": "TEST-006",
+  "step": 8,
+  "tracks": [
+    {
+      "id": "MIX-NAR",
+      "role": "Narration",
+      "upstream_step": 6
+    },
+    {
+      "id": "MIX-BGM",
+      "role": "BGM",
+      "upstream_step": 7
+    },
+    {
+      "id": "MIX-SFX",
+      "role": "SFX",
+      "upstream_step": 7
+    }
+  ],
+  "master_id": "MIX-MASTER-TEST006",
+  "actual_status": "PENDING",
+  "release_authorized": false
+}

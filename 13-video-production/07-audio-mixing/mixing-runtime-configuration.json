@@ -1,0 +1,21 @@
+{
+  "project": "TEST-006",
+  "duration_seconds": 45,
+  "sample_rate": 48000,
+  "bit_depth": 24,
+  "channels": 1,
+  "pause": [
+    35,
+    40
+  ],
+  "target_lufs": -16,
+  "peak_ceiling_dbfs": -2,
+  "estimated_peak_ceiling_dbtp": -2,
+  "max_master_gain_db": 12,
+  "duck_db": -12,
+  "attack_ms": 40,
+  "release_ms": 250,
+  "lookahead_ms": 40,
+  "activity_threshold_dbfs": -45,
+  "note": "Fixed v1.0 values implemented in mix-engine.js; editing JSON alone does not change embedded engine."
+}

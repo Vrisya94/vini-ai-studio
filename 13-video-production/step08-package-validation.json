@@ -1,0 +1,102 @@
+{
+  "step": 8,
+  "version": "1.0",
+  "package_file_count_including_manifest": 19,
+  "folder_file_count": 17,
+  "engine_tests_passed": 17,
+  "browser_tests_passed": 9,
+  "fixture_master_loudness_target_reached": false,
+  "release_authorized": false,
+  "files": [
+    {
+      "path": "07-audio-mixing/README.md",
+      "sha256": "34e647a1e6134246e61f58bcbd0298e020e09c2e9916054fb356e72b35aeaab0",
+      "bytes": 461
+    },
+    {
+      "path": "07-audio-mixing/audio-ducking-guide.md",
+      "sha256": "121ec47e790fb43ab2887ee31299c03ee2c6d7a2dcd1a74b10fc969b8cbbf72f",
+      "bytes": 337
+    },
+    {
+      "path": "07-audio-mixing/audio-mixing-workbench.html",
+      "sha256": "d74a93f2a2ed5febffa85b8ef4a4ee1acf48fcc8bcfe598dee3b306b48d7112b",
+      "bytes": 32039
+    },
+    {
+      "path": "07-audio-mixing/fixture-specification.json",
+      "sha256": "b7c651fc56aa6de52bf50ba1f6d1410607761054aca7a86a50e14534944f0af0",
+      "bytes": 378
+    },
+    {
+      "path": "07-audio-mixing/integration-guide.md",
+      "sha256": "fae3943f78a265732626bd33a21bc225ce656540d3b04223a85f14ae2f5e98fc",
+      "bytes": 743
+    },
+    {
+      "path": "07-audio-mixing/mastering-guide.md",
+      "sha256": "2477f1bf7bd0ba6349ed28cceed711f4f95733e1e5d43bbc4a019ca19f92ea1c",
+      "bytes": 611
+    },
+    {
+      "path": "07-audio-mixing/mix-engine-tests.js",
+      "sha256": "63fe5734dd31496181faaaef8ed0399cd3a57e1516e54e61010142350c3ab5e7",
+      "bytes": 3126
+    },
+    {
+      "path": "07-audio-mixing/mix-engine.js",
+      "sha256": "0aa53c6d70659e2215d9a0d326a23d1743fdd7a88f1e30b8fbaa599bc4554145",
+      "bytes": 6946
+    },
+    {
+      "path": "07-audio-mixing/mixing-input-manifest.json",
+      "sha256": "66ea784e5cadcf7f36aa5d16331cdc2b05f5db2728798d21923fa410f3efbf55",
+      "bytes": 1026
+    },
+    {
+      "path": "07-audio-mixing/mixing-output-schema.json",
+      "sha256": "8fb1275b623b8c971f18c27a9343bff72bcf29cf72ac2c71b8b28fe66ee44e81",
+      "bytes": 1244
+    },
+    {
+      "path": "07-audio-mixing/mixing-qc-report.json",
+      "sha256": "18deda39c55f326aa244b6c8982af2480c8b5fa6a85fed4f2fd57858acf28b82",
+      "bytes": 2544
+    },
+    {
+      "path": "07-audio-mixing/mixing-register.json",
+      "sha256": "6b600aef21b954b59eaed3062cd1f3c49429f2310f9ab2ed81419e585b8d7201",
+      "bytes": 409
+    },
+    {
+      "path": "07-audio-mixing/mixing-runtime-configuration.json",
+      "sha256": "7118213a97310b4b19f60ee4012e27d17326e6ad00eba2e5ee217b01dc3ad4e6",
+      "bytes": 488
+    },
+    {
+      "path": "07-audio-mixing/rights-and-release-gate.md",
+      "sha256": "1dda33c475b77eeeddb7462eb9a53e901f590433156549ff694c3c502531b301",
+      "bytes": 553
+    },
+    {
+      "path": "07-audio-mixing/source-snapshot.json",
+      "sha256": "4050934cc2de7e8dbb474c224e84086657e798d5d3d7542ef0301cff068efa8c",
+      "bytes": 464
+    },
+    {
+      "path": "07-audio-mixing/test-plan.md",
+      "sha256": "9a67521fedeff2a772cee837fda65e07f6fe1e9ccded41c7b8c1df3f39960196",
+      "bytes": 592
+    },
+    {
+      "path": "07-audio-mixing/upstream-engines.js",
+      "sha256": "dba886fcf16092054d781e852ce8c9aaf072002644887f4e5ad393dd57d6cc69",
+      "bytes": 19592
+    },
+    {
+      "path": "STEP-08-installation-guide.md",
+      "sha256": "481754f297763bcec80bb87fac5818cf6e533beb43baef526bb348cdd494b456",
+      "bytes": 597
+    }
+  ]
+}

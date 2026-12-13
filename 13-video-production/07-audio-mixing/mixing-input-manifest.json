@@ -1,0 +1,38 @@
+{
+  "project": "TEST-006",
+  "mode": "PENDING",
+  "inputs": [
+    {
+      "key": "timeline",
+      "fixture_filename": "TEST-006-FIXTURE-timeline.json",
+      "private_filename": "TEST-006-PRIVATE-timeline.json",
+      "sha256": null
+    },
+    {
+      "key": "Narration",
+      "fixture_filename": "TEST-006-FIXTURE-timeline.wav",
+      "private_filename": "TEST-006-PRIVATE-timeline.wav",
+      "sha256": null
+    },
+    {
+      "key": "BGM",
+      "fixture_filename": "TEST-006-FIXTURE-BGM-stem.wav",
+      "private_filename": "TEST-006-PRIVATE-BGM-stem.wav",
+      "sha256": null
+    },
+    {
+      "key": "SFX",
+      "fixture_filename": "TEST-006-FIXTURE-SFX-stem.wav",
+      "private_filename": "TEST-006-PRIVATE-SFX-stem.wav",
+      "sha256": null
+    },
+    {
+      "key": "report",
+      "fixture_filename": "TEST-006-FIXTURE-music-sfx-report.json",
+      "private_filename": "TEST-006-PRIVATE-music-sfx-report.json",
+      "sha256": null
+    }
+  ],
+  "operator_confirmation": false,
+  "release_authorized": false
+}

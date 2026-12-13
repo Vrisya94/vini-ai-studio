@@ -1,0 +1,2 @@
+# Hak dan release gate
+Mode fixture harus cocok byte-for-byte dengan generator snapshot, mode tidak boleh dicampur. Mode aktual memerlukan deklarasi operator, laporan STEP 7 dengan metadata izin serta timeline privat STEP 6. Hash stem diverifikasi, hash narasi dihitung saat intake (STEP 6 belum menyertakan hash master timeline). Tidak ada signature/keaslian izin yang terverifikasi independen. Jangan masukkan data pribadi, rekaman anak, atau bukti izin ke repo. Gunakan penyimpanan privat. Semua output release_authorized=false; tidak ada publikasi.

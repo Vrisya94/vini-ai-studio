@@ -1,0 +1,124 @@
+{
+  "project": "TEST-006",
+  "step": 8,
+  "test_environment": "Node.js and Chromium set_content; file:// blocked by environment policy",
+  "engine_tests": [
+    {
+      "name": "Built-in upstream fixtures render",
+      "status": "PASS"
+    },
+    {
+      "name": "45s PCM 24 bit mono",
+      "status": "PASS"
+    },
+    {
+      "name": "Release remains blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "Interactive pause exact zero",
+      "status": "PASS"
+    },
+    {
+      "name": "Peak ceiling",
+      "status": "PASS"
+    },
+    {
+      "name": "Estimated intersample ceiling",
+      "status": "PASS"
+    },
+    {
+      "name": "Ducking applied",
+      "status": "PASS"
+    },
+    {
+      "name": "Finite loudness estimate",
+      "status": "PASS"
+    },
+    {
+      "name": "Master hash",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong stem rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Wrong duration rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Mixed modes rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Private without confirmation rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Modified cue rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Narration outside window rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Changed fixture within slot rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "Silent meter returns null",
+      "status": "PASS"
+    }
+  ],
+  "browser_tests": [
+    {
+      "name": "HTML loads",
+      "status": "PASS"
+    },
+    {
+      "name": "initial export blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "built-in fixture UI",
+      "status": "PASS"
+    },
+    {
+      "name": "audio metadata duration",
+      "status": "PASS"
+    },
+    {
+      "name": "loudness warning shown",
+      "status": "PASS"
+    },
+    {
+      "name": "WAV/JSON export hash",
+      "status": "PASS"
+    },
+    {
+      "name": "reset blocks export",
+      "status": "PASS"
+    },
+    {
+      "name": "empty import blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "actual upstream fixture file import",
+      "status": "PASS"
+    }
+  ],
+  "metrics": {
+    "peak_dbfs": -4.586382162677554,
+    "estimated_true_peak_dbtp": -4.050096678826708,
+    "rms_dbfs": -18.042676558091753,
+    "integrated_lufs_estimate": -17.2577425741391
+  },
+  "master_gain_db": 12,
+  "duck_min_db": -11.999999999867697,
+  "target_reached": false,
+  "actual_audio_status": "NOT_TESTED",
+  "release_authorized": false
+}

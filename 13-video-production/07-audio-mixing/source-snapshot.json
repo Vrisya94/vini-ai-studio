@@ -1,0 +1,14 @@
+{
+  "source_files": [
+    {
+      "path": "05-audio-synchronization/sync-engine.js",
+      "sha256": "9435e10f65e9dbc22db37c4f8e1c1a2e6463c72ee650bbbdaa84e9907efdf6d9"
+    },
+    {
+      "path": "06-music-sfx/music-sfx-engine.js",
+      "sha256": "0952c163eb348d7e3073408f7d1389f18bdd3da99748b4495ce04146fb84e695"
+    }
+  ],
+  "snapshot_file": "upstream-engines.js",
+  "note": "Concatenated exact source code with newline separators; no original file replaced."
+}

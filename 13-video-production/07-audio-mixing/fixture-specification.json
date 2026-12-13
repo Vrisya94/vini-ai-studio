@@ -1,0 +1,13 @@
+{
+  "mode": "FIXTURE_ONLY",
+  "source": "embedded unchanged STEP 6 and STEP 7 generator snapshots",
+  "duration_seconds": 45,
+  "expected_tracks": 3,
+  "expected_pause_samples": [
+    1680000,
+    1920000
+  ],
+  "expected_master_filename": "TEST-006-FIXTURE-mixed-master.wav",
+  "expected_report_filename": "TEST-006-FIXTURE-mixing-report.json",
+  "not_for_publication": true
+}

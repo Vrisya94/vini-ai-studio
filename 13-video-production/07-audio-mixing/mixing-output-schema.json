@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "project",
+    "step",
+    "mode",
+    "release_authorized",
+    "duration_seconds",
+    "sample_rate",
+    "bit_depth",
+    "channels",
+    "pause",
+    "input_sha256",
+    "upstream_timeline",
+    "master",
+    "metrics_after",
+    "target_reached",
+    "status"
+  ],
+  "properties": {
+    "project": {
+      "const": "TEST-006"
+    },
+    "step": {
+      "const": 8
+    },
+    "mode": {
+      "enum": [
+        "FIXTURE_ONLY",
+        "PRIVATE_OPERATOR_REVIEW"
+      ]
+    },
+    "release_authorized": {
+      "const": false
+    },
+    "duration_seconds": {
+      "const": 45
+    },
+    "sample_rate": {
+      "const": 48000
+    },
+    "bit_depth": {
+      "const": 24
+    },
+    "channels": {
+      "const": 1
+    },
+    "master": {
+      "type": "object",
+      "required": [
+        "filename",
+        "sha256"
+      ],
+      "properties": {
+        "filename": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "target_reached": {
+      "type": "boolean"
+    },
+    "status": {
+      "const": "PRIVATE_PREVIEW_ONLY"
+    }
+  }
+}

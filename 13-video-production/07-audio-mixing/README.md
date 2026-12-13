@@ -1,0 +1,2 @@
+# STEP 8 — Audio Mixing & Mastering Engine v1.0
+Buka audio-mixing-workbench.html di Chrome. Pilih fixture bawaan atau impor lima file STEP 6/7. Semua komputasi berjalan di browser; tanpa jaringan, instalasi, API atau akun tambahan. File aktual bersifat privat. RELEASE BLOCKED. Baca integration-guide.md dan mastering-guide.md sebelum produksi. UI menyertakan snapshot engine STEP 6/7 dan mix-engine.js inline; perubahan kode JS perlu dibundel ulang ke HTML.
