@@ -1,0 +1,2 @@
+# STEP 7 — Background Music & Sound Effects Engine v1.0
+Open music-sfx-workbench.html in Chrome; no installation, server, or API required. All processing in browser memory. Fixture is original synthetic test signal, never production content. Actual mode needs a STEP 6 private timeline JSON, four authorized WAV sources and operator review. Source licenses not independently verified. Exports two isolated 45-second stems and report, not a mix. Preserve STEP 1–6 files. STEP 8 handles mixing/ducking/loudness. Never upload private audio or rights records to public GitHub.

@@ -1,0 +1,51 @@
+{
+  "project": "TEST-006",
+  "mode": "PLANNED",
+  "release_authorized": false,
+  "cues": [
+    {
+      "id": "CUE-01",
+      "source_id": "TEST006-BGM-01",
+      "start": 0,
+      "end": 35,
+      "source_start": 0,
+      "fade": 0.2
+    },
+    {
+      "id": "CUE-02",
+      "source_id": "TEST006-BGM-01",
+      "start": 40,
+      "end": 45,
+      "source_start": 35,
+      "fade": 0.2
+    },
+    {
+      "id": "CUE-03",
+      "source_id": "TEST006-SFX-01",
+      "start": 0,
+      "end": 0.35,
+      "source_start": 0,
+      "fade": 0.02
+    },
+    {
+      "id": "CUE-04",
+      "source_id": "TEST006-SFX-02",
+      "start": 5,
+      "end": 5.35,
+      "source_start": 0,
+      "fade": 0.02
+    },
+    {
+      "id": "CUE-05",
+      "source_id": "TEST006-SFX-03",
+      "start": 44.5,
+      "end": 45,
+      "source_start": 0,
+      "fade": 0.03
+    }
+  ],
+  "pause": {
+    "start_seconds": 35,
+    "end_seconds": 40
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mode": "FIXTURE_ONLY",
+  "origin": "original generated sine tones and deterministic noise",
+  "production_allowed": false,
+  "source_lengths_seconds": [
+    40,
+    0.35,
+    0.35,
+    0.5
+  ],
+  "actual_audio_count": 0
+}

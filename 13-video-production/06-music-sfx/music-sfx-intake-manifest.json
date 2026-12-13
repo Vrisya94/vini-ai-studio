@@ -1,0 +1,35 @@
+{
+  "project": "TEST-006",
+  "status": "PENDING",
+  "release_authorized": false,
+  "entries": [
+    {
+      "source_id": "TEST006-BGM-01",
+      "file": null,
+      "rights_reference": null,
+      "license_scope_verified": false,
+      "sha256": null
+    },
+    {
+      "source_id": "TEST006-SFX-01",
+      "file": null,
+      "rights_reference": null,
+      "license_scope_verified": false,
+      "sha256": null
+    },
+    {
+      "source_id": "TEST006-SFX-02",
+      "file": null,
+      "rights_reference": null,
+      "license_scope_verified": false,
+      "sha256": null
+    },
+    {
+      "source_id": "TEST006-SFX-03",
+      "file": null,
+      "rights_reference": null,
+      "license_scope_verified": false,
+      "sha256": null
+    }
+  ]
+}

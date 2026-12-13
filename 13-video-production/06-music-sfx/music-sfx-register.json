@@ -1,0 +1,46 @@
+{
+  "project": "TEST-006",
+  "id_scope": "STEP7 local planning IDs; not assigned global AUD IDs",
+  "sources": [
+    {
+      "id": "TEST006-BGM-01",
+      "kind": "BGM",
+      "title": "Musik edukasi lembut",
+      "required_seconds": 40,
+      "peak_db": -24,
+      "status": "PENDING_ACTUAL",
+      "rights_reference": null,
+      "sha256": null
+    },
+    {
+      "id": "TEST006-SFX-01",
+      "kind": "SFX",
+      "title": "Nada pembuka",
+      "required_seconds": 0.35,
+      "peak_db": -18,
+      "status": "PENDING_ACTUAL",
+      "rights_reference": null,
+      "sha256": null
+    },
+    {
+      "id": "TEST006-SFX-02",
+      "kind": "SFX",
+      "title": "Efek halaman buku",
+      "required_seconds": 0.35,
+      "peak_db": -18,
+      "status": "PENDING_ACTUAL",
+      "rights_reference": null,
+      "sha256": null
+    },
+    {
+      "id": "TEST006-SFX-03",
+      "kind": "SFX",
+      "title": "Nada penutup",
+      "required_seconds": 0.5,
+      "peak_db": -18,
+      "status": "PENDING_ACTUAL",
+      "rights_reference": null,
+      "sha256": null
+    }
+  ]
+}

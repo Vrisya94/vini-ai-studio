@@ -1,0 +1,106 @@
+{
+  "version": "1.0",
+  "tests": [
+    {
+      "name": "Four sources",
+      "status": "PASS"
+    },
+    {
+      "name": "Five cues",
+      "status": "PASS"
+    },
+    {
+      "name": "STEP6 real engine fixture compatibility",
+      "status": "PASS"
+    },
+    {
+      "name": "Reject wrong mode",
+      "status": "PASS"
+    },
+    {
+      "name": "Reject altered clip",
+      "status": "PASS"
+    },
+    {
+      "name": "WAV 45s and format",
+      "status": "PASS"
+    },
+    {
+      "name": "Protected pause both stems",
+      "status": "PASS"
+    },
+    {
+      "name": "Peak ceilings",
+      "status": "PASS"
+    },
+    {
+      "name": "SFX silence outside cues",
+      "status": "PASS"
+    },
+    {
+      "name": "Source duration rejection",
+      "status": "PASS"
+    },
+    {
+      "name": "Missing rights rejection",
+      "status": "PASS"
+    },
+    {
+      "name": "Cue pause rejection",
+      "status": "PASS"
+    },
+    {
+      "name": "SFX narration overlap rejection",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid WAV rejection",
+      "status": "PASS"
+    },
+    {
+      "name": "SHA matches",
+      "status": "PASS"
+    },
+    {
+      "name": "Release blocked",
+      "status": "PASS"
+    },
+    {
+      "name": "Chromium injected HTML initial gate",
+      "status": "PASS"
+    },
+    {
+      "name": "Fixture render and buttons",
+      "status": "PASS"
+    },
+    {
+      "name": "Both browser audio metadata 45s",
+      "status": "PASS"
+    },
+    {
+      "name": "Three downloads and SHA hashes",
+      "status": "PASS"
+    },
+    {
+      "name": "Reset clears export",
+      "status": "PASS"
+    },
+    {
+      "name": "Actual empty gate",
+      "status": "PASS"
+    },
+    {
+      "name": "Invalid fixture JSON blocks exports",
+      "status": "PASS"
+    },
+    {
+      "name": "No uncaught browser errors",
+      "status": "PASS"
+    }
+  ],
+  "passed": 24,
+  "failed": 0,
+  "actual_audio_tested": 0,
+  "browser_note": "Chromium loaded unmodified HTML via set_content; file:// and localhost restricted by environment. Fallback SHA-256 verified against Python on both exported WAVs. Chrome MacBook local and listening review remain user tests.",
+  "release_authorized": false
+}

@@ -1,0 +1,48 @@
+{
+  "type": "object",
+  "required": [
+    "project",
+    "mode",
+    "release_authorized",
+    "duration_seconds",
+    "sample_rate",
+    "cues",
+    "stems",
+    "sources"
+  ],
+  "properties": {
+    "project": {
+      "const": "TEST-006"
+    },
+    "mode": {
+      "enum": [
+        "FIXTURE_ONLY",
+        "PRIVATE_OPERATOR_REVIEW"
+      ]
+    },
+    "release_authorized": {
+      "const": false
+    },
+    "duration_seconds": {
+      "const": 45
+    },
+    "sample_rate": {
+      "const": 48000
+    },
+    "cues": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "stems": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4
+    }
+  }
+}

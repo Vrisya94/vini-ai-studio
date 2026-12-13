@@ -1,0 +1,21 @@
+{
+  "source": "STEP 6 v1.0 local package",
+  "files": [
+    {
+      "path": "05-audio-synchronization/timeline-runtime-configuration.json",
+      "sha256": "ed3b5f3cf6f0cae1ed0abbd0cfdf34b98444103c3ce8dfca9faa4d24f5249748"
+    },
+    {
+      "path": "05-audio-synchronization/sync-engine.js",
+      "sha256": "9435e10f65e9dbc22db37c4f8e1c1a2e6463c72ee650bbbdaa84e9907efdf6d9"
+    },
+    {
+      "path": "05-audio-synchronization/TEST-006-synchronized-timeline.json",
+      "sha256": "5d95094b167e13784d08d214fabfbab246ca7f7f11435bc423d855ec611e56bc"
+    },
+    {
+      "path": "05-audio-synchronization/synchronization-workbench.html",
+      "sha256": "4d73d5ce8a055fea736568a707a577473470068568bf56abe5f5f202d6dfe547"
+    }
+  ]
+}

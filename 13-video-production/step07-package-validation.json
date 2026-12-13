@@ -1,0 +1,103 @@
+{
+  "package": "TAHAP 27 STEP 7 v1.0",
+  "new_files": 19,
+  "folder_files": 17,
+  "expected_total_files": 119,
+  "expected_top_level_items": 31,
+  "previous_files_preserved_by_additive_paths": true,
+  "tests_passed": 24,
+  "actual_audio_tested": 0,
+  "release_authorized": false,
+  "files": [
+    {
+      "path": "13-video-production/06-music-sfx/README.md",
+      "sha256": "4fd13d9ef6f591db63672f0da60652ddd3741c7119dc84ab1d0923f3074d8f1c",
+      "bytes": 577
+    },
+    {
+      "path": "13-video-production/06-music-sfx/TEST-006-music-sfx-cue-sheet.json",
+      "sha256": "a68f9c824060d1cac42e51e9878de2229857c1f2b759045f6751805e90afa4e2",
+      "bytes": 923
+    },
+    {
+      "path": "13-video-production/06-music-sfx/background-music-guide.md",
+      "sha256": "82f6fb572acd51d0a4b388435c7ff23af4f0d587aa95039bbc7a93e594058f09",
+      "bytes": 364
+    },
+    {
+      "path": "13-video-production/06-music-sfx/fixture-specification.json",
+      "sha256": "1f328685a780cacaf60f48b58321355acccfc8215cf2cfda8b7a70a9cf00783b",
+      "bytes": 227
+    },
+    {
+      "path": "13-video-production/06-music-sfx/integration-guide.md",
+      "sha256": "c3e68e9ec9f277f6ed041514c659b252b1987ff0255995ddf7540244df610829",
+      "bytes": 684
+    },
+    {
+      "path": "13-video-production/06-music-sfx/music-sfx-engine-tests.js",
+      "sha256": "cd44b168e0efb9ba39cb0cfebce18f019d46092eb64dc7cea4f6e608e2cc2a11",
+      "bytes": 2247
+    },
+    {
+      "path": "13-video-production/06-music-sfx/music-sfx-engine.js",
+      "sha256": "0952c163eb348d7e3073408f7d1389f18bdd3da99748b4495ce04146fb84e695",
+      "bytes": 11456
+    },
+    {
+      "path": "13-video-production/06-music-sfx/music-sfx-intake-manifest.json",
+      "sha256": "51cd0ce159032a4e61c80f4c09775614d4951652862a2467298c0c36d9991dbb",
+      "bytes": 749
+    },
+    {
+      "path": "13-video-production/06-music-sfx/music-sfx-output-schema.json",
+      "sha256": "f07ddfa27ca9356e933bf2ec8edf592e80bf99dd3c811ed1d879f3cae8563b4b",
+      "bytes": 769
+    },
+    {
+      "path": "13-video-production/06-music-sfx/music-sfx-qc-report.json",
+      "sha256": "721e3a5661fe410188a10ead78349dd2c5ff16b84cdd1ecddaa89f7c8117da18",
+      "bytes": 2212
+    },
+    {
+      "path": "13-video-production/06-music-sfx/music-sfx-register.json",
+      "sha256": "680cfbee7fa04f4a9a4a143894ce22905a0394ce9ca2fdc5caf67472101b7f28",
+      "bytes": 1072
+    },
+    {
+      "path": "13-video-production/06-music-sfx/music-sfx-runtime-configuration.json",
+      "sha256": "f291b7a7ed8df8197bc93b477541249696bdb0e093e93ee187547a27f022c884",
+      "bytes": 4725
+    },
+    {
+      "path": "13-video-production/06-music-sfx/music-sfx-workbench.html",
+      "sha256": "edd74a0c06459e0f6b612770e3945ab01fe36c92bd1b4dc4b16c6baadb35c2fc",
+      "bytes": 19511
+    },
+    {
+      "path": "13-video-production/06-music-sfx/rights-license-verification.md",
+      "sha256": "2dfacc3320b1fe5e738c7f3e25ca480c2af68b278627289c47c37511386e16c4",
+      "bytes": 611
+    },
+    {
+      "path": "13-video-production/06-music-sfx/sound-effects-guide.md",
+      "sha256": "af6818c20b6a9357e4b671f676fabf73f4a3d544eedc5a9177d5f884798ec1c9",
+      "bytes": 342
+    },
+    {
+      "path": "13-video-production/06-music-sfx/source-snapshot.json",
+      "sha256": "6005956c432c22f3e39381d37c0ca5c9e780b63d8bbdda9803415630374efe12",
+      "bytes": 731
+    },
+    {
+      "path": "13-video-production/06-music-sfx/test-plan.md",
+      "sha256": "37f1caa560ce53a7aeedc3a166282b643a199876142be8b65548591663fc3bcf",
+      "bytes": 355
+    },
+    {
+      "path": "13-video-production/STEP-07-installation-guide.md",
+      "sha256": "1add5401f905d490d8e3af6f241491811224e8fca9d502ecf2cfa82f20ba4fc6",
+      "bytes": 1086
+    }
+  ]
+}

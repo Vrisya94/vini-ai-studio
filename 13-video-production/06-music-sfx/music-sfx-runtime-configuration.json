@@ -1,0 +1,182 @@
+{
+  "project": "TEST-006",
+  "duration_seconds": 45,
+  "sample_rate": 48000,
+  "channels": 1,
+  "bit_depth": 24,
+  "pause": {
+    "start_seconds": 35,
+    "end_seconds": 40
+  },
+  "release_authorized": false,
+  "scenes": [
+    {
+      "scene_id": "SCENE-001",
+      "audio_id": "AUD-NAR-002-SC01-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "title": "Pembukaan",
+      "transcript": "Halo, teman-teman! Ayo membaca bersama Kaysan.",
+      "start_seconds": 0.4,
+      "end_seconds": 4.6,
+      "max_duration_seconds": 4.2,
+      "master_filename": "nar-002-sc01-id-v1.wav",
+      "response_pause": null,
+      "scene_start_seconds": 0,
+      "scene_end_seconds": 5
+    },
+    {
+      "scene_id": "SCENE-002",
+      "audio_id": "AUD-NAR-002-SC02-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "title": "Mengenal Buku",
+      "transcript": "Ini buku. Di dalam buku ada gambar, huruf, dan cerita.",
+      "start_seconds": 5.4,
+      "end_seconds": 11.5,
+      "max_duration_seconds": 6.1,
+      "master_filename": "nar-002-sc02-id-v1.wav",
+      "response_pause": null,
+      "scene_start_seconds": 5,
+      "scene_end_seconds": 12
+    },
+    {
+      "scene_id": "SCENE-003",
+      "audio_id": "AUD-NAR-002-SC03-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "title": "Ayo Membaca",
+      "transcript": "Kita buka buku pelan-pelan. Lihat gambarnya, dengarkan ceritanya, lalu sebutkan kata bersama.",
+      "start_seconds": 12.5,
+      "end_seconds": 20.5,
+      "max_duration_seconds": 8,
+      "master_filename": "nar-002-sc03-id-v1.wav",
+      "response_pause": null,
+      "scene_start_seconds": 12,
+      "scene_end_seconds": 22
+    },
+    {
+      "scene_id": "SCENE-004",
+      "audio_id": "AUD-NAR-002-SC04-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "title": "Mengenal Huruf A",
+      "transcript": "Ini huruf A besar dan a kecil. Apel dimulai dengan huruf A. Ayo ucapkan, A, apel!",
+      "start_seconds": 22.4,
+      "end_seconds": 30.5,
+      "max_duration_seconds": 8.1,
+      "master_filename": "nar-002-sc04-id-v1.wav",
+      "response_pause": null,
+      "scene_start_seconds": 22,
+      "scene_end_seconds": 32
+    },
+    {
+      "scene_id": "SCENE-005",
+      "audio_id": "AUD-NAR-002-SC05-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "title": "Pertanyaan Interaktif",
+      "transcript": "Apel dimulai dengan huruf apa?",
+      "start_seconds": 32.3,
+      "end_seconds": 35,
+      "max_duration_seconds": 2.7,
+      "master_filename": "nar-002-sc05-id-v1.wav",
+      "response_pause": {
+        "start_seconds": 35,
+        "end_seconds": 40
+      },
+      "scene_start_seconds": 32,
+      "scene_end_seconds": 40
+    },
+    {
+      "scene_id": "SCENE-006",
+      "audio_id": "AUD-NAR-002-SC06-ID",
+      "voice_id": "VOICE-001",
+      "language": "id-ID",
+      "title": "Penutup",
+      "transcript": "Huruf A! Hebat! Ayo membaca lagi besok.",
+      "start_seconds": 40.2,
+      "end_seconds": 44.5,
+      "max_duration_seconds": 4.3,
+      "master_filename": "nar-002-sc06-id-v1.wav",
+      "response_pause": null,
+      "scene_start_seconds": 40,
+      "scene_end_seconds": 45
+    }
+  ],
+  "sources": [
+    {
+      "id": "TEST006-BGM-01",
+      "kind": "BGM",
+      "title": "Musik edukasi lembut",
+      "required_seconds": 40,
+      "peak_db": -24
+    },
+    {
+      "id": "TEST006-SFX-01",
+      "kind": "SFX",
+      "title": "Nada pembuka",
+      "required_seconds": 0.35,
+      "peak_db": -18
+    },
+    {
+      "id": "TEST006-SFX-02",
+      "kind": "SFX",
+      "title": "Efek halaman buku",
+      "required_seconds": 0.35,
+      "peak_db": -18
+    },
+    {
+      "id": "TEST006-SFX-03",
+      "kind": "SFX",
+      "title": "Nada penutup",
+      "required_seconds": 0.5,
+      "peak_db": -18
+    }
+  ],
+  "cues": [
+    {
+      "id": "CUE-01",
+      "source_id": "TEST006-BGM-01",
+      "start": 0,
+      "end": 35,
+      "source_start": 0,
+      "fade": 0.2
+    },
+    {
+      "id": "CUE-02",
+      "source_id": "TEST006-BGM-01",
+      "start": 40,
+      "end": 45,
+      "source_start": 35,
+      "fade": 0.2
+    },
+    {
+      "id": "CUE-03",
+      "source_id": "TEST006-SFX-01",
+      "start": 0,
+      "end": 0.35,
+      "source_start": 0,
+      "fade": 0.02
+    },
+    {
+      "id": "CUE-04",
+      "source_id": "TEST006-SFX-02",
+      "start": 5,
+      "end": 5.35,
+      "source_start": 0,
+      "fade": 0.02
+    },
+    {
+      "id": "CUE-05",
+      "source_id": "TEST006-SFX-03",
+      "start": 44.5,
+      "end": 45,
+      "source_start": 0,
+      "fade": 0.03
+    }
+  ],
+  "status": "PLANNED",
+  "output_format": "PCM WAV mono 48000 Hz 24 bit",
+  "publication": "BLOCKED"
+}
