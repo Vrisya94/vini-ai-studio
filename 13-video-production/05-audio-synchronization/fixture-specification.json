@@ -1,0 +1,15 @@
+{
+  "mode": "FIXTURE_ONLY",
+  "duration_seconds_per_clip": 1,
+  "frequency_hz": [
+    260,
+    300,
+    340,
+    380,
+    420,
+    460
+  ],
+  "amplitude": 0.08,
+  "not_speech": true,
+  "release_authorized": false
+}

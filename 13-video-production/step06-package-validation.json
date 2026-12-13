@@ -1,0 +1,106 @@
+{
+  "version": "1.0",
+  "expected_package_files": 19,
+  "new_folder_files": 17,
+  "root_new_items": 3,
+  "expected_total_after_upload": 100,
+  "expected_root_items_after_upload": 28,
+  "baseline_user_reported": 81,
+  "package_type": "additive",
+  "tests_passed": 20,
+  "tests_failed": 0,
+  "manifest_excludes_self": true,
+  "release_authorized": false,
+  "files": [
+    {
+      "path": "13-video-production/05-audio-synchronization/README.md",
+      "bytes": 764,
+      "sha256": "aa8faaa9dd874621a2e217e9805085658bf511c8b13aead120d87b6cd38d4a1f"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/TEST-006-planned-subtitles-DRAFT.srt",
+      "bytes": 546,
+      "sha256": "4a8c1ec2d79a269326658b41b516e95755fa388cbea1b4f993549fb01ba91e75"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/TEST-006-synchronized-timeline.json",
+      "bytes": 3120,
+      "sha256": "5d95094b167e13784d08d214fabfbab246ca7f7f11435bc423d855ec611e56bc"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/animation-cue-synchronizer.md",
+      "bytes": 396,
+      "sha256": "413865d498e458a3c715a90985ace51889b981a75d3a1be7220d4deb48b12a17"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/audio-synchronization-schema.json",
+      "bytes": 1614,
+      "sha256": "0b6f6faa86e6b853ab564869fee800074cad66065140de52d897d8d5507e2e4a"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/fixture-specification.json",
+      "bytes": 215,
+      "sha256": "912fa6fb479781f659fcd4b8aa15d9ac04ae89261704734b1eec0de163626566"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/integration-guide.md",
+      "bytes": 737,
+      "sha256": "dd2bfc46e0ba0aea4a235d1bc908fde024bb0bfa5e3e3dbc4bf9f02fcc014cf6"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/lip-sync-preparation.md",
+      "bytes": 377,
+      "sha256": "92cd4268ea6b0f3f77a89232a98e1549a902ae0b1f3d49876ca8ddc3127bf40f"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/narration-timeline-register.json",
+      "bytes": 3567,
+      "sha256": "b521868e21a9fd6e856c6705c8fc7f374fd395695e177e96d42f76f2776e6bb9"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/scene-audio-mapping.json",
+      "bytes": 3042,
+      "sha256": "7c0ab130fc9f47d1daa01284133ac7e3ebff5b08c2a1f004b9ccb626812e4de0"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/source-snapshot.json",
+      "bytes": 1021,
+      "sha256": "af4d238531dd53f61f5b9d05bcf29ce9c206c3e858cb5c970a4c0e0615cc3a6b"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/sync-engine-tests.js",
+      "bytes": 3065,
+      "sha256": "2f59ac2c6636b523ca74737e88fddae0e867874cfdb1305464ff8bd7bf471884"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/sync-engine.js",
+      "bytes": 8135,
+      "sha256": "9435e10f65e9dbc22db37c4f8e1c1a2e6463c72ee650bbbdaa84e9907efdf6d9"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/synchronization-qc-report.json",
+      "bytes": 2037,
+      "sha256": "ff9e09d8f36e296f6b132637bc60f405d3a5acfb8e67766ffb43e6eb7e2f02a4"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/synchronization-workbench.html",
+      "bytes": 13990,
+      "sha256": "4d73d5ce8a055fea736568a707a577473470068568bf56abe5f5f202d6dfe547"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/test-plan.md",
+      "bytes": 564,
+      "sha256": "22970be8bd67884eaf2151c9235d24a51a2cd6f4acd0a04d4944604df681fc43"
+    },
+    {
+      "path": "13-video-production/05-audio-synchronization/timeline-runtime-configuration.json",
+      "bytes": 3224,
+      "sha256": "ed3b5f3cf6f0cae1ed0abbd0cfdf34b98444103c3ce8dfca9faa4d24f5249748"
+    },
+    {
+      "path": "13-video-production/STEP-06-installation-guide.md",
+      "bytes": 1122,
+      "sha256": "68d18ae7265a01ece3cc093466165b3518e3a9a62ad38e08a246f443863595cd"
+    }
+  ]
+}

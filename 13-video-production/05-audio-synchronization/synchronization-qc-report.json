@@ -1,0 +1,93 @@
+{
+  "version": "1.0",
+  "project": "TEST-006",
+  "test_mode": "SYNTHETIC_ONLY",
+  "node_results": [
+    {
+      "test": "six clips, 45 seconds, PCM format",
+      "status": "PASS"
+    },
+    {
+      "test": "offset and exact sample placement",
+      "status": "PASS"
+    },
+    {
+      "test": "pause silent 35\u201340s",
+      "status": "PASS"
+    },
+    {
+      "test": "duration edge",
+      "status": "PASS"
+    },
+    {
+      "test": "overlap reject",
+      "status": "PASS"
+    },
+    {
+      "test": "pause intrusion reject",
+      "status": "PASS"
+    },
+    {
+      "test": "invalid WAV reject",
+      "status": "PASS"
+    },
+    {
+      "test": "subtitle draft",
+      "status": "PASS"
+    },
+    {
+      "test": "pending report reject",
+      "status": "PASS"
+    },
+    {
+      "test": "STEP 5 contract synthetic mock only",
+      "status": "PASS"
+    },
+    {
+      "test": "hash mismatch reject",
+      "status": "PASS"
+    },
+    {
+      "test": "missing file reject",
+      "status": "PASS"
+    },
+    {
+      "test": "duration mismatch reject",
+      "status": "PASS"
+    },
+    {
+      "test": "unverified consent reject",
+      "status": "PASS"
+    }
+  ],
+  "browser_results": [
+    {
+      "test": "Initial blocked / exports disabled",
+      "status": "PASS"
+    },
+    {
+      "test": "Fixture 6/6, browser audio metadata 45 seconds",
+      "status": "PASS"
+    },
+    {
+      "test": "Three fixture downloads; WAV format and pause verified",
+      "status": "PASS"
+    },
+    {
+      "test": "Reset invalidates exports",
+      "status": "PASS"
+    },
+    {
+      "test": "Actual mode without report denied",
+      "status": "PASS"
+    },
+    {
+      "test": "No uncaught browser errors",
+      "status": "PASS"
+    }
+  ],
+  "browser_method": "Headless Chromium with HTML content loaded directly; file:// navigation blocked by environment policy; Mac Chrome file opening not verified.",
+  "actual_authorized_audio_tested": 0,
+  "live_step4_and_animation_integration": "NOT_VERIFIED",
+  "release_authorized": false
+}

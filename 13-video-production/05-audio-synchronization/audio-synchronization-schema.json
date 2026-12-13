@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "project",
+    "mode",
+    "release_authorized",
+    "duration_seconds",
+    "clips",
+    "pause",
+    "subtitle_status"
+  ],
+  "properties": {
+    "project": {
+      "const": "TEST-006"
+    },
+    "mode": {
+      "enum": [
+        "FIXTURE_ONLY",
+        "PRIVATE_OPERATOR_REVIEW"
+      ]
+    },
+    "release_authorized": {
+      "const": false
+    },
+    "duration_seconds": {
+      "const": 45
+    },
+    "subtitle_status": {
+      "const": "DRAFT_CLIP_TIMING"
+    },
+    "pause": {
+      "type": "object",
+      "required": [
+        "start_seconds",
+        "end_seconds"
+      ],
+      "properties": {
+        "start_seconds": {
+          "const": 35
+        },
+        "end_seconds": {
+          "const": 40
+        }
+      }
+    },
+    "clips": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "audio_id",
+          "scene_id",
+          "start_sample",
+          "end_sample",
+          "duration_seconds"
+        ],
+        "properties": {
+          "audio_id": {
+            "type": "string"
+          },
+          "scene_id": {
+            "type": "string"
+          },
+          "start_sample": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_sample": {
+            "type": "integer",
+            "maximum": 2160000
+          },
+          "duration_seconds": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        }
+      }
+    }
+  }
+}

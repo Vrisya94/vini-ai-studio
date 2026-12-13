@@ -1,0 +1,2 @@
+# Test Plan
+Node: node sync-engine-tests.js (opsional untuk maintainer, tidak perlu untuk pengguna Mac). Browser: buka workbench, pastikan initial BLOCKED, klik fixture, cek 6/6 dan 45 detik; jeda 35–40; ekspor WAV/JSON/SRT bertanda FIXTURE. Reset. Klik pemeriksaan aktual tanpa input: harus ditolak. Input aktual hanya saat tersedia laporan STEP 5 yang sah dan enam master privat. Test otomatis kontrak menggunakan laporan buatan dan nada sintetis, bukan izin atau narasi aktual. Hasil browser headless dicatat pada QC report. Tidak menguji perangkat pengguna.

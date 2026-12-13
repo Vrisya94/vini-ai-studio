@@ -1,0 +1,26 @@
+{
+  "source": "STEP 5 local package; not live GitHub",
+  "files": [
+    {
+      "path": "04-narration-production/TEST-006-narration-scripts.json",
+      "sha256": "6886683cf110a901352a66ffe9ed0a4c606e60e0ffddf52b284c554216042f7e"
+    },
+    {
+      "path": "04-narration-production/narration-workbench.html",
+      "sha256": "f514451d1776e022243cf32420c1a3ca140084c3b080d93fc4648bc79fd2ab4b"
+    },
+    {
+      "path": "04-narration-production/authorized-processing-adapter.js",
+      "sha256": "471c14fc140165822a95d10723e02864d85b04f3a7d34dbad6d35e7a4d9a6310"
+    },
+    {
+      "path": "04-narration-production/narration-duration-validator.js",
+      "sha256": "7e176ef786585829f0099703191d09565a2c4d1ffc4359ee6df6cbad45f67580"
+    },
+    {
+      "path": "04-narration-production/narration-acceptance-report.json",
+      "sha256": "4a7e7f88c014057383f6c25fae4f4950bf164dfb12e1f65c9677b342f7883a09"
+    }
+  ],
+  "scene_boundaries_source": "prior TEST-006 runtime plan; not verified against live animation repository"
+}

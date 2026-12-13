@@ -1,0 +1,3 @@
+# STEP 6 — Narration Timeline & Audio Synchronization Engine v1.0
+Buka synchronization-workbench.html dengan Chrome dari folder ekstraksi. Mode awal belum memiliki hasil. Klik Jalankan fixture untuk pengujian tanpa narasi. Mode aktual hanya untuk master WAV STEP 5 yang telah diterima operator; pilih JSON penerimaan dan keenam WAV, lalu periksa. Jangan memasukkan rekaman anak, dokumen pribadi, atau mengunggah master privat ke GitHub. Tidak ada koneksi jaringan pada workbench.
+Engine menggabungkan placement, duration validator, offset, silence/pause manager, overlap detector, SRT draft dan animation cue. Tidak melakukan speech alignment, lip sync, mix musik atau render video. Semua output release_authorized=false. Bukti hak tetap harus ditinjau manusia.
