@@ -1,0 +1,2 @@
+# Pronunciation QC
+Listen to every processed master and compare word for word with the script. Confirm Kaysan pronunciation with owner, A/a as Indonesian A, apel, buku, huruf, cerita and pelan-pelan. No omissions, insertions, mispronunciation or unintelligible speech. SC05 ends with a question; SC06 begins with the answer. Mark PASS only after listening. Failure -> regenerate or record new take. Browser does not perform speech recognition or phonetic verification.

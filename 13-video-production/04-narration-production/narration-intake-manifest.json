@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "source_kind": null,
+  "source_id": null,
+  "rights_reference": null,
+  "entries": [
+    {
+      "audio_id": "AUD-NAR-002-SC01-ID",
+      "source_filename": null,
+      "source_sha256": null,
+      "rights_status": "PENDING",
+      "consent_reference": null
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC02-ID",
+      "source_filename": null,
+      "source_sha256": null,
+      "rights_status": "PENDING",
+      "consent_reference": null
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC03-ID",
+      "source_filename": null,
+      "source_sha256": null,
+      "rights_status": "PENDING",
+      "consent_reference": null
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC04-ID",
+      "source_filename": null,
+      "source_sha256": null,
+      "rights_status": "PENDING",
+      "consent_reference": null
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC05-ID",
+      "source_filename": null,
+      "source_sha256": null,
+      "rights_status": "PENDING",
+      "consent_reference": null
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC06-ID",
+      "source_filename": null,
+      "source_sha256": null,
+      "rights_status": "PENDING",
+      "consent_reference": null
+    }
+  ]
+}

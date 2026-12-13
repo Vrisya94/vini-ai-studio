@@ -1,0 +1,2 @@
+# Voice consistency QC
+Listen to all six clips consecutively. Verify the same approved performer/preset, Indonesian delivery, stable timbre, natural pacing, comparable perceived loudness, no unwanted artifacts or background noise. One source reference applies to the batch; operator checks actual consistency. Peak is not loudness (LUFS is not measured). If mismatch, redo the affected clips. Mark global consistency only after comparison; changing a file or rights inputs resets approval.

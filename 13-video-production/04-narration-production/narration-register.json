@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "project": "TEST-006",
+  "entries": [
+    {
+      "audio_id": "AUD-NAR-002-SC01-ID",
+      "voice_id": "VOICE-001",
+      "status": "AWAITING_AUTHORIZED_AUDIO",
+      "master_filename": "nar-002-sc01-id-v1.wav",
+      "source_sha256": null,
+      "master_sha256": null,
+      "rights_reference": null
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC02-ID",
+      "voice_id": "VOICE-001",
+      "status": "AWAITING_AUTHORIZED_AUDIO",
+      "master_filename": "nar-002-sc02-id-v1.wav",
+      "source_sha256": null,
+      "master_sha256": null,
+      "rights_reference": null
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC03-ID",
+      "voice_id": "VOICE-001",
+      "status": "AWAITING_AUTHORIZED_AUDIO",
+      "master_filename": "nar-002-sc03-id-v1.wav",
+      "source_sha256": null,
+      "master_sha256": null,
+      "rights_reference": null
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC04-ID",
+      "voice_id": "VOICE-001",
+      "status": "AWAITING_AUTHORIZED_AUDIO",
+      "master_filename": "nar-002-sc04-id-v1.wav",
+      "source_sha256": null,
+      "master_sha256": null,
+      "rights_reference": null
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC05-ID",
+      "voice_id": "VOICE-001",
+      "status": "AWAITING_AUTHORIZED_AUDIO",
+      "master_filename": "nar-002-sc05-id-v1.wav",
+      "source_sha256": null,
+      "master_sha256": null,
+      "rights_reference": null
+    },
+    {
+      "audio_id": "AUD-NAR-002-SC06-ID",
+      "voice_id": "VOICE-001",
+      "status": "AWAITING_AUTHORIZED_AUDIO",
+      "master_filename": "nar-002-sc06-id-v1.wav",
+      "source_sha256": null,
+      "master_sha256": null,
+      "rights_reference": null
+    }
+  ]
+}

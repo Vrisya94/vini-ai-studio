@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "module_file_count": 15,
+  "package_file_count": 17,
+  "status": "PACKAGE_BUILT_FIXTURE_CHECKS_PASSED",
+  "actual_audio_tested": 0,
+  "browser_end_to_end": "NOT_RUN",
+  "step04_integration": "NOT_VERIFIED",
+  "tests": "PASS: WAV fields, duration boundaries, silence, clipping, cancellation, odd padding, attenuation, rights gate",
+  "files": [
+    {
+      "path": "04-narration-production/README.md",
+      "sha256": "13602121c1ba367f3ea2471cb819f463089f83113fe83379efac52cb0675e355"
+    },
+    {
+      "path": "04-narration-production/TEST-006-narration-scripts.json",
+      "sha256": "6886683cf110a901352a66ffe9ed0a4c606e60e0ffddf52b284c554216042f7e"
+    },
+    {
+      "path": "04-narration-production/authorized-processing-adapter.js",
+      "sha256": "471c14fc140165822a95d10723e02864d85b04f3a7d34dbad6d35e7a4d9a6310"
+    },
+    {
+      "path": "04-narration-production/authorized-voice-source-plan.md",
+      "sha256": "eb163ea60ea82b7a7c4cb95ecb3aecfeb3e14b7f6ceee5ece033343b3c4c44cd"
+    },
+    {
+      "path": "04-narration-production/master-narration-package.json",
+      "sha256": "754d77a59072403378a5cf95901931de5badb2c1a09bc625fedb81b50c5e6b2a"
+    },
+    {
+      "path": "04-narration-production/narration-acceptance-report.json",
+      "sha256": "4a7e7f88c014057383f6c25fae4f4950bf164dfb12e1f65c9677b342f7883a09"
+    },
+    {
+      "path": "04-narration-production/narration-duration-validator.js",
+      "sha256": "7e176ef786585829f0099703191d09565a2c4d1ffc4359ee6df6cbad45f67580"
+    },
+    {
+      "path": "04-narration-production/narration-intake-manifest.json",
+      "sha256": "12b46b5000a6d52de53727aeb5ba288e437c10c3b33ee378c59c56296cc8e641"
+    },
+    {
+      "path": "04-narration-production/narration-register.json",
+      "sha256": "30b7a1a6c549668f88b1b651221798acc4f057ee0911d4456e98c96a48b1a457"
+    },
+    {
+      "path": "04-narration-production/narration-workbench.html",
+      "sha256": "f514451d1776e022243cf32420c1a3ca140084c3b080d93fc4648bc79fd2ab4b"
+    },
+    {
+      "path": "04-narration-production/pronunciation-qc.md",
+      "sha256": "3dc3ad7e27aca46cfe13c91553ed5638638b0c65fe96e01ccef8155c63a3179a"
+    },
+    {
+      "path": "04-narration-production/recording-and-generation-guide.md",
+      "sha256": "724fddfebe187105d5d6a05cddb992319b5b707089c8208df485ffe30e995c6d"
+    },
+    {
+      "path": "04-narration-production/rights-consent-verification.md",
+      "sha256": "dd4e4356b6e2d34cf7c198c61edbeabe1283d9b4d90e08bd97367e65740f0a35"
+    },
+    {
+      "path": "04-narration-production/voice-consistency-qc.md",
+      "sha256": "28c4ffd1b3f50007cfd34edb7f9438776f08a3495829293062c94c9759ed31b3"
+    },
+    {
+      "path": "04-narration-production/voice-profile-specification.md",
+      "sha256": "6b613db3d8a87e126f288904f4340b63564b5222c512097881122394413e84b9"
+    },
+    {
+      "path": "STEP-05-installation-guide.md",
+      "sha256": "2fbc70fbdf28394b1d5c385219bfeb99267501c01825a10dd30adf38fff4fdb5"
+    }
+  ]
+}
