@@ -1,6 +1,14 @@
-# TAHAP 26 — STEP 13 | Animation Quality Control v1.0
-VINI-MOT-QC-001
+# VINI AI STUDIO — Animation Quality Control v1.0
+TAHAP 26 STEP 13. Additive to STEP 12; do not replace any historical files. The 192 earlier animation files, 282 PNG, 404 planned Audio IDs and 36 Motion IDs are unchanged. The renderer remains silent, network-free, draft-only. No MacBook installation required.
 
-This additive release preserves all 192 prior animation files and 282 original PNGs. Build on STEP12 Engine; QCSession adds a cream content panel to generated Number Learning only. It does not change pilot TEST-006 or other generated plan output. The standalone HTML dashboard displays actual bounded test results. It performs no rendering and requires no network or install. Open the HTML in a browser from the extracted package. The number comparison JPG is distributed separately, not part of repository delta.
+## Components
+- `09-animation-engine/qc_frame_renderer.py`: QCSession wraps Engine and validates the original plan via Engine.session. It reuses verified loader, sprite affine, screen text and transition compositor. Number panel on by default for eligible Number Learning; optional off for comparison. Original Engine remains unchanged.
+- `09-animation-engine/educational_content_panel.py`: Z10 panel for generated TPL-ANIM-NUMBER-001, static camera only.
+- `10-animation-testing/qc/quality_validators.py`: projected bounds, background coverage, screen separation, PNG roundtrip, contrast proxy, continuity and protected-state helpers.
+- `10-animation-testing/test-animation-qc.py`: repeatable offline QC in a compatible authorized execution environment. Requires complete repository and runtime font, not standalone ZIP. The supplied report records actual tests, not final approval.
+- `10-animation-testing/qc/animation-qc-dashboard.html`: standalone read-only report viewer, embedded report, optional local JSON import. No network, no render, no approval action.
 
-Reference entry points (compatible authorized environment only): `09-animation-engine/qc_renderer.py` (QCSession and verify_snapshot), `09-animation-engine/animation_qc.py` (QC functions), `10-animation-testing/test-animation-qc.py` (actual integration suite, explicit runtime font and fresh external output directory). No execution on owner MacBook necessary. Dependencies in requirements-qc.txt are for the execution environment only. Source snapshots must match exactly. Keep output outside repository. See QC register, report, rules and test plan. No cloud deployment or MP4, no actual audio. PASS_SCOPE is limited test success; release BLOCKED.
+## Runtime contract
+From the complete repository, an authorized compatible Python/Pillow environment can import Engine and QCSession from the 09-animation-engine directory. `QCSession(engine, plan, profile).render(frame)` returns RGB PIL image and metadata; caller closes image and engine. Use existing runtime config and limits; this is a single-frame API, not a new batch renderer. STEP12 preview CLI still uses the old renderer. STEP14 must explicitly choose QCSession for improved Number Learning. Pilot remains identical on sampled regression frames.
+
+For development only, the QC runner accepts `--font /path/to/approved-font.ttf --output /new/external/output-dir`. No commands need to run on the MacBook. Output directory must be outside repository and new. No external cloud configured. No audio, MP4 or release. See report for exact coverage.
