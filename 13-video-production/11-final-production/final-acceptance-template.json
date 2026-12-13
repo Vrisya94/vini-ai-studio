@@ -1,0 +1,27 @@
+{
+  "project": "TEST-006",
+  "step": 12,
+  "version": "1.0",
+  "release_authorized": false,
+  "video_sha256": null,
+  "technical_frame_status": "NOT_RUN",
+  "operator_review": {
+    "playback": false,
+    "educational_sequence": false,
+    "pause": false,
+    "layout_and_text": false,
+    "static_fallback_understood": false
+  },
+  "actual_qc": {
+    "character_consistency": "PENDING",
+    "voice_pronunciation": "PENDING",
+    "phonetic_lip_sync": "PENDING",
+    "subtitle_readability": "PENDING",
+    "educational_review": "PENDING",
+    "rights": "PENDING",
+    "perceptual_av_sync": "PENDING",
+    "mastering": "PENDING"
+  },
+  "production_acceptance": "PENDING",
+  "publication_gate": "BLOCKED"
+}

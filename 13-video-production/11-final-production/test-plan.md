@@ -1,0 +1,5 @@
+# Test plan
+1. Run Node final-qc-engine-tests.js on runtime; 6 assertions. Test STEP 11 wrapped sequence, STEP 12 sequence, missing frame, modified sample offset, blocked acceptance.
+2. Run deterministic-render.py --out NEW_DIR, then final-video-qc.py NEW_DIR/TEST-006-exact-draft.mp4 --master NEW_DIR/mixed-master.wav --evidence NEW_DIR/render-evidence.json --report NEW_DIR/independent-qc.json. Verify report actual frame count, PTS, resolution, decode, duration, audio and loudness. Run production-archive.py NEW_DIR NEW_ZIP. Do not mark loudness pass if not in tolerance.
+3. Browser: load STEP 11 WebM with matching JSONs, then STEP 12 MP4 and matching report/sequence/evidence. Confirm report source-bound and distinct from browser metadata, seek to 37 and 42, play with low volume, review five draft checks, export acceptance JSON. Reset; reject empty or mismatched input. Optional verify originals and report missing IDs.
+4. Private source, original PNGs, MacBook file://, full native animation and hosted workflow remain pending unless actually run. Never publish. See development-qc-report.json for measured outcomes.

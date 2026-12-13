@@ -1,0 +1,32 @@
+{
+  "project": "TEST-006",
+  "step": 12,
+  "version": "1.0",
+  "release_authorized": false,
+  "id": "VINI-VID-FINAL-001",
+  "title": "Ayo Membaca Bersama Kaysan",
+  "system_status": "FIXTURE_TECHNICAL_RENDER_VERIFIED",
+  "production_acceptance": "PENDING",
+  "modes": [
+    "FIXTURE_ONLY",
+    "PRIVATE_OPERATOR_REVIEW"
+  ],
+  "draft_formats": [
+    "MP4 H.264/AAC (indexed cloud runtime)",
+    "WebM or MP4 (STEP 11 browser source)"
+  ],
+  "components": [
+    "deterministic-render.py",
+    "final-video-qc.py",
+    "production-archive.py",
+    "final-qc-workbench.html"
+  ],
+  "actual_blockers": [
+    "authorized narration and music/SFX",
+    "12 original PNG verification and actual visual usage",
+    "mouth rig/phonetic alignment",
+    "native Animation System integration",
+    "subtitle readability and educational/rights review",
+    "production mastering and final perceptual A/V QC"
+  ]
+}

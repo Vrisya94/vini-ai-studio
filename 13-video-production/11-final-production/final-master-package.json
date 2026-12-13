@@ -1,0 +1,27 @@
+{
+  "project": "TEST-006",
+  "step": 12,
+  "version": "1.0",
+  "release_authorized": false,
+  "package_type": "PRIVATE_DRAFT_EVIDENCE",
+  "final_production_master": null,
+  "fixture_archive": "TEST-006-step12-fixture-evidence.zip",
+  "required": [
+    "TEST-006-exact-draft.mp4",
+    "mixed-master.wav",
+    "composition-manifest.json",
+    "frame-sequence.json",
+    "render-evidence.json",
+    "independent-qc.json",
+    "7 sample frame PNGs",
+    "archive-manifest.json"
+  ],
+  "fixture_evidence": {
+    "video_sha256": "5f207f200c0934737dbb058626feb8d270b1d9286afbda4ad92763b301d385e6",
+    "technical_frame_status": "PASS",
+    "encoded_frames": 1350,
+    "fps": 30,
+    "loudness_target": "REVIEW",
+    "actual_master": "NOT_AVAILABLE"
+  }
+}

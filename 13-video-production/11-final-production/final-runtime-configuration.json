@@ -1,0 +1,39 @@
+{
+  "project": "TEST-006",
+  "step": 12,
+  "version": "1.0",
+  "release_authorized": false,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 1350,
+  "duration_seconds": 45,
+  "audio_sample_rate": 48000,
+  "audio_channels": 1,
+  "source_bit_depth": 24,
+  "samples_per_frame": 1600,
+  "interactive_pause": [
+    35,
+    40
+  ],
+  "pause_measurement_window": [
+    35.5,
+    39.5
+  ],
+  "pause_peak_limit_dbfs": -50,
+  "integrated_loudness_target_lufs": -16,
+  "loudness_tolerance_lu": 1,
+  "peak_limit_dbfs": -2,
+  "true_peak_limit_dbtp": -2,
+  "duration_tolerance_exact_seconds": 0.05,
+  "audio_decoded_duration_tolerance_seconds": 0.05,
+  "audio_envelope_alignment_window_ms": 200,
+  "audio_envelope_lag_limit_ms": 20,
+  "audio_envelope_similarity_minimum": 0.95,
+  "frame_timestamp_tolerance": "half video timebase tick",
+  "browser_draft_duration_tolerance_seconds": 1,
+  "render_mode": "indexed canvas -> PNG sequence -> CFR H264/AAC",
+  "character_render": "STATIC_FALLBACK",
+  "subtitle_status": "DRAFT_CLIP_TIMING",
+  "cloud_deployment": "NOT_RUN"
+}

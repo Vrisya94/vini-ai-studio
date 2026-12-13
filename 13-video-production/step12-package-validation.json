@@ -1,0 +1,137 @@
+{
+  "project": "TEST-006",
+  "step": 12,
+  "version": "1.0",
+  "new_files_including_this_manifest": 25,
+  "new_folder_files": 23,
+  "previous_video_production_files": 199,
+  "expected_total_video_production_files": 224,
+  "previous_main_items": 43,
+  "expected_main_items": 46,
+  "animation_files_preserved_expected": 237,
+  "files": [
+    {
+      "path": "13-video-production/11-final-production/README.md",
+      "sha256": "8ff993211da5e2c5b44565ccfd577df46f9a88e1972e247c65147114ea98abe1",
+      "bytes": 1299
+    },
+    {
+      "path": "13-video-production/11-final-production/cloud-render-workflow.yml",
+      "sha256": "2a72e6d310d58d30302794195f5d93d45f5cc3a0e1311ff59fc9bf16d24b5393",
+      "bytes": 1679
+    },
+    {
+      "path": "13-video-production/11-final-production/cloud-requirements.txt",
+      "sha256": "0ae0ecce02fd43df28de070299613f71a1f79e9103805c34d4b70d6fa58d0b07",
+      "bytes": 32
+    },
+    {
+      "path": "13-video-production/11-final-production/deterministic-render.py",
+      "sha256": "81cc988c348f6607b479011e208a17c6269fc6d3f48aa7e4a231161bf4855235",
+      "bytes": 5994
+    },
+    {
+      "path": "13-video-production/11-final-production/development-qc-report.json",
+      "sha256": "9a43faf343f4bddd1da9f87b043f7b3c293ab58f9542b7576e3f5ad698f4c3c6",
+      "bytes": 4758
+    },
+    {
+      "path": "13-video-production/11-final-production/final-acceptance-template.json",
+      "sha256": "b609c9f3971d8057f4bd3ef78508726fbe136f008d3ae93e9fd49a61b89d27ab",
+      "bytes": 704
+    },
+    {
+      "path": "13-video-production/11-final-production/final-input-manifest.json",
+      "sha256": "88451c5e8166d1d8aa9a38e2d88417c2a37b2b67b9a4091dc72041fba8d2fe36",
+      "bytes": 1204
+    },
+    {
+      "path": "13-video-production/11-final-production/final-master-package.json",
+      "sha256": "c5ee2d986d204762dfc9492773b2d23ade308ed38d90b70d40e229124ec90d09",
+      "bytes": 748
+    },
+    {
+      "path": "13-video-production/11-final-production/final-production-register.json",
+      "sha256": "77e563c4f276db374b357b37124b3e834be7c086edabf029022385dd5f98b64b",
+      "bytes": 900
+    },
+    {
+      "path": "13-video-production/11-final-production/final-qc-engine-tests.js",
+      "sha256": "41cd453a1ca65284d6528f416f3e2936f46b9e15704223475b9c98c421c21f51",
+      "bytes": 852
+    },
+    {
+      "path": "13-video-production/11-final-production/final-qc-engine.js",
+      "sha256": "a2495515cfb2ea77d72049b7df1ce5dc5bf5058412c00e0777d6d29acab0a20d",
+      "bytes": 2570
+    },
+    {
+      "path": "13-video-production/11-final-production/final-qc-workbench.html",
+      "sha256": "ca02a36fc532a728d0aca1805684e3b259f2c1d6214573406844ae08f732e88c",
+      "bytes": 7031
+    },
+    {
+      "path": "13-video-production/11-final-production/final-runtime-configuration.json",
+      "sha256": "e9ea1540bb07d5780956642a563de760e6ee1836c31fbbf7353bf3341e45299c",
+      "bytes": 1067
+    },
+    {
+      "path": "13-video-production/11-final-production/final-video-qc.py",
+      "sha256": "7d76fa3ee82fb2af18d38726def774080315ef8239ee8edb4bb8c55c85a9230e",
+      "bytes": 5061
+    },
+    {
+      "path": "13-video-production/11-final-production/production-archive.py",
+      "sha256": "93ce7f42d7c721f0605e97f99a36e11b34f426312ebd0c4444b75bdd0e6a5997",
+      "bytes": 2241
+    },
+    {
+      "path": "13-video-production/11-final-production/quality-control-specification.md",
+      "sha256": "b0d10b555a14aa6bda263eefe0aba5a318da6bf70fade9d1ccdf728ef0db38a3",
+      "bytes": 1827
+    },
+    {
+      "path": "13-video-production/11-final-production/render11-engine.js",
+      "sha256": "59a5403173a5e2c0ed86a0fe2cbec1b949562549543f58067f8e55f2855460ce",
+      "bytes": 9056
+    },
+    {
+      "path": "13-video-production/11-final-production/rights-publication-gate.md",
+      "sha256": "87efbf2e8ca80a802aa27a161decd1be60bb3f422e4f7ff3cac71d575deb1e68",
+      "bytes": 643
+    },
+    {
+      "path": "13-video-production/11-final-production/source-snapshot.json",
+      "sha256": "c63af814432f482a4ef1d439438dd0581537e2ee809a7f26cc7de8a1773ecd81",
+      "bytes": 5210
+    },
+    {
+      "path": "13-video-production/11-final-production/test-plan.md",
+      "sha256": "0b96e0095b2e2b444793fdecf6602c6761607239eb3be3423a7b78a9ad1a242d",
+      "bytes": 1127
+    },
+    {
+      "path": "13-video-production/11-final-production/upstream-engines.js",
+      "sha256": "338f583b64485730990851cb5b947162700c35f87e9fe89f551053156a5fa34a",
+      "bytes": 54392
+    },
+    {
+      "path": "13-video-production/11-final-production/upstream-video-probe.py",
+      "sha256": "11bd45b008e5884ccacbece085f730edc4a8112e022d94d272cdd4fe887c8a20",
+      "bytes": 4197
+    },
+    {
+      "path": "13-video-production/11-final-production/visual-asset-inventory.json",
+      "sha256": "9baf0c6b4825d4f28df5b2f17b1dbacdbac53db67a746de20832706b0946dd85",
+      "bytes": 4409
+    },
+    {
+      "path": "13-video-production/STEP-12-installation-guide.md",
+      "sha256": "598e45decd13f0a3a1aa1b95b404ee02c2aa84e0feb002c7c13b9604750a1ad3",
+      "bytes": 1821
+    }
+  ],
+  "release_authorized": false,
+  "status": "PACKAGE_VALIDATION_PASS",
+  "scope": "Manifest excludes itself; verifies package, not live repository"
+}

@@ -1,0 +1,143 @@
+{
+  "project": "TEST-006",
+  "step": 12,
+  "version": "1.0",
+  "release_authorized": false,
+  "node_tests": [
+    "PASS STEP 12 sequence",
+    "PASS STEP 11 wrapped sequence",
+    "PASS short sequence rejected",
+    "PASS offset tamper rejected",
+    "PASS acceptance always blocked",
+    "PASS empty acceptance rejected",
+    "6 passed"
+  ],
+  "browser_checks": [
+    "Empty input rejected",
+    "STEP 11 WebM and report accepted",
+    "STEP 11 encoded frame count not claimed",
+    "STEP 12 MP4 report and evidence accepted",
+    "Review gate blocks export before operator checks",
+    "Seek to interactive pause",
+    "Export draft acceptance stays blocked",
+    "Mismatched video/report rejected",
+    "Reset disables export",
+    "No browser page errors"
+  ],
+  "independent_video_qc": {
+    "project": "TEST-006",
+    "step": 12,
+    "kind": "INDEPENDENT_VIDEO_QC",
+    "video_sha256": "5f207f200c0934737dbb058626feb8d270b1d9286afbda4ad92763b301d385e6",
+    "bytes": 3206629,
+    "filename": "TEST-006-exact-draft.mp4",
+    "encoded_frames": 1350,
+    "fps": "30",
+    "pts_grid_exact_within_half_tick": true,
+    "duration_seconds": 45.0,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_decoded_seconds": 45.013333333333335,
+    "audio_sample_peak_dbfs": -4.6725659017324235,
+    "pause_center_peak_dbfs": -240.0,
+    "integrated_lufs": -17.31,
+    "true_peak_dbtp": -2.75,
+    "alignment_windows": [
+      {
+        "around_seconds": 0.4,
+        "lag_ms": 0,
+        "similarity": 0.999999924357036
+      },
+      {
+        "around_seconds": 5.4,
+        "lag_ms": 0,
+        "similarity": 0.9999972547471632
+      },
+      {
+        "around_seconds": 12.5,
+        "lag_ms": 0,
+        "similarity": 0.999999918163189
+      },
+      {
+        "around_seconds": 22.4,
+        "lag_ms": 0,
+        "similarity": 0.9999999189543902
+      },
+      {
+        "around_seconds": 32.3,
+        "lag_ms": 0,
+        "similarity": 0.9999999460961704
+      },
+      {
+        "around_seconds": 40.2,
+        "lag_ms": 0,
+        "similarity": 0.9999999040080105
+      }
+    ],
+    "checks": {
+      "decode": true,
+      "resolution": true,
+      "exact_frame_count": true,
+      "rate_30": true,
+      "pts_grid_30": true,
+      "duration": true,
+      "audio_48k_mono": true,
+      "pause_center": true,
+      "audio_sample_peak": true,
+      "loudness_target": false,
+      "true_peak_target": true,
+      "source_binding": true,
+      "audio_envelope_alignment": true
+    },
+    "technical_frame_status": "PASS",
+    "mode": "FIXTURE_ONLY",
+    "visual_status": "PLACEHOLDER_ONLY",
+    "render_evidence_sha256": "82c3cdfec977f12ed4cd6a2b928d590ee29e1d672e4fed46e0930826034f6b58",
+    "master_sha256": "f31a83f1ad2f663f344cd757b14e2c946af07267364924d6bd0f02d7a1a9b3d1",
+    "production_acceptance": "PENDING",
+    "release_authorized": false,
+    "limitations": [
+      "Audio envelope lag is not phonetic or perceptual A/V alignment.",
+      "Loudness measured by FFmpeg; operator mastering and readability review pending.",
+      "Rights, original character and actual speech are not proven by hashes."
+    ]
+  },
+  "render_evidence": {
+    "project": "TEST-006",
+    "step": 12,
+    "mode": "FIXTURE_ONLY",
+    "method": "INDEXED_COMPOSITION_CANVAS_TO_CFR",
+    "frame_count_prepared": 1350,
+    "unique_visible_states": 72,
+    "frame_sequence_sha256": "52aff147b030aebe825acc9cfadcac30216689cd9b5d1b65dcc3f9e6c0afdb03",
+    "composition_manifest_sha256": "38f2d5649ff164b0903e5968bbeabec370a289e2f97eb760d95846d021752aa4",
+    "upstream_canonical_hashes": {
+      "manifest": "33b7c80c7fdb9b08122684a2a60ea4af4e2a5074644c6c00860160deef8c0154",
+      "qc": "4f654a19067144ab298f629883ff5cfb095862883c7d0fd4e3fdde693ce02455",
+      "master": "f31a83f1ad2f663f344cd757b14e2c946af07267364924d6bd0f02d7a1a9b3d1"
+    },
+    "master_sha256": "f31a83f1ad2f663f344cd757b14e2c946af07267364924d6bd0f02d7a1a9b3d1",
+    "video_sha256": "5f207f200c0934737dbb058626feb8d270b1d9286afbda4ad92763b301d385e6",
+    "visual_status": "PLACEHOLDER_ONLY",
+    "verified_assets": [],
+    "rejected_assets": [],
+    "mouth_render": "STATIC_FALLBACK",
+    "release_authorized": false
+  },
+  "archive_integrity": "PASS",
+  "scope": "Chromium/FFmpeg in development environment; browser test uses set_content and SHA-256 bridge; no live GitHub Actions; no original assets or actual speech; UI operator checks simulated for export gate only, not human approval",
+  "pending": [
+    "actual visual verification",
+    "perceptual A/V sync",
+    "audio mastering target",
+    "actual subtitle/character/educational QC",
+    "rights",
+    "native Animation System",
+    "MacBook file opening",
+    "hosted CI run"
+  ]
+}

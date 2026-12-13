@@ -1,0 +1,43 @@
+{
+  "project": "TEST-006",
+  "step": 12,
+  "version": "1.0",
+  "release_authorized": false,
+  "browser_step11": {
+    "required": [
+      "video draft .webm/.mp4",
+      "rendering-qc.json",
+      "frame-sequence.json"
+    ],
+    "sequence_format": "object with frames array; plan only"
+  },
+  "browser_step12": {
+    "required": [
+      "TEST-006-exact-draft.mp4",
+      "independent-qc.json",
+      "frame-sequence.json",
+      "render-evidence.json"
+    ],
+    "sequence_format": "array 1350 indexed frames with sample ranges and PNG hash"
+  },
+  "cloud_fixture": {
+    "required": [
+      "upstream-engines.js",
+      "render11-engine.js",
+      "deterministic-render.py",
+      "final-video-qc.py",
+      "production-archive.py"
+    ],
+    "original_png_optional": "--repository PATH; approved private runtime only"
+  },
+  "cloud_private": {
+    "required": [
+      "--manifest STEP10",
+      "--qc STEP10",
+      "--master STEP8",
+      "--authorized-private for private mode"
+    ],
+    "warning": "Do not upload recordings, rights documents, or unapproved assets to public repositories or CI artifacts."
+  },
+  "integrity": "SHA-256 binds file bytes, not legal provenance or report signature."
+}

@@ -1,0 +1,107 @@
+{
+  "project": "TEST-006",
+  "step": 12,
+  "version": "1.0",
+  "release_authorized": false,
+  "expected_unique_png": 12,
+  "source": "STEP 10 canonical asset inventory",
+  "assets": [
+    {
+      "asset_id": "BG-INDOOR-CLASSROOM",
+      "repository_path": "03-backgrounds/environments/bg-indoor-classroom-v1.png",
+      "sha256": "c9c3b05e2d32b5b41ed52f914176ea68fa3bba21b9901f49cf84417f72c22e71",
+      "filename": "bg-indoor-classroom-v1.png",
+      "category": "background",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-001",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-waving.png",
+      "sha256": "8e7fed4ec32d01efad41fd5a46575971fb36437eac2449291492164173c556a0",
+      "filename": "pose-waving.png",
+      "category": "character",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "PROP-EDUCATIONAL-BOOK",
+      "repository_path": "04-props/educational/prop-educational-book-v1.png",
+      "sha256": "ac3bc9bead6333ca0694ee5120a9c81dd242a5723e1eb7c2bb52c1a2cb572db2",
+      "filename": "prop-educational-book-v1.png",
+      "category": "educational",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-009",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-presenting.png",
+      "sha256": "d9bdf4de212b4aa816443a9c24f346d1332508e9c7244cc1438b1ec81d45303f",
+      "filename": "pose-presenting.png",
+      "category": "character",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "BG-INDOOR-PLAYROOM",
+      "repository_path": "03-backgrounds/environments/bg-indoor-playroom-v1.png",
+      "sha256": "05b28298e8452edb9cabf856bc43c12dc77428eaa38b6549f2f4a241a05b536d",
+      "filename": "bg-indoor-playroom-v1.png",
+      "category": "background",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-003",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-reading.png",
+      "sha256": "c207723db27e6b0f1230a03dc185e295cdd1dd36094abdc467b1f7b31770bcd0",
+      "filename": "pose-reading.png",
+      "category": "character",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "BG-INDOOR-EDUCATIONAL-STUDIO",
+      "repository_path": "03-backgrounds/environments/bg-indoor-educational-studio-v1.png",
+      "sha256": "bcbd6860361de2a58f6d5608cadce129eabee71aca3642d61aad283534035005",
+      "filename": "bg-indoor-educational-studio-v1.png",
+      "category": "background",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-002",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-pointing.png",
+      "sha256": "d8ef9259e89d2514eb9345657d0390b35500cad94ee5417bb52689f7cc7c4b92",
+      "filename": "pose-pointing.png",
+      "category": "character",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "GFX-ALPHABET-A",
+      "repository_path": "02-educational-graphics/alphabet/gfx-alphabet-a-v1.png",
+      "sha256": "a5e70df51172c76c8c7a96d131ff0132d74e6e26cd3a565fdee69715d65c84a3",
+      "filename": "gfx-alphabet-a-v1.png",
+      "category": "educational",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "GFX-FRUIT-APPLE",
+      "repository_path": "02-educational-graphics/fruits/gfx-fruit-apple-v1.png",
+      "sha256": "8006fc4d7b347957415b07b69de24921e89aeac36e959d25c6047a68afccbbc4",
+      "filename": "gfx-fruit-apple-v1.png",
+      "category": "educational",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-008",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-thinking.png",
+      "sha256": "cd1346b3437013e57377c7c0b84c0352085985184a4fc31d11329fd0d13a2638",
+      "filename": "pose-thinking.png",
+      "category": "character",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    },
+    {
+      "asset_id": "CHAR-001-POSE-007",
+      "repository_path": "01-characters/CHAR-001/2D/poses/pose-celebrating.png",
+      "sha256": "daf36420fc00fae89192862c7a23db1b26aa0e625202bbe0b5d9150e7a4b04d2",
+      "filename": "pose-celebrating.png",
+      "category": "character",
+      "status": "REGISTERED_NOT_BYTE_VERIFIED"
+    }
+  ],
+  "rule": "Match by SHA-256, decode PNG, deduplicate by asset ID. Local verification does not prove use in previously encoded video."
+}
